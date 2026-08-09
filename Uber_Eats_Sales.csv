@@ -1,0 +1,1501 @@
+Order_ID,Order_Date,City,Restaurant,Food_Category,Quantity,Price_Per_Item,Order_Amount,Delivery_Fee,Discount,Total_Amount,Payment_Method,Order_Status,Delivery_Type,Delivery_Time_Minutes,Vehicle_Type,Customer_Rating,Distance_KM
+UE0001,2025-02-22,Pune,Biryani House,Burger,1,105,105,55,15,145,UPI,Delivered,Standard,29,Bike,2,10.6
+UE0002,2025-10-29,Hyderabad,McDonald's,Biryani,1,283,283,89,53,319,Cash,Cancelled,Priority,29,Bike,4,5.1
+UE0003,2025-06-26,Hyderabad,McDonald's,Beverages,3,184,552,31,97,486,UPI,Cancelled,Standard,21,Car,3,6.6
+UE0004,2025-01-24,Bengaluru,Domino's,Pizza,5,450,2250,93,49,2294,Credit Card,Delivered,Priority,60,Scooter,1,9.6
+UE0005,2025-12-26,Pune,Subway,South Indian,3,246,738,67,90,715,Credit Card,Cancelled,Priority,28,Scooter,3,19.8
+UE0006,2025-06-11,Chennai,Domino's,Pizza,5,304,1520,61,14,1567,Credit Card,Returned,Priority,29,Bike,1,13.5
+UE0007,2025-10-15,Hyderabad,Biryani House,Sandwich,4,549,2196,38,67,2167,Debit Card,Delivered,Standard,23,Car,2,10.4
+UE0008,2025-11-02,Pune,Biryani House,Sandwich,1,192,192,39,20,211,Cash,Returned,Priority,65,Car,4,17.4
+UE0009,2025-02-27,Hyderabad,Biryani House,Biryani,1,197,197,88,34,251,Cash,Delivered,Priority,64,Car,3,15.5
+UE0010,2025-11-08,Bengaluru,Subway,Dessert,5,188,940,100,76,964,Credit Card,Returned,Standard,68,Car,5,7.2
+UE0011,2025-05-04,Pune,KFC,Beverages,1,194,194,66,39,221,UPI,Returned,Standard,30,Bike,1,13.5
+UE0012,2025-08-05,Bengaluru,Burger King,Chinese,5,249,1245,53,135,1163,Cash,Returned,Priority,70,Scooter,5,18.1
+UE0013,2025-01-11,Bengaluru,Burger King,Burger,4,203,812,51,57,806,UPI,Returned,Standard,19,Bike,3,2.3
+UE0014,2025-12-09,Kolkata,Burger King,Biryani,1,418,418,29,131,316,Cash,Delivered,Priority,30,Scooter,3,4.6
+UE0015,2025-01-28,Pune,McDonald's,Sandwich,1,521,521,65,108,478,Debit Card,Delivered,Standard,41,Bike,4,4.6
+UE0016,2025-05-08,Pune,Cafe Coffee Day,Pizza,4,223,892,74,46,920,UPI,Returned,Standard,32,Bike,4,18.6
+UE0017,2025-07-25,Mumbai,Subway,Sandwich,2,250,500,72,124,448,UPI,Cancelled,Priority,45,Scooter,2,6.4
+UE0018,2025-01-30,Mumbai,Pizza Hut,Burger,5,578,2890,39,48,2881,UPI,Returned,Priority,33,Car,2,18.5
+UE0019,2025-02-05,Pune,Burger King,Sandwich,5,241,1205,27,130,1102,UPI,Returned,Standard,20,Car,2,12.3
+UE0020,2025-06-11,Hyderabad,Burger King,Dessert,5,163,815,73,149,739,Credit Card,Cancelled,Priority,51,Bike,5,13.8
+UE0021,2025-11-15,Pune,KFC,South Indian,3,548,1644,60,18,1686,Debit Card,Delivered,Priority,15,Bike,4,17.7
+UE0022,2025-12-27,Hyderabad,McDonald's,Chinese,3,371,1113,40,112,1041,UPI,Delivered,Priority,68,Bike,5,17.9
+UE0023,2025-06-25,Bengaluru,Domino's,Beverages,5,239,1195,54,72,1177,Debit Card,Delivered,Standard,53,Car,2,9.0
+UE0024,2025-11-23,Hyderabad,Subway,Beverages,3,125,375,20,42,353,Cash,Returned,Standard,64,Bike,2,2.4
+UE0025,2025-08-09,Delhi,McDonald's,Chinese,2,116,232,67,74,225,Debit Card,Delivered,Priority,50,Bike,2,14.0
+UE0026,2025-05-02,Delhi,Subway,Sandwich,1,442,442,91,104,429,UPI,Delivered,Priority,54,Scooter,2,16.2
+UE0027,2025-08-29,Bengaluru,Burger King,Beverages,2,353,706,40,27,719,Debit Card,Cancelled,Standard,39,Bike,1,1.4
+UE0028,2025-05-23,Ahmedabad,Biryani House,Dessert,2,488,976,62,71,967,UPI,Delivered,Priority,70,Bike,1,12.0
+UE0029,2025-06-10,Chennai,KFC,Sandwich,3,119,357,33,76,314,Credit Card,Cancelled,Standard,42,Car,3,9.3
+UE0030,2025-11-16,Ahmedabad,KFC,Chinese,5,281,1405,66,110,1361,Debit Card,Returned,Priority,19,Scooter,3,8.6
+UE0031,2025-12-13,Delhi,Domino's,Sandwich,3,210,630,44,107,567,UPI,Cancelled,Priority,57,Bike,4,9.2
+UE0032,2025-09-19,Kolkata,Subway,Pizza,5,409,2045,79,113,2011,Debit Card,Returned,Priority,43,Bike,2,16.6
+UE0033,2025-01-24,Bengaluru,Cafe Coffee Day,Pizza,2,397,794,48,50,792,Cash,Cancelled,Standard,24,Car,1,14.2
+UE0034,2025-02-24,Chennai,Burger King,Biryani,4,489,1956,51,37,1970,Cash,Delivered,Standard,56,Bike,1,9.7
+UE0035,2025-08-17,Delhi,Cafe Coffee Day,Beverages,4,404,1616,76,129,1563,Debit Card,Delivered,Priority,42,Car,5,10.2
+UE0036,2025-05-01,Hyderabad,Pizza Hut,Dessert,2,361,722,76,19,779,UPI,Delivered,Standard,60,Bike,3,8.3
+UE0037,2025-10-05,Kolkata,Biryani House,Burger,2,299,598,28,106,520,Credit Card,Cancelled,Priority,41,Car,3,19.0
+UE0038,2025-07-19,Chennai,Burger King,Beverages,1,469,469,81,1,549,Credit Card,Cancelled,Priority,37,Scooter,3,1.6
+UE0039,2025-10-01,Mumbai,Biryani House,Burger,3,494,1482,41,119,1404,UPI,Returned,Priority,23,Bike,5,17.5
+UE0040,2025-08-21,Ahmedabad,Pizza Hut,Sandwich,2,131,262,53,48,267,Debit Card,Cancelled,Priority,35,Bike,2,9.9
+UE0041,2025-11-30,Mumbai,McDonald's,South Indian,5,133,665,64,57,672,Credit Card,Delivered,Standard,56,Bike,1,3.4
+UE0042,2025-03-27,Pune,Subway,Chinese,1,303,303,79,89,293,UPI,Returned,Standard,31,Scooter,3,11.9
+UE0043,2025-02-22,Hyderabad,KFC,Burger,4,486,1944,45,19,1970,Debit Card,Returned,Priority,52,Car,2,8.0
+UE0044,2025-02-24,Chennai,Pizza Hut,Beverages,5,429,2145,21,107,2059,Credit Card,Cancelled,Standard,67,Car,4,10.9
+UE0045,2025-05-18,Ahmedabad,Burger King,Pizza,3,575,1725,79,111,1693,Debit Card,Cancelled,Standard,67,Scooter,5,11.8
+UE0046,2025-04-04,Kolkata,Burger King,Dessert,4,424,1696,23,126,1593,Debit Card,Cancelled,Priority,69,Car,3,14.3
+UE0047,2025-07-28,Kolkata,Burger King,Beverages,3,90,270,86,24,332,Cash,Cancelled,Standard,20,Bike,2,6.6
+UE0048,2025-10-11,Ahmedabad,Biryani House,Dessert,4,329,1316,59,148,1227,Debit Card,Returned,Priority,38,Scooter,4,6.8
+UE0049,2025-12-20,Delhi,Burger King,South Indian,2,203,406,44,80,370,Cash,Cancelled,Priority,22,Bike,5,16.8
+UE0050,2025-12-29,Delhi,Domino's,Burger,3,312,936,66,45,957,UPI,Returned,Priority,34,Car,1,18.9
+UE0051,2025-09-03,Kolkata,Pizza Hut,Biryani,4,185,740,21,146,615,UPI,Cancelled,Priority,33,Bike,4,16.6
+UE0052,2025-03-19,Delhi,Domino's,Pizza,4,583,2332,29,147,2214,Credit Card,Delivered,Priority,55,Car,1,12.3
+UE0053,2025-06-02,Chennai,Domino's,Burger,5,311,1555,86,97,1544,UPI,Delivered,Standard,43,Scooter,4,13.5
+UE0054,2025-01-02,Chennai,Cafe Coffee Day,Beverages,2,325,650,42,141,551,Debit Card,Delivered,Standard,19,Scooter,2,14.4
+UE0055,2025-12-05,Bengaluru,Biryani House,Pizza,4,152,608,49,67,590,Credit Card,Returned,Standard,65,Scooter,5,16.7
+UE0056,2025-05-28,Kolkata,KFC,Beverages,1,141,141,41,19,163,Debit Card,Returned,Priority,53,Scooter,5,10.5
+UE0057,2025-11-06,Hyderabad,McDonald's,Pizza,4,528,2112,30,10,2132,Credit Card,Returned,Standard,42,Car,3,16.6
+UE0058,2025-05-23,Delhi,Biryani House,Beverages,5,121,605,42,120,527,UPI,Cancelled,Priority,48,Scooter,4,7.3
+UE0059,2025-05-28,Chennai,McDonald's,Beverages,1,244,244,62,52,254,UPI,Cancelled,Priority,59,Scooter,4,3.2
+UE0060,2025-04-07,Ahmedabad,Cafe Coffee Day,Beverages,4,81,324,89,59,354,UPI,Delivered,Priority,41,Car,1,3.5
+UE0061,2025-05-03,Delhi,Domino's,Burger,3,528,1584,82,31,1635,Cash,Delivered,Standard,16,Bike,5,9.8
+UE0062,2025-08-01,Kolkata,Cafe Coffee Day,South Indian,1,237,237,83,37,283,Cash,Returned,Standard,47,Scooter,3,4.6
+UE0063,2025-06-24,Hyderabad,McDonald's,Chinese,5,600,3000,37,17,3020,Debit Card,Returned,Priority,32,Bike,4,9.5
+UE0064,2025-07-13,Kolkata,Pizza Hut,South Indian,4,433,1732,62,141,1653,Credit Card,Returned,Priority,63,Bike,5,17.3
+UE0065,2025-07-17,Delhi,Cafe Coffee Day,Burger,4,124,496,60,121,435,Credit Card,Returned,Priority,60,Bike,4,17.6
+UE0066,2025-07-29,Delhi,KFC,Beverages,4,182,728,87,116,699,Debit Card,Cancelled,Priority,15,Car,2,2.5
+UE0067,2025-01-19,Pune,Burger King,Chinese,3,469,1407,60,124,1343,Credit Card,Returned,Standard,70,Scooter,5,19.6
+UE0068,2025-06-16,Mumbai,Domino's,Dessert,1,534,534,41,76,499,Debit Card,Cancelled,Standard,16,Bike,1,11.1
+UE0069,2025-07-15,Bengaluru,Cafe Coffee Day,Biryani,5,264,1320,41,44,1317,Credit Card,Cancelled,Priority,20,Scooter,5,5.9
+UE0070,2025-08-15,Ahmedabad,Domino's,Sandwich,1,556,556,56,139,473,Debit Card,Cancelled,Priority,25,Bike,1,20.0
+UE0071,2025-10-22,Hyderabad,Domino's,Burger,4,189,756,50,97,709,Cash,Cancelled,Standard,51,Car,3,17.4
+UE0072,2025-04-23,Bengaluru,Domino's,Biryani,1,588,588,56,58,586,UPI,Returned,Standard,53,Scooter,3,16.0
+UE0073,2025-08-01,Delhi,Burger King,Biryani,1,453,453,36,23,466,Debit Card,Returned,Priority,33,Bike,3,5.9
+UE0074,2025-03-14,Bengaluru,Biryani House,Dessert,4,382,1528,63,29,1562,UPI,Cancelled,Standard,44,Scooter,1,11.2
+UE0075,2025-02-25,Bengaluru,Cafe Coffee Day,Burger,4,457,1828,53,149,1732,Debit Card,Returned,Standard,39,Car,3,2.2
+UE0076,2025-01-20,Hyderabad,Cafe Coffee Day,Pizza,4,389,1556,72,29,1599,UPI,Delivered,Standard,23,Scooter,1,9.6
+UE0077,2025-09-08,Chennai,Domino's,Burger,5,509,2545,95,39,2601,Debit Card,Delivered,Priority,41,Scooter,1,19.1
+UE0078,2025-02-01,Chennai,Domino's,South Indian,3,181,543,67,139,471,UPI,Cancelled,Standard,56,Car,3,5.0
+UE0079,2025-10-17,Bengaluru,KFC,South Indian,5,101,505,26,85,446,Credit Card,Delivered,Priority,30,Bike,2,16.0
+UE0080,2025-05-09,Delhi,KFC,Burger,5,82,410,55,37,428,Credit Card,Delivered,Priority,23,Bike,5,12.2
+UE0081,2025-09-27,Pune,KFC,Beverages,1,258,258,53,6,305,Cash,Cancelled,Standard,23,Scooter,4,10.6
+UE0082,2025-02-01,Kolkata,Biryani House,Sandwich,5,124,620,86,77,629,UPI,Cancelled,Priority,44,Bike,1,18.1
+UE0083,2025-11-21,Ahmedabad,Biryani House,Chinese,3,231,693,28,32,689,Cash,Returned,Priority,32,Bike,5,16.1
+UE0084,2025-06-23,Kolkata,Biryani House,Sandwich,1,300,300,75,57,318,UPI,Cancelled,Priority,29,Scooter,4,13.6
+UE0085,2025-02-17,Chennai,KFC,Dessert,3,236,708,80,17,771,Credit Card,Returned,Standard,20,Car,1,19.2
+UE0086,2025-01-27,Hyderabad,Domino's,Dessert,5,417,2085,35,105,2015,UPI,Returned,Standard,37,Bike,4,13.5
+UE0087,2025-02-28,Hyderabad,Burger King,Sandwich,2,190,380,64,108,336,UPI,Returned,Priority,50,Bike,3,4.4
+UE0088,2025-10-17,Chennai,KFC,Biryani,3,427,1281,64,1,1344,UPI,Delivered,Standard,26,Scooter,2,9.0
+UE0089,2025-10-18,Pune,McDonald's,Biryani,3,241,723,67,79,711,Credit Card,Returned,Standard,61,Car,3,2.6
+UE0090,2025-04-21,Pune,Pizza Hut,Sandwich,4,514,2056,82,113,2025,UPI,Cancelled,Priority,41,Car,3,13.7
+UE0091,2025-04-15,Hyderabad,Burger King,Biryani,1,305,305,70,76,299,Debit Card,Cancelled,Priority,18,Bike,1,1.1
+UE0092,2025-09-14,Ahmedabad,KFC,Sandwich,4,259,1036,36,97,975,UPI,Cancelled,Standard,49,Scooter,2,18.5
+UE0093,2025-05-29,Pune,Biryani House,Burger,3,519,1557,93,103,1547,Debit Card,Delivered,Priority,60,Car,4,18.5
+UE0094,2025-07-25,Pune,Biryani House,Chinese,1,527,527,33,62,498,Debit Card,Delivered,Priority,42,Bike,5,2.5
+UE0095,2025-05-01,Pune,Subway,Chinese,1,278,278,64,44,298,Credit Card,Delivered,Standard,61,Car,2,2.4
+UE0096,2025-11-26,Ahmedabad,Pizza Hut,Biryani,4,555,2220,92,148,2164,Cash,Delivered,Priority,43,Scooter,5,13.0
+UE0097,2025-08-25,Kolkata,McDonald's,Burger,3,137,411,65,129,347,Debit Card,Cancelled,Standard,19,Car,3,17.4
+UE0098,2025-01-22,Kolkata,Burger King,Dessert,1,599,599,69,118,550,Cash,Returned,Standard,52,Bike,5,9.6
+UE0099,2025-12-29,Kolkata,Cafe Coffee Day,Biryani,3,166,498,84,44,538,Debit Card,Cancelled,Priority,17,Scooter,2,8.8
+UE0100,2025-02-18,Chennai,Domino's,Chinese,3,133,399,100,85,414,Credit Card,Cancelled,Standard,19,Car,3,13.6
+UE0101,2025-06-08,Chennai,Pizza Hut,Biryani,3,397,1191,70,33,1228,UPI,Returned,Priority,53,Car,1,7.9
+UE0102,2025-04-09,Bengaluru,Subway,Biryani,3,396,1188,43,54,1177,UPI,Cancelled,Standard,36,Car,4,15.6
+UE0103,2025-03-20,Delhi,Subway,Biryani,5,118,590,63,33,620,Cash,Delivered,Priority,53,Scooter,4,13.9
+UE0104,2025-04-30,Bengaluru,Domino's,Beverages,2,534,1068,98,72,1094,Credit Card,Cancelled,Priority,63,Scooter,4,15.6
+UE0105,2025-11-06,Delhi,Domino's,Burger,4,594,2376,87,107,2356,Cash,Cancelled,Standard,25,Car,2,17.1
+UE0106,2025-08-19,Delhi,Biryani House,Pizza,1,371,371,30,97,304,Credit Card,Cancelled,Priority,25,Bike,3,8.9
+UE0107,2025-07-11,Bengaluru,McDonald's,Dessert,4,594,2376,67,60,2383,UPI,Returned,Priority,39,Bike,1,3.6
+UE0108,2025-01-03,Pune,McDonald's,Chinese,3,563,1689,37,120,1606,Credit Card,Delivered,Priority,43,Bike,5,15.7
+UE0109,2025-11-24,Kolkata,KFC,Pizza,2,388,776,35,12,799,Cash,Returned,Standard,30,Car,4,10.8
+UE0110,2025-06-30,Bengaluru,Biryani House,Biryani,2,227,454,57,109,402,UPI,Returned,Priority,15,Bike,5,19.1
+UE0111,2025-08-29,Mumbai,Biryani House,Dessert,5,599,2995,84,141,2938,Debit Card,Returned,Standard,16,Scooter,4,16.0
+UE0112,2025-06-20,Delhi,McDonald's,Dessert,3,326,978,100,26,1052,Debit Card,Returned,Standard,64,Car,5,9.8
+UE0113,2025-01-19,Hyderabad,Burger King,Burger,4,266,1064,37,16,1085,Credit Card,Delivered,Priority,60,Scooter,4,10.8
+UE0114,2025-05-27,Ahmedabad,McDonald's,Dessert,5,564,2820,52,9,2863,Debit Card,Delivered,Priority,63,Scooter,2,17.9
+UE0115,2025-07-08,Hyderabad,KFC,Sandwich,4,475,1900,63,47,1916,UPI,Cancelled,Standard,46,Car,4,6.6
+UE0116,2025-08-17,Chennai,Subway,Beverages,1,161,161,61,42,180,Debit Card,Cancelled,Standard,33,Car,3,17.5
+UE0117,2025-07-06,Delhi,McDonald's,Biryani,3,525,1575,55,14,1616,Cash,Delivered,Standard,19,Bike,4,5.5
+UE0118,2025-03-20,Kolkata,Pizza Hut,Dessert,3,450,1350,69,145,1274,Cash,Delivered,Standard,17,Car,5,8.0
+UE0119,2025-09-13,Chennai,KFC,Chinese,3,365,1095,51,29,1117,Debit Card,Returned,Priority,16,Bike,2,19.9
+UE0120,2025-08-20,Delhi,Cafe Coffee Day,Pizza,3,582,1746,45,31,1760,Debit Card,Returned,Priority,23,Car,1,2.2
+UE0121,2025-07-05,Bengaluru,KFC,South Indian,5,377,1885,58,40,1903,Credit Card,Delivered,Priority,60,Bike,2,7.9
+UE0122,2025-02-14,Pune,Domino's,Sandwich,5,457,2285,79,141,2223,Cash,Returned,Priority,23,Scooter,5,16.6
+UE0123,2025-12-15,Ahmedabad,Subway,Biryani,1,208,208,60,9,259,Credit Card,Cancelled,Standard,43,Bike,4,10.8
+UE0124,2025-06-27,Hyderabad,KFC,Chinese,3,248,744,40,82,702,Credit Card,Returned,Priority,60,Bike,2,12.9
+UE0125,2025-03-20,Delhi,Pizza Hut,Burger,5,175,875,84,43,916,UPI,Delivered,Standard,52,Car,5,15.6
+UE0126,2025-09-12,Hyderabad,Domino's,Beverages,3,295,885,93,106,872,Credit Card,Returned,Priority,54,Scooter,1,9.6
+UE0127,2025-04-15,Ahmedabad,Subway,Dessert,1,241,241,76,53,264,Debit Card,Returned,Priority,45,Scooter,4,3.5
+UE0128,2025-05-17,Kolkata,Burger King,Biryani,3,188,564,60,61,563,UPI,Delivered,Priority,44,Scooter,1,17.4
+UE0129,2025-04-08,Delhi,Cafe Coffee Day,Beverages,4,334,1336,40,83,1293,Cash,Cancelled,Priority,51,Bike,3,2.7
+UE0130,2025-06-30,Mumbai,McDonald's,Chinese,4,597,2388,78,61,2405,Cash,Returned,Priority,28,Scooter,5,11.2
+UE0131,2025-07-26,Ahmedabad,McDonald's,Sandwich,1,521,521,37,67,491,UPI,Returned,Standard,61,Scooter,3,11.5
+UE0132,2025-05-24,Pune,Subway,Pizza,1,475,475,84,115,444,Cash,Cancelled,Priority,63,Car,5,18.8
+UE0133,2025-01-21,Mumbai,McDonald's,Biryani,2,283,566,97,130,533,Debit Card,Cancelled,Priority,40,Bike,5,12.5
+UE0134,2025-11-12,Hyderabad,Pizza Hut,Beverages,5,223,1115,61,81,1095,Debit Card,Cancelled,Standard,25,Scooter,4,7.3
+UE0135,2025-11-02,Kolkata,Domino's,South Indian,1,506,506,94,78,522,UPI,Returned,Priority,65,Bike,1,11.0
+UE0136,2025-12-25,Pune,Burger King,Burger,5,469,2345,38,62,2321,Cash,Cancelled,Priority,17,Bike,5,8.8
+UE0137,2025-12-28,Delhi,Burger King,Dessert,2,500,1000,84,120,964,Cash,Returned,Priority,70,Scooter,1,19.2
+UE0138,2025-11-09,Kolkata,Burger King,South Indian,4,430,1720,89,90,1719,Debit Card,Returned,Priority,58,Bike,3,18.9
+UE0139,2025-06-28,Hyderabad,Domino's,Pizza,3,375,1125,46,125,1046,Cash,Cancelled,Priority,35,Bike,4,6.5
+UE0140,2025-09-03,Bengaluru,Burger King,Chinese,3,160,480,64,113,431,Debit Card,Delivered,Standard,56,Car,3,15.1
+UE0141,2025-01-27,Pune,Biryani House,Dessert,2,328,656,26,135,547,Cash,Delivered,Standard,29,Bike,2,19.3
+UE0142,2025-05-28,Ahmedabad,Domino's,Burger,2,496,992,80,122,950,UPI,Returned,Standard,56,Car,2,15.0
+UE0143,2025-09-11,Delhi,Domino's,Burger,1,259,259,73,22,310,UPI,Cancelled,Standard,17,Scooter,4,6.4
+UE0144,2025-04-09,Pune,Pizza Hut,Biryani,5,585,2925,37,129,2833,Cash,Returned,Priority,44,Car,3,4.5
+UE0145,2025-11-24,Chennai,Biryani House,Dessert,3,382,1146,92,49,1189,UPI,Cancelled,Standard,26,Bike,5,19.7
+UE0146,2025-05-01,Kolkata,Domino's,Dessert,4,411,1644,51,1,1694,Debit Card,Returned,Standard,31,Scooter,4,13.4
+UE0147,2025-07-27,Hyderabad,KFC,Chinese,2,143,286,35,59,262,Debit Card,Returned,Standard,34,Bike,2,19.2
+UE0148,2025-08-30,Bengaluru,Burger King,Pizza,4,236,944,78,95,927,Cash,Returned,Priority,41,Bike,5,18.4
+UE0149,2025-10-02,Delhi,Subway,Dessert,1,143,143,90,32,201,Cash,Delivered,Standard,27,Car,5,12.1
+UE0150,2025-08-01,Kolkata,McDonald's,Beverages,1,536,536,27,116,447,Debit Card,Returned,Standard,23,Scooter,5,5.8
+UE0151,2025-06-26,Pune,McDonald's,Pizza,1,303,303,94,9,388,Cash,Delivered,Priority,17,Scooter,4,4.4
+UE0152,2025-07-12,Pune,Subway,Dessert,2,510,1020,67,97,990,UPI,Delivered,Priority,43,Car,4,3.4
+UE0153,2025-08-06,Chennai,Burger King,South Indian,2,83,166,22,19,169,Cash,Cancelled,Standard,44,Scooter,5,4.6
+UE0154,2025-02-04,Pune,McDonald's,Beverages,1,112,112,73,1,184,UPI,Delivered,Standard,30,Scooter,2,9.3
+UE0155,2025-04-30,Ahmedabad,Pizza Hut,South Indian,5,302,1510,27,35,1502,Debit Card,Delivered,Standard,47,Scooter,3,6.7
+UE0156,2025-09-11,Mumbai,Pizza Hut,Sandwich,1,259,259,100,86,273,Debit Card,Returned,Priority,42,Scooter,5,3.8
+UE0157,2025-06-03,Delhi,Cafe Coffee Day,Burger,4,268,1072,88,121,1039,Cash,Cancelled,Standard,30,Scooter,2,5.6
+UE0158,2025-02-17,Bengaluru,McDonald's,Chinese,2,418,836,30,115,751,Cash,Returned,Standard,69,Bike,3,4.6
+UE0159,2025-06-05,Mumbai,Burger King,South Indian,5,302,1510,81,53,1538,UPI,Returned,Priority,70,Bike,3,14.2
+UE0160,2025-07-14,Kolkata,Pizza Hut,Chinese,2,486,972,50,141,881,Debit Card,Cancelled,Priority,35,Scooter,3,2.9
+UE0161,2025-01-24,Bengaluru,Subway,Burger,4,407,1628,46,94,1580,Debit Card,Returned,Priority,35,Scooter,4,3.9
+UE0162,2025-09-13,Ahmedabad,Domino's,Beverages,3,315,945,68,145,868,Cash,Cancelled,Standard,68,Car,2,16.1
+UE0163,2025-11-25,Mumbai,McDonald's,Pizza,2,223,446,89,125,410,UPI,Delivered,Priority,26,Bike,5,17.0
+UE0164,2025-08-22,Ahmedabad,McDonald's,Beverages,2,149,298,39,1,336,Cash,Delivered,Standard,28,Car,5,11.5
+UE0165,2025-01-09,Chennai,Subway,Pizza,1,97,97,87,17,167,UPI,Returned,Standard,49,Bike,3,4.6
+UE0166,2025-02-10,Ahmedabad,Biryani House,Beverages,5,338,1690,65,68,1687,Credit Card,Returned,Standard,65,Scooter,4,14.0
+UE0167,2025-10-10,Kolkata,McDonald's,Burger,1,112,112,31,25,118,Credit Card,Delivered,Priority,39,Scooter,4,13.3
+UE0168,2025-12-21,Kolkata,Domino's,Burger,3,177,531,87,10,608,UPI,Returned,Priority,29,Car,2,11.7
+UE0169,2025-03-15,Chennai,KFC,Chinese,1,263,263,60,2,321,Credit Card,Returned,Standard,28,Car,5,16.9
+UE0170,2025-09-14,Ahmedabad,McDonald's,Pizza,4,419,1676,69,35,1710,Cash,Delivered,Standard,65,Scooter,1,12.5
+UE0171,2025-08-19,Kolkata,Burger King,Dessert,5,486,2430,61,7,2484,Cash,Cancelled,Standard,55,Car,3,12.1
+UE0172,2025-02-07,Pune,Domino's,Biryani,4,167,668,99,75,692,Cash,Returned,Standard,66,Car,2,8.4
+UE0173,2025-07-04,Hyderabad,KFC,Biryani,3,189,567,31,1,597,UPI,Delivered,Priority,34,Scooter,4,11.6
+UE0174,2025-10-11,Pune,Pizza Hut,Sandwich,5,497,2485,33,6,2512,UPI,Cancelled,Priority,20,Scooter,3,15.8
+UE0175,2025-03-28,Delhi,Domino's,Chinese,5,328,1640,93,133,1600,Debit Card,Cancelled,Standard,25,Bike,4,4.2
+UE0176,2025-07-04,Hyderabad,Burger King,Beverages,3,511,1533,58,123,1468,Credit Card,Cancelled,Standard,65,Bike,1,6.8
+UE0177,2025-08-14,Ahmedabad,Biryani House,Biryani,4,420,1680,99,97,1682,Debit Card,Cancelled,Standard,66,Scooter,3,7.0
+UE0178,2025-06-16,Chennai,Domino's,Sandwich,4,406,1624,57,125,1556,Debit Card,Delivered,Standard,51,Car,2,19.9
+UE0179,2025-12-21,Pune,Biryani House,Beverages,2,107,214,79,26,267,Credit Card,Returned,Priority,43,Bike,3,5.8
+UE0180,2025-09-03,Chennai,Biryani House,Burger,2,513,1026,68,18,1076,Debit Card,Returned,Standard,43,Bike,5,15.6
+UE0181,2025-06-19,Chennai,KFC,Burger,3,250,750,98,11,837,UPI,Cancelled,Standard,51,Car,4,15.2
+UE0182,2025-12-14,Delhi,Pizza Hut,Burger,5,306,1530,77,95,1512,Cash,Delivered,Priority,40,Scooter,4,18.5
+UE0183,2025-08-22,Bengaluru,Cafe Coffee Day,Dessert,1,198,198,38,44,192,Cash,Delivered,Priority,34,Car,3,14.2
+UE0184,2025-01-12,Ahmedabad,KFC,Biryani,3,148,444,58,11,491,Credit Card,Returned,Standard,66,Car,1,4.0
+UE0185,2025-11-19,Delhi,Subway,Sandwich,5,516,2580,79,59,2600,Cash,Delivered,Standard,66,Scooter,4,12.3
+UE0186,2025-10-23,Pune,Subway,Dessert,4,84,336,47,26,357,Debit Card,Delivered,Priority,32,Bike,1,6.0
+UE0187,2025-10-28,Pune,Pizza Hut,Dessert,4,400,1600,96,99,1597,Cash,Returned,Standard,54,Car,4,14.4
+UE0188,2025-06-06,Pune,Subway,Dessert,3,166,498,37,80,455,Credit Card,Returned,Priority,22,Scooter,2,12.3
+UE0189,2025-12-22,Delhi,Subway,Beverages,5,472,2360,74,47,2387,Debit Card,Delivered,Standard,46,Scooter,5,17.0
+UE0190,2025-04-10,Chennai,Cafe Coffee Day,Sandwich,5,134,670,65,2,733,Cash,Cancelled,Priority,46,Scooter,2,4.2
+UE0191,2025-04-26,Hyderabad,Subway,Beverages,5,111,555,48,74,529,Cash,Returned,Standard,17,Car,3,3.2
+UE0192,2025-10-07,Bengaluru,Biryani House,Pizza,5,455,2275,89,10,2354,Credit Card,Cancelled,Standard,63,Scooter,4,6.0
+UE0193,2025-12-19,Ahmedabad,Biryani House,Biryani,1,529,529,35,60,504,Credit Card,Delivered,Standard,28,Bike,5,11.8
+UE0194,2025-12-27,Hyderabad,Domino's,Chinese,5,367,1835,96,137,1794,UPI,Delivered,Priority,25,Bike,3,19.9
+UE0195,2025-05-07,Chennai,Cafe Coffee Day,Biryani,2,215,430,51,37,444,Debit Card,Returned,Priority,60,Scooter,3,9.6
+UE0196,2025-08-21,Kolkata,Pizza Hut,Burger,1,492,492,85,71,506,UPI,Returned,Priority,59,Car,3,13.6
+UE0197,2025-04-19,Kolkata,Domino's,Dessert,3,144,432,88,101,419,Debit Card,Cancelled,Standard,28,Car,4,17.2
+UE0198,2025-01-09,Pune,Subway,Beverages,3,129,387,25,25,387,Cash,Delivered,Priority,55,Bike,4,19.9
+UE0199,2025-05-09,Pune,Pizza Hut,Biryani,2,389,778,40,70,748,UPI,Cancelled,Priority,20,Car,3,14.3
+UE0200,2025-09-02,Pune,Subway,South Indian,2,519,1038,31,24,1045,Cash,Delivered,Standard,15,Car,2,7.5
+UE0201,2025-07-16,Pune,KFC,Pizza,1,512,512,36,122,426,Debit Card,Cancelled,Priority,19,Bike,2,8.3
+UE0202,2025-11-09,Delhi,Cafe Coffee Day,Dessert,2,226,452,28,135,345,Credit Card,Returned,Standard,51,Scooter,1,12.7
+UE0203,2025-10-29,Chennai,Pizza Hut,Sandwich,4,302,1208,31,25,1214,Debit Card,Delivered,Standard,23,Scooter,1,13.2
+UE0204,2025-11-07,Bengaluru,Biryani House,Chinese,2,371,742,23,77,688,UPI,Delivered,Priority,28,Scooter,5,3.1
+UE0205,2025-03-09,Chennai,Biryani House,Dessert,4,152,608,87,3,692,Credit Card,Cancelled,Standard,38,Bike,3,12.2
+UE0206,2025-09-17,Hyderabad,Biryani House,Sandwich,1,348,348,47,5,390,Cash,Delivered,Standard,18,Scooter,4,2.6
+UE0207,2025-10-28,Pune,Domino's,Sandwich,1,288,288,39,68,259,Credit Card,Delivered,Standard,35,Bike,4,18.6
+UE0208,2025-03-03,Mumbai,Subway,Burger,1,544,544,98,14,628,Credit Card,Cancelled,Priority,34,Car,2,10.8
+UE0209,2025-03-02,Mumbai,Pizza Hut,Sandwich,3,250,750,67,32,785,Debit Card,Returned,Standard,62,Scooter,3,14.5
+UE0210,2025-01-29,Kolkata,Subway,Dessert,5,158,790,83,116,757,Credit Card,Cancelled,Standard,47,Car,3,13.8
+UE0211,2025-05-06,Mumbai,Cafe Coffee Day,Dessert,1,313,313,85,0,398,Cash,Delivered,Standard,17,Bike,1,11.5
+UE0212,2025-05-19,Pune,Pizza Hut,Pizza,4,309,1236,61,63,1234,UPI,Delivered,Standard,41,Car,3,19.6
+UE0213,2025-06-17,Pune,Cafe Coffee Day,Burger,4,150,600,79,72,607,Debit Card,Delivered,Priority,64,Car,3,15.9
+UE0214,2025-04-11,Bengaluru,Subway,Burger,5,328,1640,79,94,1625,Cash,Delivered,Standard,52,Car,4,7.6
+UE0215,2025-02-23,Bengaluru,Burger King,Sandwich,1,423,423,20,96,347,Cash,Delivered,Standard,69,Car,3,6.3
+UE0216,2025-08-23,Pune,KFC,Biryani,1,317,317,86,52,351,Cash,Delivered,Standard,59,Scooter,3,13.6
+UE0217,2025-07-21,Ahmedabad,Pizza Hut,Beverages,2,322,644,57,66,635,Debit Card,Delivered,Standard,69,Bike,3,3.6
+UE0218,2025-08-27,Ahmedabad,Biryani House,Pizza,5,191,955,39,27,967,Debit Card,Delivered,Priority,25,Scooter,4,9.8
+UE0219,2025-12-27,Mumbai,Burger King,Dessert,1,172,172,40,51,161,Credit Card,Delivered,Standard,58,Scooter,3,8.5
+UE0220,2025-08-20,Bengaluru,KFC,Beverages,1,386,386,53,44,395,UPI,Delivered,Standard,16,Bike,4,2.2
+UE0221,2025-10-26,Hyderabad,KFC,Burger,2,213,426,45,102,369,UPI,Delivered,Priority,38,Bike,1,2.7
+UE0222,2025-10-21,Chennai,Biryani House,Beverages,3,205,615,25,118,522,UPI,Cancelled,Priority,18,Bike,2,7.7
+UE0223,2025-11-11,Bengaluru,Domino's,Beverages,2,361,722,55,114,663,Cash,Returned,Priority,24,Bike,1,2.7
+UE0224,2025-05-08,Mumbai,Biryani House,Dessert,4,220,880,73,51,902,Cash,Returned,Priority,56,Scooter,5,18.3
+UE0225,2025-06-13,Bengaluru,McDonald's,Chinese,5,409,2045,69,69,2045,UPI,Cancelled,Priority,26,Car,1,20.0
+UE0226,2025-10-01,Mumbai,Burger King,Sandwich,2,182,364,51,84,331,Debit Card,Delivered,Standard,30,Bike,3,12.3
+UE0227,2025-10-16,Bengaluru,Cafe Coffee Day,Chinese,3,108,324,65,72,317,Credit Card,Cancelled,Standard,51,Bike,2,2.1
+UE0228,2025-06-19,Bengaluru,Subway,Dessert,5,304,1520,22,134,1408,Credit Card,Cancelled,Standard,45,Bike,1,3.8
+UE0229,2025-12-27,Chennai,KFC,Dessert,2,193,386,87,93,380,Debit Card,Cancelled,Standard,19,Bike,3,14.9
+UE0230,2025-12-22,Ahmedabad,Burger King,Biryani,4,578,2312,60,44,2328,Cash,Cancelled,Priority,60,Bike,5,4.4
+UE0231,2025-06-12,Bengaluru,KFC,Beverages,1,480,480,92,8,564,Credit Card,Cancelled,Standard,26,Bike,5,7.6
+UE0232,2025-05-16,Bengaluru,Burger King,Pizza,3,251,753,31,85,699,Debit Card,Cancelled,Standard,43,Car,1,1.0
+UE0233,2025-07-13,Ahmedabad,Biryani House,Pizza,4,528,2112,73,42,2143,Cash,Returned,Standard,41,Bike,4,9.6
+UE0234,2025-02-07,Ahmedabad,Subway,Sandwich,1,381,381,22,81,322,Credit Card,Returned,Standard,31,Car,1,18.9
+UE0235,2025-08-09,Delhi,Biryani House,Biryani,1,426,426,96,123,399,UPI,Delivered,Priority,60,Bike,1,19.5
+UE0236,2025-01-26,Chennai,Cafe Coffee Day,Biryani,4,351,1404,56,76,1384,UPI,Cancelled,Standard,30,Scooter,1,2.7
+UE0237,2025-03-29,Hyderabad,KFC,Beverages,5,571,2855,45,24,2876,UPI,Cancelled,Priority,16,Scooter,2,10.3
+UE0238,2025-07-15,Ahmedabad,Subway,Beverages,3,173,519,89,99,509,UPI,Cancelled,Priority,26,Scooter,3,6.0
+UE0239,2025-10-05,Chennai,Burger King,Burger,3,143,429,39,24,444,Cash,Returned,Priority,20,Car,3,14.1
+UE0240,2025-01-18,Delhi,KFC,Beverages,4,321,1284,80,76,1288,Credit Card,Delivered,Standard,20,Bike,4,3.4
+UE0241,2025-11-01,Hyderabad,Pizza Hut,Pizza,4,160,640,75,51,664,UPI,Cancelled,Priority,67,Car,2,7.2
+UE0242,2025-02-27,Chennai,Subway,Biryani,3,549,1647,21,150,1518,UPI,Delivered,Standard,48,Scooter,4,17.5
+UE0243,2025-10-20,Kolkata,McDonald's,Biryani,3,500,1500,53,98,1455,Debit Card,Cancelled,Standard,56,Car,4,12.6
+UE0244,2025-01-26,Kolkata,Domino's,Dessert,4,119,476,70,84,462,UPI,Cancelled,Priority,59,Scooter,2,6.3
+UE0245,2025-06-14,Hyderabad,Biryani House,Pizza,4,180,720,49,34,735,Credit Card,Cancelled,Standard,34,Scooter,4,15.1
+UE0246,2025-02-03,Hyderabad,Biryani House,Biryani,5,462,2310,27,131,2206,UPI,Delivered,Standard,65,Bike,2,16.9
+UE0247,2025-05-21,Ahmedabad,Cafe Coffee Day,Sandwich,2,113,226,78,6,298,UPI,Returned,Standard,38,Bike,2,8.1
+UE0248,2025-06-29,Ahmedabad,Subway,Chinese,5,536,2680,42,121,2601,UPI,Cancelled,Standard,52,Scooter,5,1.9
+UE0249,2025-05-18,Chennai,McDonald's,Burger,5,299,1495,48,57,1486,Cash,Delivered,Standard,58,Car,2,16.2
+UE0250,2025-08-05,Chennai,Pizza Hut,Beverages,2,338,676,97,78,695,Debit Card,Delivered,Priority,60,Scooter,3,13.9
+UE0251,2025-12-06,Ahmedabad,Domino's,Chinese,5,486,2430,94,26,2498,UPI,Cancelled,Standard,15,Scooter,5,19.8
+UE0252,2025-09-22,Bengaluru,McDonald's,Sandwich,3,363,1089,53,76,1066,Debit Card,Returned,Standard,27,Car,2,1.5
+UE0253,2025-01-19,Bengaluru,Pizza Hut,South Indian,4,382,1528,53,107,1474,Cash,Returned,Priority,40,Car,4,6.7
+UE0254,2025-05-13,Delhi,Pizza Hut,Pizza,2,265,530,57,24,563,Credit Card,Cancelled,Standard,45,Car,2,17.6
+UE0255,2025-08-26,Pune,Cafe Coffee Day,Burger,4,419,1676,67,66,1677,UPI,Cancelled,Standard,52,Car,3,3.3
+UE0256,2025-03-12,Bengaluru,Pizza Hut,Sandwich,4,385,1540,72,13,1599,Cash,Delivered,Priority,70,Car,2,4.4
+UE0257,2025-01-03,Kolkata,Domino's,South Indian,1,579,579,62,45,596,Credit Card,Returned,Standard,35,Scooter,1,15.9
+UE0258,2025-07-26,Chennai,Cafe Coffee Day,Sandwich,1,212,212,98,55,255,UPI,Delivered,Standard,55,Car,4,8.1
+UE0259,2025-11-17,Bengaluru,Burger King,Dessert,1,409,409,87,48,448,Debit Card,Delivered,Standard,16,Scooter,1,10.6
+UE0260,2025-08-22,Ahmedabad,Biryani House,Biryani,3,251,753,28,11,770,Debit Card,Cancelled,Priority,34,Bike,3,4.1
+UE0261,2025-04-19,Mumbai,Subway,Pizza,4,99,396,49,57,388,Debit Card,Returned,Standard,61,Scooter,2,17.7
+UE0262,2025-12-01,Mumbai,McDonald's,Pizza,3,129,387,96,12,471,Cash,Cancelled,Priority,57,Bike,1,11.4
+UE0263,2025-12-05,Pune,Domino's,Biryani,4,236,944,46,2,988,Cash,Delivered,Standard,34,Scooter,4,3.2
+UE0264,2025-09-25,Bengaluru,Pizza Hut,Sandwich,1,589,589,45,51,583,Debit Card,Delivered,Standard,64,Car,3,10.4
+UE0265,2025-12-10,Pune,KFC,Beverages,2,572,1144,62,60,1146,Credit Card,Delivered,Standard,15,Car,1,14.7
+UE0266,2025-01-26,Pune,Subway,Burger,3,316,948,78,75,951,Debit Card,Cancelled,Priority,31,Scooter,4,15.0
+UE0267,2025-06-18,Ahmedabad,Cafe Coffee Day,Chinese,1,126,126,21,8,139,UPI,Cancelled,Priority,57,Bike,2,3.2
+UE0268,2025-08-04,Delhi,KFC,Biryani,4,547,2188,54,98,2144,UPI,Delivered,Standard,59,Scooter,4,18.3
+UE0269,2025-11-10,Mumbai,Subway,Beverages,4,528,2112,43,97,2058,Cash,Delivered,Priority,64,Scooter,3,1.9
+UE0270,2025-10-17,Bengaluru,Pizza Hut,Pizza,3,401,1203,21,134,1090,Cash,Returned,Standard,64,Scooter,5,7.6
+UE0271,2025-09-16,Kolkata,Cafe Coffee Day,Biryani,4,232,928,91,13,1006,UPI,Cancelled,Priority,15,Bike,2,7.3
+UE0272,2025-07-26,Bengaluru,KFC,Beverages,3,131,393,84,57,420,Cash,Returned,Priority,50,Bike,4,17.3
+UE0273,2025-02-22,Chennai,Biryani House,Burger,4,403,1612,35,127,1520,UPI,Delivered,Priority,62,Car,1,11.7
+UE0274,2025-08-21,Ahmedabad,Cafe Coffee Day,Dessert,4,429,1716,66,13,1769,Cash,Delivered,Standard,67,Car,2,5.2
+UE0275,2025-12-26,Pune,McDonald's,Biryani,3,443,1329,57,140,1246,Cash,Delivered,Priority,48,Bike,3,5.8
+UE0276,2025-04-08,Ahmedabad,KFC,Sandwich,2,272,544,35,100,479,UPI,Returned,Standard,28,Scooter,4,9.7
+UE0277,2025-01-25,Chennai,Cafe Coffee Day,Biryani,5,596,2980,37,127,2890,Credit Card,Returned,Standard,15,Bike,5,8.4
+UE0278,2025-12-21,Bengaluru,Domino's,Sandwich,5,409,2045,84,98,2031,Debit Card,Cancelled,Priority,41,Bike,5,3.6
+UE0279,2025-11-20,Bengaluru,Burger King,South Indian,5,386,1930,90,80,1940,Debit Card,Returned,Priority,60,Car,5,3.5
+UE0280,2025-06-30,Kolkata,Biryani House,Chinese,2,595,1190,89,82,1197,Cash,Delivered,Standard,60,Bike,1,8.2
+UE0281,2025-05-27,Hyderabad,Subway,Burger,1,137,137,45,17,165,Debit Card,Delivered,Standard,63,Scooter,2,16.5
+UE0282,2025-12-23,Hyderabad,McDonald's,Sandwich,1,309,309,91,49,351,Cash,Cancelled,Priority,30,Car,5,2.0
+UE0283,2025-11-21,Ahmedabad,Burger King,South Indian,3,287,861,99,113,847,Debit Card,Cancelled,Standard,68,Car,2,2.4
+UE0284,2025-10-12,Hyderabad,Subway,Biryani,2,202,404,68,10,462,Debit Card,Delivered,Priority,42,Scooter,3,14.5
+UE0285,2025-11-17,Hyderabad,Cafe Coffee Day,Dessert,2,120,240,39,41,238,UPI,Returned,Priority,53,Car,1,5.2
+UE0286,2025-10-02,Chennai,KFC,Dessert,2,149,298,84,20,362,Credit Card,Delivered,Priority,41,Scooter,5,7.9
+UE0287,2025-08-17,Bengaluru,Burger King,Burger,2,566,1132,91,2,1221,Debit Card,Cancelled,Standard,22,Scooter,3,5.9
+UE0288,2025-09-21,Kolkata,Cafe Coffee Day,Burger,3,105,315,86,105,296,Debit Card,Returned,Standard,64,Scooter,3,10.8
+UE0289,2025-04-18,Bengaluru,Biryani House,Pizza,1,251,251,88,68,271,Credit Card,Returned,Priority,15,Car,1,16.5
+UE0290,2025-01-20,Pune,KFC,Burger,1,237,237,23,58,202,Credit Card,Cancelled,Standard,60,Car,3,16.6
+UE0291,2025-08-10,Ahmedabad,McDonald's,Sandwich,3,497,1491,69,115,1445,UPI,Returned,Standard,55,Car,4,14.7
+UE0292,2025-05-29,Hyderabad,KFC,Chinese,1,126,126,29,22,133,Cash,Cancelled,Priority,47,Car,1,1.6
+UE0293,2025-06-01,Delhi,Domino's,Dessert,2,305,610,37,100,547,UPI,Returned,Standard,65,Bike,5,1.8
+UE0294,2025-04-18,Ahmedabad,Burger King,Sandwich,5,483,2415,88,140,2363,Credit Card,Delivered,Standard,20,Bike,3,12.7
+UE0295,2025-01-28,Kolkata,KFC,Chinese,3,278,834,34,46,822,UPI,Cancelled,Standard,57,Bike,5,14.8
+UE0296,2025-02-21,Hyderabad,KFC,South Indian,4,418,1672,65,32,1705,Debit Card,Cancelled,Priority,57,Scooter,2,12.7
+UE0297,2025-08-08,Delhi,McDonald's,Dessert,3,236,708,92,145,655,Credit Card,Delivered,Priority,38,Scooter,3,17.0
+UE0298,2025-06-06,Kolkata,KFC,Biryani,2,419,838,81,118,801,UPI,Cancelled,Standard,43,Car,3,4.7
+UE0299,2025-10-25,Chennai,Burger King,Burger,1,157,157,22,32,147,Debit Card,Returned,Priority,55,Car,1,15.7
+UE0300,2025-03-10,Kolkata,KFC,Sandwich,3,481,1443,48,150,1341,Debit Card,Returned,Standard,61,Car,3,5.5
+UE0301,2025-04-02,Delhi,Cafe Coffee Day,Dessert,5,249,1245,85,35,1295,UPI,Delivered,Priority,43,Bike,2,2.2
+UE0302,2025-07-18,Kolkata,Cafe Coffee Day,Burger,3,319,957,25,52,930,UPI,Returned,Priority,48,Bike,3,14.4
+UE0303,2025-03-31,Chennai,Biryani House,Dessert,5,360,1800,53,148,1705,UPI,Returned,Priority,49,Scooter,5,19.5
+UE0304,2025-11-06,Mumbai,Subway,Beverages,2,495,990,65,88,967,Credit Card,Delivered,Standard,46,Car,4,13.2
+UE0305,2025-03-02,Bengaluru,Biryani House,Dessert,2,233,466,43,40,469,UPI,Cancelled,Priority,38,Scooter,5,5.0
+UE0306,2025-10-21,Delhi,Subway,Burger,2,500,1000,22,62,960,Credit Card,Delivered,Standard,17,Scooter,2,18.5
+UE0307,2025-12-05,Hyderabad,KFC,South Indian,5,495,2475,96,144,2427,Cash,Returned,Priority,55,Scooter,1,4.2
+UE0308,2025-05-16,Delhi,Pizza Hut,Beverages,4,226,904,94,46,952,UPI,Delivered,Priority,54,Scooter,5,3.5
+UE0309,2025-03-18,Pune,Subway,Beverages,1,287,287,86,64,309,UPI,Returned,Standard,58,Bike,4,10.2
+UE0310,2025-01-23,Chennai,Burger King,Beverages,2,81,162,75,33,204,Cash,Cancelled,Standard,41,Scooter,3,3.5
+UE0311,2025-07-29,Hyderabad,Burger King,Burger,4,318,1272,30,72,1230,UPI,Returned,Standard,53,Car,5,1.1
+UE0312,2025-08-07,Hyderabad,Domino's,Sandwich,2,403,806,72,92,786,Debit Card,Returned,Priority,21,Car,2,8.6
+UE0313,2025-07-09,Kolkata,Domino's,Chinese,2,503,1006,90,142,954,Debit Card,Returned,Priority,45,Car,2,3.6
+UE0314,2025-02-21,Bengaluru,Biryani House,Dessert,1,315,315,77,100,292,UPI,Delivered,Priority,59,Car,2,1.1
+UE0315,2025-02-02,Hyderabad,Burger King,Dessert,1,228,228,80,76,232,UPI,Returned,Standard,42,Car,1,8.3
+UE0316,2025-11-24,Kolkata,Cafe Coffee Day,Burger,4,373,1492,96,14,1574,Credit Card,Returned,Priority,64,Bike,2,1.6
+UE0317,2025-07-04,Bengaluru,McDonald's,Biryani,5,317,1585,98,43,1640,UPI,Cancelled,Priority,58,Scooter,1,13.7
+UE0318,2025-02-16,Hyderabad,Pizza Hut,Dessert,4,285,1140,86,3,1223,Debit Card,Delivered,Standard,62,Scooter,1,18.7
+UE0319,2025-02-24,Pune,Domino's,Dessert,5,84,420,53,44,429,UPI,Returned,Priority,41,Car,5,16.4
+UE0320,2025-05-05,Ahmedabad,Cafe Coffee Day,Beverages,5,336,1680,76,96,1660,UPI,Cancelled,Standard,51,Scooter,4,2.3
+UE0321,2025-10-02,Mumbai,Domino's,South Indian,2,315,630,60,105,585,Debit Card,Delivered,Priority,37,Car,5,15.2
+UE0322,2025-07-01,Bengaluru,Domino's,Biryani,3,157,471,90,45,516,Credit Card,Cancelled,Standard,45,Bike,3,15.0
+UE0323,2025-11-13,Ahmedabad,Subway,Pizza,3,291,873,49,51,871,UPI,Delivered,Priority,68,Car,2,1.1
+UE0324,2025-09-10,Hyderabad,Cafe Coffee Day,Biryani,5,123,615,81,95,601,Debit Card,Cancelled,Standard,54,Car,3,3.4
+UE0325,2025-06-27,Chennai,Subway,Beverages,5,513,2565,81,138,2508,UPI,Returned,Priority,17,Scooter,5,14.1
+UE0326,2025-07-05,Hyderabad,Subway,Chinese,1,295,295,68,74,289,Credit Card,Cancelled,Priority,21,Car,3,7.5
+UE0327,2025-07-06,Chennai,Domino's,Beverages,2,590,1180,74,53,1201,Credit Card,Returned,Standard,41,Car,3,14.0
+UE0328,2025-04-11,Delhi,Subway,Beverages,1,356,356,50,71,335,UPI,Delivered,Priority,42,Scooter,4,3.6
+UE0329,2025-10-18,Mumbai,Biryani House,Pizza,5,403,2015,82,76,2021,Credit Card,Delivered,Standard,31,Scooter,5,10.1
+UE0330,2025-10-14,Hyderabad,Pizza Hut,Burger,1,540,540,62,66,536,Cash,Delivered,Priority,38,Car,3,19.3
+UE0331,2025-09-07,Kolkata,KFC,Sandwich,2,258,516,56,90,482,Debit Card,Cancelled,Standard,35,Bike,5,13.2
+UE0332,2025-02-10,Delhi,Pizza Hut,South Indian,3,511,1533,100,146,1487,Debit Card,Cancelled,Priority,40,Car,1,6.1
+UE0333,2025-09-24,Kolkata,Biryani House,Biryani,4,357,1428,76,92,1412,Credit Card,Delivered,Standard,62,Car,5,5.5
+UE0334,2025-02-18,Pune,Cafe Coffee Day,Burger,3,161,483,46,42,487,UPI,Cancelled,Standard,40,Bike,1,6.0
+UE0335,2025-05-26,Kolkata,Subway,Biryani,2,166,332,69,39,362,Credit Card,Delivered,Standard,29,Car,2,7.8
+UE0336,2025-08-16,Delhi,Subway,Beverages,3,567,1701,79,138,1642,Cash,Returned,Priority,32,Scooter,5,10.2
+UE0337,2025-05-14,Delhi,Domino's,Burger,2,171,342,76,39,379,UPI,Returned,Standard,38,Scooter,4,6.4
+UE0338,2025-08-09,Hyderabad,Burger King,Burger,5,88,440,82,122,400,Debit Card,Delivered,Priority,34,Car,1,9.3
+UE0339,2025-02-10,Chennai,Burger King,Chinese,2,247,494,69,96,467,Debit Card,Returned,Priority,29,Scooter,3,4.6
+UE0340,2025-11-13,Kolkata,Domino's,Beverages,1,266,266,37,37,266,Credit Card,Cancelled,Standard,22,Bike,4,1.9
+UE0341,2025-03-06,Kolkata,McDonald's,South Indian,5,102,510,43,26,527,UPI,Delivered,Standard,33,Scooter,3,5.1
+UE0342,2025-06-19,Pune,Subway,Burger,4,399,1596,83,95,1584,Debit Card,Cancelled,Standard,44,Car,1,9.9
+UE0343,2025-07-17,Kolkata,Burger King,Burger,2,336,672,68,3,737,Credit Card,Cancelled,Standard,22,Car,2,13.7
+UE0344,2025-11-19,Mumbai,KFC,Chinese,2,564,1128,69,79,1118,Cash,Returned,Priority,35,Bike,2,7.8
+UE0345,2025-06-16,Mumbai,Subway,Chinese,1,303,303,34,30,307,UPI,Cancelled,Standard,55,Bike,4,19.4
+UE0346,2025-05-08,Delhi,Cafe Coffee Day,Pizza,5,566,2830,96,39,2887,Debit Card,Returned,Standard,38,Bike,1,7.8
+UE0347,2025-10-13,Ahmedabad,Cafe Coffee Day,South Indian,2,189,378,36,62,352,UPI,Returned,Priority,29,Scooter,3,14.8
+UE0348,2025-05-31,Kolkata,Burger King,Biryani,3,120,360,82,90,352,Debit Card,Cancelled,Priority,43,Scooter,5,17.5
+UE0349,2025-06-01,Hyderabad,Pizza Hut,Beverages,5,244,1220,28,135,1113,UPI,Returned,Priority,24,Car,4,4.5
+UE0350,2025-12-04,Chennai,Burger King,Beverages,1,452,452,99,61,490,Credit Card,Returned,Priority,35,Scooter,1,8.8
+UE0351,2025-01-23,Delhi,Subway,Burger,3,193,579,32,133,478,Credit Card,Delivered,Priority,57,Bike,1,2.9
+UE0352,2025-05-12,Mumbai,Pizza Hut,South Indian,5,477,2385,82,134,2333,UPI,Delivered,Standard,54,Car,5,10.3
+UE0353,2025-07-08,Mumbai,Domino's,Burger,1,559,559,27,92,494,UPI,Cancelled,Standard,50,Bike,4,19.3
+UE0354,2025-04-09,Bengaluru,Subway,Sandwich,1,183,183,49,34,198,UPI,Returned,Priority,39,Car,2,9.7
+UE0355,2025-09-16,Ahmedabad,Subway,Beverages,4,186,744,41,46,739,Debit Card,Cancelled,Priority,50,Scooter,4,8.8
+UE0356,2025-04-20,Chennai,Domino's,Dessert,4,411,1644,97,61,1680,Cash,Cancelled,Priority,51,Bike,5,14.8
+UE0357,2025-06-03,Bengaluru,Burger King,Dessert,3,96,288,86,17,357,UPI,Returned,Priority,34,Car,1,10.7
+UE0358,2025-03-21,Delhi,Domino's,Dessert,5,238,1190,32,9,1213,Credit Card,Delivered,Priority,44,Scooter,3,2.7
+UE0359,2025-03-30,Kolkata,KFC,Chinese,4,302,1208,29,83,1154,UPI,Returned,Priority,65,Bike,4,15.8
+UE0360,2025-04-27,Mumbai,Biryani House,Burger,3,436,1308,75,106,1277,Debit Card,Returned,Standard,70,Scooter,1,11.3
+UE0361,2025-12-11,Chennai,Cafe Coffee Day,Pizza,2,414,828,84,56,856,Credit Card,Cancelled,Priority,24,Scooter,1,3.8
+UE0362,2025-10-08,Chennai,Domino's,Pizza,3,164,492,80,146,426,Cash,Returned,Priority,62,Car,1,3.5
+UE0363,2025-11-30,Bengaluru,Burger King,South Indian,2,572,1144,91,50,1185,UPI,Cancelled,Priority,46,Scooter,4,14.0
+UE0364,2025-06-28,Bengaluru,Pizza Hut,Dessert,5,171,855,34,105,784,UPI,Cancelled,Standard,42,Scooter,3,12.7
+UE0365,2025-04-13,Ahmedabad,Subway,Pizza,4,229,916,76,11,981,UPI,Returned,Standard,67,Bike,2,19.0
+UE0366,2025-06-06,Kolkata,Cafe Coffee Day,Burger,2,374,748,21,87,682,Debit Card,Delivered,Standard,59,Bike,1,11.4
+UE0367,2025-07-12,Mumbai,Domino's,Biryani,3,574,1722,99,36,1785,UPI,Cancelled,Standard,59,Car,1,12.7
+UE0368,2025-12-06,Ahmedabad,KFC,Burger,1,556,556,21,17,560,Debit Card,Returned,Priority,39,Bike,3,19.6
+UE0369,2025-09-30,Pune,Subway,South Indian,5,181,905,60,124,841,Cash,Returned,Standard,70,Bike,5,5.7
+UE0370,2025-01-10,Ahmedabad,Pizza Hut,Dessert,5,392,1960,62,125,1897,Debit Card,Delivered,Priority,40,Bike,2,12.9
+UE0371,2025-06-24,Chennai,Subway,Pizza,4,110,440,91,71,460,Cash,Returned,Standard,29,Scooter,2,5.6
+UE0372,2025-03-09,Bengaluru,Subway,South Indian,2,516,1032,59,84,1007,Credit Card,Cancelled,Standard,43,Scooter,5,19.9
+UE0373,2025-03-02,Delhi,Pizza Hut,Biryani,2,241,482,60,17,525,UPI,Cancelled,Priority,50,Scooter,5,6.8
+UE0374,2025-01-14,Hyderabad,Burger King,South Indian,3,235,705,44,27,722,Credit Card,Returned,Standard,23,Scooter,2,2.5
+UE0375,2025-04-05,Chennai,Cafe Coffee Day,Beverages,4,217,868,84,120,832,Credit Card,Delivered,Standard,60,Bike,3,1.6
+UE0376,2025-04-15,Pune,Subway,Beverages,1,356,356,72,28,400,Cash,Returned,Priority,62,Scooter,2,17.9
+UE0377,2025-07-21,Mumbai,KFC,Beverages,4,494,1976,25,97,1904,Cash,Delivered,Standard,61,Car,3,11.2
+UE0378,2025-08-14,Chennai,Domino's,Chinese,1,476,476,86,12,550,Cash,Delivered,Priority,27,Scooter,3,12.6
+UE0379,2025-02-27,Delhi,Subway,Sandwich,1,225,225,79,57,247,Cash,Cancelled,Priority,20,Bike,5,4.4
+UE0380,2025-12-21,Delhi,KFC,Pizza,5,286,1430,78,23,1485,UPI,Returned,Priority,31,Car,3,7.9
+UE0381,2025-07-14,Mumbai,Subway,Dessert,5,473,2365,85,40,2410,Credit Card,Delivered,Standard,39,Bike,5,15.6
+UE0382,2025-05-28,Delhi,KFC,Biryani,1,509,509,59,79,489,Credit Card,Delivered,Priority,61,Bike,4,9.7
+UE0383,2025-04-22,Kolkata,Cafe Coffee Day,Sandwich,4,85,340,97,112,325,Cash,Delivered,Standard,46,Bike,2,17.8
+UE0384,2025-12-01,Ahmedabad,McDonald's,Biryani,3,292,876,26,47,855,UPI,Returned,Priority,24,Scooter,1,18.5
+UE0385,2025-11-09,Delhi,Cafe Coffee Day,Dessert,1,191,191,73,22,242,UPI,Delivered,Priority,25,Scooter,3,8.0
+UE0386,2025-08-30,Delhi,KFC,Chinese,4,149,596,74,140,530,Debit Card,Returned,Priority,19,Car,3,5.0
+UE0387,2025-02-14,Kolkata,Domino's,Sandwich,2,139,278,33,73,238,Debit Card,Cancelled,Priority,61,Bike,5,12.7
+UE0388,2025-12-29,Hyderabad,Burger King,Burger,4,589,2356,83,46,2393,UPI,Delivered,Priority,54,Car,2,16.1
+UE0389,2025-10-14,Bengaluru,McDonald's,South Indian,2,504,1008,72,11,1069,Debit Card,Cancelled,Standard,36,Scooter,3,6.7
+UE0390,2025-06-24,Chennai,McDonald's,Biryani,5,411,2055,20,29,2046,Credit Card,Cancelled,Priority,58,Car,3,10.1
+UE0391,2025-10-02,Ahmedabad,Cafe Coffee Day,Sandwich,4,116,464,37,123,378,UPI,Returned,Priority,24,Car,4,14.8
+UE0392,2025-07-01,Pune,Subway,Chinese,3,99,297,46,73,270,UPI,Cancelled,Priority,58,Car,3,11.2
+UE0393,2025-12-28,Ahmedabad,McDonald's,Chinese,2,478,956,43,29,970,Cash,Delivered,Priority,70,Bike,3,8.1
+UE0394,2025-07-11,Mumbai,Burger King,Pizza,3,301,903,87,77,913,Cash,Returned,Standard,26,Scooter,1,18.2
+UE0395,2025-06-08,Ahmedabad,Subway,Pizza,2,274,548,63,123,488,Credit Card,Delivered,Standard,61,Scooter,5,8.4
+UE0396,2025-02-14,Ahmedabad,Cafe Coffee Day,Burger,5,198,990,20,79,931,UPI,Returned,Priority,17,Bike,5,12.0
+UE0397,2025-05-22,Ahmedabad,Cafe Coffee Day,Pizza,3,294,882,61,51,892,Debit Card,Delivered,Standard,27,Scooter,3,3.2
+UE0398,2025-06-13,Hyderabad,Subway,Chinese,5,184,920,46,138,828,Credit Card,Delivered,Standard,37,Scooter,5,12.7
+UE0399,2025-12-12,Mumbai,KFC,Sandwich,3,534,1602,26,33,1595,UPI,Delivered,Priority,16,Scooter,4,4.4
+UE0400,2025-04-12,Pune,Cafe Coffee Day,Biryani,5,536,2680,98,91,2687,UPI,Returned,Priority,34,Bike,3,9.7
+UE0401,2025-05-13,Ahmedabad,Biryani House,Biryani,4,561,2244,49,57,2236,Debit Card,Cancelled,Priority,24,Scooter,5,1.6
+UE0402,2025-05-25,Ahmedabad,Subway,Pizza,4,195,780,64,122,722,Cash,Returned,Standard,44,Scooter,2,11.6
+UE0403,2025-07-31,Bengaluru,Burger King,Biryani,1,389,389,88,118,359,Cash,Cancelled,Standard,40,Scooter,5,5.0
+UE0404,2025-10-06,Bengaluru,Subway,Pizza,5,521,2605,75,145,2535,Cash,Delivered,Priority,65,Scooter,3,11.5
+UE0405,2025-02-25,Chennai,Pizza Hut,Beverages,4,260,1040,59,103,996,UPI,Delivered,Standard,19,Bike,5,17.9
+UE0406,2025-07-19,Kolkata,Burger King,South Indian,1,230,230,39,57,212,Debit Card,Cancelled,Priority,49,Scooter,3,14.6
+UE0407,2025-07-26,Delhi,Domino's,Burger,3,171,513,94,2,605,Debit Card,Returned,Standard,54,Bike,5,14.4
+UE0408,2025-12-26,Chennai,Pizza Hut,Sandwich,3,192,576,56,7,625,Cash,Cancelled,Priority,30,Car,4,5.0
+UE0409,2025-07-04,Chennai,Subway,Chinese,2,566,1132,37,48,1121,Credit Card,Delivered,Standard,50,Bike,4,13.3
+UE0410,2025-11-25,Chennai,Cafe Coffee Day,Sandwich,2,578,1156,75,34,1197,Credit Card,Cancelled,Priority,20,Car,2,16.6
+UE0411,2025-01-04,Kolkata,Burger King,Chinese,4,443,1772,48,47,1773,Cash,Returned,Priority,42,Bike,5,19.6
+UE0412,2025-12-20,Pune,Subway,Chinese,5,574,2870,67,28,2909,Cash,Returned,Standard,52,Car,4,17.9
+UE0413,2025-12-17,Hyderabad,McDonald's,Dessert,1,331,331,80,80,331,UPI,Cancelled,Priority,62,Car,1,18.2
+UE0414,2025-05-29,Delhi,McDonald's,Chinese,5,419,2095,73,90,2078,Debit Card,Delivered,Priority,66,Car,3,4.2
+UE0415,2025-02-12,Delhi,KFC,Chinese,1,378,378,99,3,474,Debit Card,Delivered,Priority,33,Scooter,4,17.3
+UE0416,2025-12-04,Kolkata,Pizza Hut,Biryani,1,194,194,97,22,269,Debit Card,Returned,Standard,52,Scooter,2,4.4
+UE0417,2025-03-20,Kolkata,Biryani House,Sandwich,5,113,565,63,21,607,Credit Card,Returned,Priority,24,Car,5,13.1
+UE0418,2025-01-27,Delhi,Cafe Coffee Day,Sandwich,2,433,866,26,67,825,Cash,Cancelled,Priority,63,Car,1,19.0
+UE0419,2025-03-16,Chennai,McDonald's,Chinese,5,319,1595,68,99,1564,Cash,Cancelled,Priority,45,Car,3,14.0
+UE0420,2025-11-09,Hyderabad,Pizza Hut,Chinese,1,179,179,88,40,227,Debit Card,Delivered,Priority,37,Car,4,12.1
+UE0421,2025-12-13,Delhi,Pizza Hut,Burger,4,327,1308,95,49,1354,UPI,Delivered,Standard,48,Scooter,3,2.9
+UE0422,2025-05-09,Bengaluru,McDonald's,Burger,1,536,536,64,56,544,UPI,Delivered,Standard,61,Car,3,13.1
+UE0423,2025-04-05,Pune,Subway,Chinese,1,168,168,97,8,257,Debit Card,Cancelled,Standard,39,Car,5,9.6
+UE0424,2025-05-22,Mumbai,Biryani House,Sandwich,3,517,1551,61,65,1547,Debit Card,Delivered,Priority,25,Scooter,1,4.4
+UE0425,2025-02-25,Delhi,Biryani House,South Indian,1,583,583,45,100,528,UPI,Cancelled,Priority,26,Bike,4,1.7
+UE0426,2025-12-01,Mumbai,McDonald's,Sandwich,1,336,336,77,2,411,Debit Card,Delivered,Priority,46,Scooter,2,11.9
+UE0427,2025-10-04,Bengaluru,McDonald's,Sandwich,5,582,2910,81,111,2880,Cash,Delivered,Priority,40,Scooter,1,14.0
+UE0428,2025-06-24,Pune,Cafe Coffee Day,Chinese,4,136,544,100,23,621,Credit Card,Delivered,Standard,38,Scooter,5,13.6
+UE0429,2025-11-20,Kolkata,Burger King,Biryani,3,479,1437,33,91,1379,UPI,Delivered,Standard,46,Car,1,19.9
+UE0430,2025-11-26,Hyderabad,Cafe Coffee Day,Beverages,2,580,1160,69,16,1213,UPI,Delivered,Priority,65,Bike,5,7.4
+UE0431,2025-08-23,Delhi,Burger King,Pizza,1,495,495,35,54,476,UPI,Returned,Standard,66,Scooter,5,13.4
+UE0432,2025-11-20,Mumbai,Domino's,Pizza,4,126,504,51,33,522,Cash,Returned,Standard,15,Car,2,2.2
+UE0433,2025-08-07,Ahmedabad,Biryani House,Dessert,1,196,196,83,28,251,UPI,Returned,Standard,19,Scooter,2,16.9
+UE0434,2025-03-03,Hyderabad,Subway,Sandwich,2,126,252,95,22,325,Credit Card,Returned,Priority,36,Car,1,4.1
+UE0435,2025-07-12,Delhi,McDonald's,Beverages,2,121,242,37,12,267,UPI,Delivered,Standard,65,Bike,5,18.6
+UE0436,2025-04-16,Delhi,Domino's,Beverages,5,370,1850,73,121,1802,Cash,Delivered,Standard,59,Car,2,14.1
+UE0437,2025-06-28,Chennai,McDonald's,South Indian,5,264,1320,83,22,1381,Credit Card,Delivered,Standard,55,Car,3,7.9
+UE0438,2025-05-22,Mumbai,Burger King,Pizza,5,599,2995,48,118,2925,Credit Card,Returned,Priority,64,Scooter,2,4.4
+UE0439,2025-05-09,Ahmedabad,Cafe Coffee Day,Burger,1,135,135,66,18,183,UPI,Returned,Standard,28,Car,4,4.3
+UE0440,2025-08-16,Ahmedabad,Biryani House,South Indian,1,576,576,85,29,632,Debit Card,Delivered,Standard,19,Scooter,2,5.3
+UE0441,2025-08-30,Kolkata,McDonald's,Sandwich,2,502,1004,45,96,953,Credit Card,Delivered,Priority,29,Bike,1,8.4
+UE0442,2025-06-21,Delhi,McDonald's,Burger,2,548,1096,44,91,1049,Debit Card,Delivered,Standard,32,Scooter,2,9.7
+UE0443,2025-11-23,Delhi,Burger King,Pizza,2,431,862,48,75,835,Cash,Returned,Priority,53,Bike,2,12.2
+UE0444,2025-05-07,Ahmedabad,Biryani House,South Indian,4,365,1460,21,109,1372,Credit Card,Returned,Standard,62,Scooter,2,19.6
+UE0445,2025-07-21,Kolkata,KFC,Beverages,1,561,561,84,8,637,Cash,Delivered,Standard,42,Car,5,15.3
+UE0446,2025-11-28,Pune,McDonald's,Beverages,4,303,1212,36,91,1157,Debit Card,Delivered,Priority,33,Car,2,15.2
+UE0447,2025-04-05,Ahmedabad,Cafe Coffee Day,Burger,1,545,545,79,35,589,UPI,Cancelled,Priority,70,Car,4,1.6
+UE0448,2025-12-17,Pune,Pizza Hut,Burger,4,356,1424,98,138,1384,Debit Card,Delivered,Standard,51,Scooter,2,7.9
+UE0449,2025-12-27,Pune,Burger King,Biryani,5,121,605,66,93,578,Debit Card,Delivered,Standard,26,Car,5,10.1
+UE0450,2025-09-15,Chennai,Domino's,Burger,5,294,1470,48,82,1436,UPI,Cancelled,Priority,37,Scooter,3,10.2
+UE0451,2025-05-30,Kolkata,Pizza Hut,Pizza,5,205,1025,80,136,969,Credit Card,Cancelled,Standard,58,Bike,5,8.4
+UE0452,2025-02-27,Delhi,Cafe Coffee Day,Biryani,2,375,750,29,27,752,Credit Card,Returned,Standard,25,Scooter,3,8.9
+UE0453,2025-11-27,Mumbai,Domino's,South Indian,5,215,1075,80,88,1067,UPI,Delivered,Standard,41,Car,4,13.2
+UE0454,2025-10-08,Kolkata,Cafe Coffee Day,Chinese,4,431,1724,61,124,1661,Credit Card,Cancelled,Standard,52,Scooter,5,5.3
+UE0455,2025-08-22,Delhi,Subway,Chinese,3,375,1125,26,37,1114,Credit Card,Delivered,Standard,37,Bike,3,5.5
+UE0456,2025-07-09,Delhi,Burger King,Burger,1,404,404,93,32,465,Debit Card,Cancelled,Standard,43,Scooter,3,9.5
+UE0457,2025-03-16,Kolkata,Pizza Hut,Biryani,2,388,776,35,6,805,UPI,Returned,Priority,40,Car,4,14.4
+UE0458,2025-08-15,Ahmedabad,KFC,Beverages,4,376,1504,93,37,1560,UPI,Delivered,Standard,66,Scooter,5,1.5
+UE0459,2025-01-29,Bengaluru,Burger King,Chinese,5,305,1525,77,91,1511,Credit Card,Delivered,Standard,20,Car,3,17.1
+UE0460,2025-11-06,Mumbai,Pizza Hut,Sandwich,1,483,483,44,125,402,Credit Card,Returned,Priority,35,Scooter,5,8.3
+UE0461,2025-10-15,Pune,Burger King,Beverages,1,371,371,64,44,391,Cash,Cancelled,Priority,34,Bike,4,16.3
+UE0462,2025-03-15,Bengaluru,Domino's,Beverages,4,504,2016,37,150,1903,Debit Card,Delivered,Priority,53,Bike,1,1.1
+UE0463,2025-03-12,Bengaluru,Subway,Sandwich,3,504,1512,42,142,1412,Debit Card,Returned,Priority,44,Bike,5,16.6
+UE0464,2025-04-25,Mumbai,McDonald's,Biryani,3,391,1173,83,143,1113,Debit Card,Cancelled,Priority,62,Bike,4,13.4
+UE0465,2025-01-15,Pune,Domino's,Beverages,3,507,1521,42,125,1438,UPI,Returned,Priority,59,Car,2,10.1
+UE0466,2025-07-11,Mumbai,Domino's,Biryani,4,344,1376,100,121,1355,UPI,Delivered,Priority,59,Scooter,1,17.7
+UE0467,2025-08-03,Ahmedabad,McDonald's,Chinese,2,445,890,40,13,917,Debit Card,Returned,Standard,32,Car,3,4.7
+UE0468,2025-06-15,Ahmedabad,Domino's,Chinese,2,176,352,96,96,352,Debit Card,Delivered,Priority,25,Bike,5,1.2
+UE0469,2025-03-25,Pune,Burger King,Biryani,5,368,1840,67,124,1783,Credit Card,Delivered,Standard,41,Scooter,3,9.7
+UE0470,2025-06-09,Ahmedabad,Subway,Beverages,1,199,199,36,2,233,Debit Card,Delivered,Priority,45,Bike,3,15.1
+UE0471,2025-06-07,Delhi,Burger King,Biryani,1,307,307,36,88,255,UPI,Cancelled,Standard,24,Bike,2,1.4
+UE0472,2025-12-04,Mumbai,Cafe Coffee Day,Pizza,4,521,2084,25,50,2059,Debit Card,Delivered,Standard,21,Scooter,1,13.7
+UE0473,2025-04-05,Ahmedabad,McDonald's,Pizza,1,206,206,97,26,277,Credit Card,Returned,Priority,52,Car,2,7.6
+UE0474,2025-02-04,Pune,McDonald's,South Indian,2,592,1184,98,61,1221,Credit Card,Cancelled,Standard,47,Car,5,1.1
+UE0475,2025-12-24,Delhi,Cafe Coffee Day,Pizza,1,299,299,84,90,293,Credit Card,Cancelled,Priority,45,Scooter,3,5.1
+UE0476,2025-02-26,Delhi,Cafe Coffee Day,Dessert,2,497,994,34,80,948,Debit Card,Returned,Standard,22,Bike,4,7.2
+UE0477,2025-12-18,Kolkata,Burger King,Sandwich,1,474,474,56,116,414,Debit Card,Cancelled,Standard,53,Bike,3,18.0
+UE0478,2025-12-11,Pune,Biryani House,Beverages,4,456,1824,42,3,1863,UPI,Delivered,Standard,58,Scooter,4,8.6
+UE0479,2025-06-23,Bengaluru,Biryani House,Pizza,5,184,920,41,16,945,Credit Card,Cancelled,Priority,38,Scooter,2,15.5
+UE0480,2025-07-27,Kolkata,Domino's,Biryani,5,359,1795,71,91,1775,Cash,Delivered,Standard,45,Scooter,5,10.3
+UE0481,2025-02-04,Kolkata,McDonald's,Biryani,2,217,434,23,25,432,Cash,Returned,Priority,62,Bike,1,6.8
+UE0482,2025-08-27,Bengaluru,Domino's,Beverages,5,178,890,29,133,786,Cash,Returned,Priority,64,Car,4,7.5
+UE0483,2025-08-19,Ahmedabad,Biryani House,Beverages,5,98,490,24,110,404,Cash,Delivered,Standard,22,Bike,4,11.6
+UE0484,2025-07-19,Kolkata,KFC,Beverages,3,248,744,82,110,716,Cash,Cancelled,Standard,23,Car,3,2.1
+UE0485,2025-05-26,Ahmedabad,McDonald's,Burger,3,586,1758,95,96,1757,UPI,Delivered,Priority,54,Scooter,3,16.4
+UE0486,2025-08-08,Ahmedabad,Pizza Hut,Sandwich,5,107,535,100,87,548,Debit Card,Delivered,Standard,39,Bike,1,5.5
+UE0487,2025-03-28,Mumbai,Pizza Hut,Burger,3,166,498,28,78,448,Cash,Returned,Priority,22,Car,3,10.8
+UE0488,2025-06-12,Chennai,Biryani House,Dessert,4,353,1412,22,120,1314,UPI,Cancelled,Standard,52,Car,1,13.8
+UE0489,2025-06-03,Ahmedabad,Biryani House,South Indian,3,588,1764,84,86,1762,Cash,Returned,Standard,25,Car,5,5.1
+UE0490,2025-11-16,Pune,KFC,Dessert,3,128,384,58,102,340,Debit Card,Delivered,Priority,66,Scooter,2,5.0
+UE0491,2025-06-10,Bengaluru,Biryani House,Sandwich,1,389,389,84,76,397,Debit Card,Returned,Priority,42,Car,5,15.5
+UE0492,2025-10-23,Kolkata,Burger King,Beverages,2,99,198,100,66,232,Debit Card,Returned,Priority,70,Car,2,14.8
+UE0493,2025-03-19,Hyderabad,Biryani House,Sandwich,1,285,285,66,59,292,Debit Card,Delivered,Standard,24,Scooter,2,6.1
+UE0494,2025-02-28,Delhi,Burger King,Burger,3,244,732,52,60,724,Credit Card,Cancelled,Priority,40,Scooter,2,11.6
+UE0495,2025-03-11,Mumbai,Domino's,Chinese,4,512,2048,24,51,2021,Credit Card,Returned,Standard,25,Car,3,10.2
+UE0496,2025-02-02,Chennai,Pizza Hut,Pizza,1,136,136,30,20,146,Cash,Returned,Standard,53,Bike,3,3.1
+UE0497,2025-05-09,Kolkata,KFC,South Indian,5,203,1015,86,148,953,UPI,Cancelled,Priority,64,Car,5,15.0
+UE0498,2025-04-20,Hyderabad,Cafe Coffee Day,Sandwich,2,513,1026,47,36,1037,Debit Card,Returned,Standard,21,Scooter,2,11.1
+UE0499,2025-05-23,Delhi,Pizza Hut,Beverages,1,404,404,89,108,385,Debit Card,Cancelled,Standard,45,Car,2,19.4
+UE0500,2025-07-16,Hyderabad,Pizza Hut,Pizza,5,115,575,26,61,540,Credit Card,Cancelled,Priority,31,Bike,5,18.3
+UE0501,2025-06-02,Bengaluru,Subway,Beverages,4,341,1364,58,23,1399,Debit Card,Returned,Priority,67,Bike,2,6.2
+UE0502,2025-08-05,Pune,Subway,Chinese,1,583,583,80,105,558,UPI,Cancelled,Priority,68,Car,3,14.9
+UE0503,2025-11-25,Delhi,Cafe Coffee Day,Biryani,5,414,2070,78,7,2141,UPI,Cancelled,Standard,63,Car,1,6.8
+UE0504,2025-11-29,Delhi,Biryani House,Dessert,5,164,820,34,40,814,Cash,Cancelled,Standard,30,Scooter,5,4.3
+UE0505,2025-07-08,Delhi,Biryani House,Sandwich,5,415,2075,56,50,2081,Credit Card,Delivered,Standard,20,Car,4,13.3
+UE0506,2025-01-26,Chennai,Biryani House,Chinese,2,171,342,79,25,396,Credit Card,Delivered,Priority,31,Bike,2,19.0
+UE0507,2025-12-11,Kolkata,KFC,South Indian,1,94,94,87,27,154,Credit Card,Delivered,Priority,64,Scooter,4,15.2
+UE0508,2025-05-25,Bengaluru,Biryani House,Biryani,4,213,852,75,52,875,Cash,Delivered,Standard,53,Scooter,2,19.5
+UE0509,2025-02-13,Mumbai,Cafe Coffee Day,Biryani,2,541,1082,51,94,1039,Debit Card,Returned,Priority,52,Car,4,5.0
+UE0510,2025-10-13,Mumbai,McDonald's,Dessert,4,513,2052,96,65,2083,Credit Card,Cancelled,Priority,19,Car,1,18.8
+UE0511,2025-07-15,Hyderabad,Biryani House,Dessert,5,126,630,20,64,586,Credit Card,Returned,Standard,47,Car,5,4.4
+UE0512,2025-02-15,Ahmedabad,Biryani House,Biryani,2,595,1190,83,86,1187,Debit Card,Delivered,Priority,44,Bike,2,19.6
+UE0513,2025-11-10,Hyderabad,Pizza Hut,Sandwich,4,367,1468,66,110,1424,Credit Card,Cancelled,Priority,33,Bike,3,11.6
+UE0514,2025-04-04,Mumbai,Cafe Coffee Day,Chinese,4,134,536,44,38,542,Credit Card,Returned,Priority,18,Scooter,2,3.2
+UE0515,2025-09-06,Kolkata,Cafe Coffee Day,Pizza,4,121,484,76,91,469,Credit Card,Delivered,Priority,60,Bike,5,4.9
+UE0516,2025-10-16,Bengaluru,McDonald's,Biryani,3,264,792,41,130,703,Cash,Delivered,Standard,67,Scooter,3,13.9
+UE0517,2025-07-21,Ahmedabad,KFC,Dessert,3,106,318,56,87,287,Credit Card,Delivered,Standard,58,Scooter,1,16.8
+UE0518,2025-06-18,Mumbai,Cafe Coffee Day,Dessert,4,544,2176,100,68,2208,Credit Card,Delivered,Standard,53,Car,1,6.4
+UE0519,2025-07-24,Hyderabad,Subway,South Indian,1,152,152,90,38,204,Cash,Delivered,Standard,39,Bike,1,4.1
+UE0520,2025-08-10,Hyderabad,Subway,Dessert,4,371,1484,39,30,1493,UPI,Cancelled,Standard,34,Scooter,4,9.5
+UE0521,2025-02-16,Chennai,Pizza Hut,Biryani,4,567,2268,54,144,2178,Cash,Returned,Priority,53,Bike,4,1.8
+UE0522,2025-11-19,Pune,Domino's,Beverages,3,554,1662,48,39,1671,Cash,Delivered,Priority,46,Scooter,5,3.8
+UE0523,2025-10-19,Mumbai,KFC,Burger,2,387,774,51,133,692,UPI,Returned,Priority,42,Scooter,3,2.8
+UE0524,2025-09-15,Mumbai,KFC,Beverages,5,339,1695,65,65,1695,Credit Card,Delivered,Priority,52,Bike,1,2.6
+UE0525,2025-11-16,Hyderabad,Pizza Hut,Biryani,3,401,1203,95,116,1182,Credit Card,Delivered,Standard,63,Car,4,19.7
+UE0526,2025-07-22,Pune,McDonald's,Biryani,3,188,564,75,136,503,Cash,Cancelled,Priority,16,Car,1,19.4
+UE0527,2025-06-04,Pune,Subway,Biryani,5,578,2890,58,92,2856,UPI,Delivered,Standard,59,Bike,4,14.2
+UE0528,2025-11-29,Bengaluru,Biryani House,South Indian,2,107,214,46,61,199,UPI,Cancelled,Priority,56,Bike,2,10.0
+UE0529,2025-09-06,Kolkata,McDonald's,Beverages,1,199,199,41,19,221,Credit Card,Delivered,Priority,62,Car,4,16.8
+UE0530,2025-08-01,Kolkata,Domino's,Burger,4,132,528,62,2,588,Cash,Cancelled,Priority,21,Car,4,12.2
+UE0531,2025-08-05,Ahmedabad,KFC,Chinese,5,579,2895,49,15,2929,Cash,Cancelled,Standard,48,Scooter,1,12.8
+UE0532,2025-04-09,Kolkata,Pizza Hut,Beverages,3,539,1617,75,5,1687,Credit Card,Returned,Standard,25,Car,3,18.3
+UE0533,2025-08-02,Ahmedabad,Cafe Coffee Day,Biryani,3,559,1677,36,75,1638,Credit Card,Cancelled,Standard,61,Car,4,10.2
+UE0534,2025-09-10,Hyderabad,Burger King,South Indian,2,284,568,40,125,483,UPI,Delivered,Priority,21,Scooter,4,7.8
+UE0535,2025-06-22,Chennai,KFC,South Indian,2,258,516,84,8,592,UPI,Returned,Standard,66,Scooter,1,5.9
+UE0536,2025-12-20,Pune,McDonald's,Beverages,3,443,1329,25,142,1212,Cash,Delivered,Standard,32,Car,2,12.6
+UE0537,2025-04-16,Ahmedabad,Subway,Chinese,1,122,122,84,6,200,Cash,Returned,Priority,25,Car,1,17.5
+UE0538,2025-08-13,Chennai,McDonald's,South Indian,2,452,904,62,35,931,Cash,Cancelled,Priority,22,Car,2,4.3
+UE0539,2025-03-19,Chennai,Burger King,Biryani,3,461,1383,73,92,1364,Cash,Cancelled,Priority,55,Scooter,2,19.1
+UE0540,2025-09-22,Pune,KFC,Dessert,5,450,2250,23,113,2160,Debit Card,Cancelled,Standard,24,Scooter,1,2.2
+UE0541,2025-06-01,Chennai,Biryani House,Chinese,1,234,234,93,7,320,Debit Card,Cancelled,Standard,55,Scooter,5,18.1
+UE0542,2025-10-06,Kolkata,Pizza Hut,Sandwich,5,230,1150,71,114,1107,Credit Card,Cancelled,Standard,56,Bike,2,11.2
+UE0543,2025-02-17,Hyderabad,Pizza Hut,Biryani,4,209,836,86,138,784,UPI,Delivered,Priority,33,Bike,2,16.8
+UE0544,2025-07-10,Hyderabad,Pizza Hut,Pizza,3,512,1536,84,28,1592,UPI,Returned,Standard,61,Scooter,1,6.7
+UE0545,2025-10-17,Bengaluru,Pizza Hut,Chinese,1,544,544,63,60,547,Debit Card,Returned,Standard,66,Car,5,8.2
+UE0546,2025-07-04,Kolkata,KFC,Biryani,2,187,374,61,66,369,Cash,Cancelled,Standard,52,Bike,2,2.2
+UE0547,2025-12-13,Chennai,Biryani House,Chinese,2,567,1134,47,114,1067,Cash,Returned,Priority,19,Scooter,3,14.1
+UE0548,2025-09-06,Kolkata,Subway,Pizza,4,506,2024,40,36,2028,Credit Card,Cancelled,Priority,47,Bike,2,15.2
+UE0549,2025-07-09,Hyderabad,McDonald's,Biryani,5,458,2290,35,104,2221,UPI,Cancelled,Priority,22,Scooter,1,6.8
+UE0550,2025-08-04,Mumbai,Domino's,Chinese,4,108,432,38,36,434,Credit Card,Delivered,Priority,65,Bike,5,3.3
+UE0551,2025-06-08,Kolkata,Pizza Hut,Sandwich,3,149,447,25,106,366,Cash,Returned,Standard,45,Bike,5,10.6
+UE0552,2025-02-15,Chennai,Biryani House,South Indian,4,540,2160,77,38,2199,Cash,Cancelled,Standard,70,Car,3,17.9
+UE0553,2025-10-15,Pune,KFC,South Indian,3,170,510,41,6,545,UPI,Returned,Standard,51,Scooter,3,10.6
+UE0554,2025-04-16,Bengaluru,Cafe Coffee Day,Pizza,1,203,203,88,23,268,Debit Card,Cancelled,Standard,16,Scooter,3,17.4
+UE0555,2025-09-28,Ahmedabad,Biryani House,Chinese,1,428,428,75,46,457,UPI,Delivered,Standard,41,Car,1,4.2
+UE0556,2025-07-28,Delhi,McDonald's,Dessert,2,267,534,52,22,564,Credit Card,Delivered,Standard,24,Scooter,3,8.4
+UE0557,2025-03-03,Mumbai,Burger King,South Indian,3,225,675,72,82,665,Credit Card,Cancelled,Priority,31,Bike,4,6.1
+UE0558,2025-01-15,Chennai,Burger King,Burger,3,555,1665,90,104,1651,Debit Card,Returned,Standard,19,Bike,4,15.5
+UE0559,2025-11-22,Bengaluru,Subway,Dessert,2,391,782,92,104,770,Credit Card,Delivered,Priority,43,Car,1,9.6
+UE0560,2025-01-01,Mumbai,Cafe Coffee Day,Chinese,1,555,555,99,74,580,Debit Card,Returned,Priority,56,Scooter,2,17.0
+UE0561,2025-10-16,Pune,Domino's,Pizza,2,368,736,25,41,720,Cash,Returned,Standard,62,Bike,5,14.8
+UE0562,2025-12-16,Ahmedabad,Domino's,Beverages,3,522,1566,46,129,1483,Debit Card,Delivered,Priority,66,Scooter,3,5.0
+UE0563,2025-11-08,Kolkata,McDonald's,Burger,5,416,2080,22,34,2068,Credit Card,Cancelled,Priority,56,Scooter,1,11.2
+UE0564,2025-11-04,Ahmedabad,Biryani House,Biryani,1,111,111,76,7,180,UPI,Delivered,Priority,37,Scooter,4,18.8
+UE0565,2025-12-15,Ahmedabad,Burger King,Pizza,4,89,356,48,95,309,Debit Card,Returned,Standard,16,Bike,3,19.6
+UE0566,2025-04-18,Mumbai,Burger King,Sandwich,3,117,351,55,63,343,UPI,Cancelled,Priority,60,Bike,5,11.5
+UE0567,2025-03-07,Hyderabad,Burger King,Chinese,5,259,1295,28,150,1173,Credit Card,Returned,Standard,23,Car,1,13.9
+UE0568,2025-11-25,Mumbai,Pizza Hut,Sandwich,5,338,1690,91,116,1665,Cash,Cancelled,Standard,15,Car,4,10.8
+UE0569,2025-01-25,Hyderabad,Biryani House,Beverages,4,450,1800,86,11,1875,Debit Card,Delivered,Priority,61,Bike,2,7.4
+UE0570,2025-04-11,Delhi,Pizza Hut,Chinese,5,105,525,48,108,465,UPI,Returned,Standard,19,Bike,2,10.1
+UE0571,2025-05-03,Ahmedabad,McDonald's,Dessert,1,422,422,52,63,411,Credit Card,Delivered,Priority,21,Bike,4,12.9
+UE0572,2025-06-10,Pune,Subway,Burger,5,207,1035,30,15,1050,Cash,Delivered,Priority,17,Car,4,12.9
+UE0573,2025-07-15,Chennai,KFC,Sandwich,1,184,184,27,35,176,Credit Card,Returned,Standard,18,Scooter,3,8.3
+UE0574,2025-06-18,Bengaluru,KFC,Pizza,4,183,732,63,6,789,UPI,Returned,Standard,44,Car,5,16.0
+UE0575,2025-09-04,Kolkata,Subway,South Indian,2,209,418,85,65,438,Credit Card,Delivered,Standard,37,Bike,4,6.9
+UE0576,2025-03-17,Kolkata,Domino's,Dessert,4,446,1784,59,149,1694,Debit Card,Cancelled,Standard,49,Car,2,12.1
+UE0577,2025-01-28,Chennai,Pizza Hut,South Indian,2,138,276,50,64,262,Credit Card,Returned,Standard,67,Bike,5,7.5
+UE0578,2025-10-17,Ahmedabad,Domino's,Sandwich,4,558,2232,96,84,2244,Debit Card,Delivered,Standard,69,Scooter,5,17.6
+UE0579,2025-12-21,Bengaluru,Cafe Coffee Day,South Indian,1,587,587,48,0,635,Credit Card,Cancelled,Priority,55,Car,2,8.1
+UE0580,2025-07-03,Mumbai,KFC,Biryani,4,268,1072,20,92,1000,Debit Card,Cancelled,Standard,15,Car,1,12.1
+UE0581,2025-03-31,Bengaluru,Domino's,Biryani,3,124,372,23,25,370,Debit Card,Returned,Standard,27,Bike,3,4.7
+UE0582,2025-07-14,Pune,Pizza Hut,South Indian,2,348,696,32,5,723,Debit Card,Cancelled,Standard,68,Scooter,2,16.4
+UE0583,2025-04-08,Bengaluru,Biryani House,Dessert,2,524,1048,28,30,1046,Debit Card,Returned,Priority,24,Car,2,5.6
+UE0584,2025-06-17,Bengaluru,McDonald's,Chinese,1,273,273,88,37,324,Credit Card,Returned,Priority,65,Bike,2,14.8
+UE0585,2025-07-11,Kolkata,Cafe Coffee Day,Biryani,4,146,584,41,130,495,Debit Card,Returned,Priority,39,Car,5,14.2
+UE0586,2025-11-29,Mumbai,Burger King,South Indian,4,565,2260,54,148,2166,Credit Card,Cancelled,Standard,40,Scooter,5,5.2
+UE0587,2025-05-11,Pune,Subway,Pizza,4,466,1864,93,40,1917,Debit Card,Cancelled,Priority,68,Bike,3,12.1
+UE0588,2025-07-29,Ahmedabad,Cafe Coffee Day,Dessert,4,424,1696,74,115,1655,Debit Card,Cancelled,Standard,44,Bike,4,9.4
+UE0589,2025-09-20,Pune,Domino's,South Indian,3,157,471,65,21,515,UPI,Delivered,Standard,33,Scooter,5,1.7
+UE0590,2025-12-16,Hyderabad,Burger King,Biryani,2,421,842,45,84,803,Debit Card,Delivered,Priority,31,Scooter,3,16.6
+UE0591,2025-03-18,Chennai,Burger King,South Indian,4,495,1980,94,3,2071,Credit Card,Cancelled,Standard,45,Car,5,12.2
+UE0592,2025-06-10,Bengaluru,Biryani House,Sandwich,5,559,2795,79,87,2787,Credit Card,Cancelled,Priority,65,Car,1,1.6
+UE0593,2025-06-23,Bengaluru,Biryani House,Sandwich,2,211,422,59,2,479,Cash,Returned,Priority,46,Scooter,3,12.2
+UE0594,2025-11-19,Chennai,Biryani House,South Indian,5,112,560,37,39,558,Cash,Delivered,Priority,36,Bike,5,10.0
+UE0595,2025-12-12,Delhi,McDonald's,Beverages,3,542,1626,58,23,1661,UPI,Delivered,Standard,25,Bike,1,18.3
+UE0596,2025-02-05,Kolkata,McDonald's,Dessert,4,370,1480,46,59,1467,UPI,Delivered,Priority,33,Scooter,5,8.4
+UE0597,2025-07-19,Bengaluru,Subway,South Indian,1,212,212,88,53,247,Debit Card,Cancelled,Priority,45,Bike,1,12.5
+UE0598,2025-01-04,Delhi,Cafe Coffee Day,Pizza,3,287,861,84,117,828,Cash,Returned,Standard,32,Car,2,7.2
+UE0599,2025-02-16,Hyderabad,Cafe Coffee Day,Dessert,5,582,2910,78,118,2870,Debit Card,Cancelled,Standard,51,Scooter,1,5.7
+UE0600,2025-12-24,Pune,Biryani House,Burger,5,522,2610,78,98,2590,Credit Card,Delivered,Priority,57,Car,2,11.2
+UE0601,2025-03-04,Ahmedabad,KFC,Pizza,1,302,302,83,52,333,Debit Card,Cancelled,Priority,63,Bike,5,5.8
+UE0602,2025-07-15,Ahmedabad,Biryani House,South Indian,5,125,625,79,6,698,Cash,Delivered,Standard,19,Scooter,4,3.2
+UE0603,2025-02-12,Bengaluru,Cafe Coffee Day,Biryani,2,414,828,79,124,783,Cash,Cancelled,Standard,44,Bike,1,16.9
+UE0604,2025-07-20,Delhi,KFC,Burger,5,182,910,42,75,877,Debit Card,Delivered,Priority,22,Scooter,5,4.4
+UE0605,2025-11-25,Pune,Biryani House,Chinese,1,301,301,76,89,288,Cash,Delivered,Standard,18,Bike,5,15.7
+UE0606,2025-01-09,Chennai,McDonald's,Burger,2,335,670,67,61,676,Debit Card,Delivered,Standard,27,Bike,1,19.2
+UE0607,2025-02-25,Ahmedabad,Pizza Hut,South Indian,1,251,251,41,5,287,Credit Card,Returned,Priority,41,Scooter,5,3.3
+UE0608,2025-07-25,Ahmedabad,McDonald's,Sandwich,2,188,376,65,41,400,Credit Card,Cancelled,Standard,26,Bike,1,13.5
+UE0609,2025-06-04,Kolkata,KFC,Biryani,3,457,1371,25,17,1379,Debit Card,Delivered,Priority,28,Car,4,14.2
+UE0610,2025-02-04,Ahmedabad,McDonald's,Beverages,2,420,840,42,81,801,Cash,Returned,Standard,69,Car,4,12.2
+UE0611,2025-06-08,Bengaluru,Biryani House,South Indian,1,318,318,22,78,262,UPI,Delivered,Standard,63,Scooter,1,10.5
+UE0612,2025-05-02,Kolkata,Pizza Hut,Biryani,2,235,470,68,52,486,Debit Card,Cancelled,Standard,56,Car,1,16.0
+UE0613,2025-06-25,Bengaluru,Burger King,Burger,4,375,1500,23,58,1465,Credit Card,Returned,Standard,69,Car,3,17.6
+UE0614,2025-02-03,Kolkata,KFC,South Indian,5,409,2045,43,113,1975,UPI,Returned,Standard,55,Bike,1,3.4
+UE0615,2025-08-28,Hyderabad,Subway,South Indian,2,289,578,50,129,499,Credit Card,Cancelled,Standard,20,Car,4,5.7
+UE0616,2025-02-10,Ahmedabad,Biryani House,Sandwich,3,539,1617,45,69,1593,Credit Card,Cancelled,Priority,70,Scooter,4,10.6
+UE0617,2025-08-07,Pune,Domino's,Biryani,4,239,956,81,5,1032,Credit Card,Cancelled,Priority,63,Scooter,4,6.8
+UE0618,2025-03-11,Kolkata,Burger King,Biryani,3,464,1392,91,123,1360,Credit Card,Delivered,Standard,19,Car,3,14.9
+UE0619,2025-07-16,Kolkata,Domino's,Pizza,3,583,1749,71,106,1714,Cash,Delivered,Standard,40,Scooter,3,18.7
+UE0620,2025-09-18,Kolkata,Pizza Hut,Burger,2,278,556,75,65,566,Cash,Cancelled,Standard,64,Bike,3,10.1
+UE0621,2025-12-15,Delhi,Domino's,South Indian,3,108,324,38,33,329,Credit Card,Delivered,Standard,53,Bike,4,13.2
+UE0622,2025-08-05,Delhi,Biryani House,Chinese,4,487,1948,95,20,2023,Debit Card,Returned,Priority,48,Car,2,6.9
+UE0623,2025-03-15,Hyderabad,Burger King,Sandwich,4,171,684,33,146,571,Debit Card,Delivered,Standard,64,Scooter,3,1.0
+UE0624,2025-08-09,Delhi,Subway,Dessert,1,507,507,87,106,488,Credit Card,Returned,Standard,56,Bike,3,10.2
+UE0625,2025-04-06,Bengaluru,McDonald's,Biryani,5,192,960,77,145,892,Credit Card,Cancelled,Priority,67,Scooter,2,12.9
+UE0626,2025-07-13,Pune,Domino's,Pizza,5,191,955,41,20,976,Debit Card,Delivered,Standard,33,Scooter,1,10.2
+UE0627,2025-12-07,Mumbai,KFC,South Indian,1,89,89,27,8,108,UPI,Cancelled,Priority,63,Scooter,1,10.0
+UE0628,2025-06-11,Bengaluru,Pizza Hut,Sandwich,3,519,1557,63,94,1526,Cash,Returned,Standard,58,Scooter,3,17.6
+UE0629,2025-03-13,Mumbai,KFC,Chinese,1,83,83,78,27,134,Credit Card,Cancelled,Priority,59,Car,4,14.0
+UE0630,2025-01-09,Ahmedabad,McDonald's,Dessert,4,503,2012,44,0,2056,Cash,Delivered,Priority,55,Scooter,3,15.0
+UE0631,2025-07-17,Hyderabad,Burger King,Biryani,1,436,436,74,121,389,UPI,Delivered,Priority,57,Bike,1,6.7
+UE0632,2025-12-06,Bengaluru,Burger King,South Indian,5,558,2790,41,114,2717,Credit Card,Returned,Standard,22,Bike,4,9.3
+UE0633,2025-04-23,Hyderabad,Cafe Coffee Day,Pizza,1,244,244,61,49,256,Credit Card,Returned,Priority,64,Bike,3,16.1
+UE0634,2025-07-13,Chennai,Biryani House,South Indian,3,309,927,93,16,1004,Credit Card,Cancelled,Standard,56,Scooter,3,2.7
+UE0635,2025-10-21,Ahmedabad,Subway,Dessert,1,428,428,95,48,475,Cash,Returned,Standard,62,Scooter,1,2.2
+UE0636,2025-12-14,Delhi,Burger King,Pizza,5,274,1370,69,108,1331,Cash,Delivered,Priority,35,Scooter,3,3.7
+UE0637,2025-05-26,Delhi,McDonald's,Dessert,3,304,912,83,116,879,Debit Card,Returned,Standard,24,Scooter,5,19.9
+UE0638,2025-12-27,Chennai,McDonald's,Dessert,5,569,2845,100,55,2890,Credit Card,Returned,Standard,46,Car,3,18.8
+UE0639,2025-06-03,Delhi,McDonald's,Sandwich,2,133,266,42,62,246,Debit Card,Cancelled,Priority,61,Scooter,4,15.4
+UE0640,2025-12-25,Chennai,KFC,Biryani,4,153,612,87,72,627,Debit Card,Returned,Standard,33,Car,2,6.8
+UE0641,2025-04-18,Bengaluru,Burger King,Burger,2,220,440,76,123,393,Debit Card,Returned,Standard,33,Car,2,15.9
+UE0642,2025-07-02,Kolkata,Subway,Burger,2,465,930,74,43,961,UPI,Returned,Priority,18,Car,1,9.2
+UE0643,2025-07-23,Kolkata,Domino's,Biryani,2,493,986,51,8,1029,Cash,Returned,Standard,22,Scooter,2,17.4
+UE0644,2025-03-03,Pune,KFC,Pizza,4,361,1444,100,113,1431,Cash,Returned,Standard,38,Bike,1,12.2
+UE0645,2025-04-03,Chennai,Cafe Coffee Day,Sandwich,5,571,2855,55,24,2886,Debit Card,Returned,Standard,65,Bike,5,7.2
+UE0646,2025-10-02,Kolkata,KFC,Pizza,5,269,1345,71,5,1411,Credit Card,Returned,Standard,40,Bike,5,17.4
+UE0647,2025-03-04,Mumbai,Subway,South Indian,2,85,170,91,28,233,Credit Card,Delivered,Priority,66,Bike,3,2.6
+UE0648,2025-08-05,Mumbai,Burger King,Chinese,1,598,598,58,93,563,UPI,Returned,Priority,49,Car,2,11.1
+UE0649,2025-10-03,Bengaluru,KFC,Burger,2,582,1164,60,133,1091,Credit Card,Delivered,Standard,37,Bike,5,6.7
+UE0650,2025-07-03,Hyderabad,Subway,Sandwich,2,217,434,97,141,390,UPI,Returned,Priority,28,Scooter,5,8.3
+UE0651,2025-12-22,Delhi,Burger King,Pizza,2,489,978,78,21,1035,Debit Card,Returned,Standard,31,Car,4,8.1
+UE0652,2025-07-14,Mumbai,Burger King,Pizza,5,247,1235,73,39,1269,Debit Card,Delivered,Standard,35,Car,4,11.4
+UE0653,2025-03-16,Bengaluru,Domino's,Burger,1,417,417,31,92,356,UPI,Cancelled,Standard,36,Scooter,3,19.1
+UE0654,2025-02-18,Ahmedabad,Domino's,Chinese,1,259,259,87,39,307,UPI,Delivered,Standard,52,Scooter,4,19.0
+UE0655,2025-07-26,Kolkata,Subway,Chinese,4,265,1060,64,136,988,UPI,Returned,Standard,50,Car,5,3.4
+UE0656,2025-12-14,Chennai,Cafe Coffee Day,Biryani,4,353,1412,26,94,1344,Cash,Cancelled,Priority,60,Car,2,6.4
+UE0657,2025-06-10,Pune,KFC,Pizza,4,314,1256,59,22,1293,Credit Card,Delivered,Standard,34,Car,4,2.1
+UE0658,2025-03-11,Kolkata,Cafe Coffee Day,Pizza,3,584,1752,21,108,1665,Cash,Delivered,Standard,58,Car,5,1.1
+UE0659,2025-01-22,Kolkata,Subway,South Indian,4,433,1732,51,135,1648,Credit Card,Delivered,Priority,58,Bike,5,10.8
+UE0660,2025-02-27,Ahmedabad,Burger King,Pizza,1,512,512,83,97,498,Debit Card,Cancelled,Priority,25,Scooter,3,6.0
+UE0661,2025-01-19,Kolkata,Cafe Coffee Day,Burger,1,483,483,47,78,452,Debit Card,Delivered,Priority,56,Scooter,5,6.7
+UE0662,2025-07-25,Ahmedabad,McDonald's,Pizza,1,85,85,64,28,121,Cash,Cancelled,Standard,61,Bike,2,11.1
+UE0663,2025-12-03,Hyderabad,Burger King,Beverages,2,500,1000,35,124,911,Cash,Cancelled,Priority,15,Scooter,2,9.1
+UE0664,2025-03-24,Delhi,Pizza Hut,Sandwich,2,355,710,33,112,631,UPI,Cancelled,Standard,57,Bike,4,4.6
+UE0665,2025-01-17,Delhi,Burger King,Beverages,1,216,216,70,53,233,Debit Card,Delivered,Priority,62,Scooter,3,11.5
+UE0666,2025-03-09,Pune,KFC,Burger,2,412,824,71,128,767,Credit Card,Delivered,Priority,61,Car,4,1.3
+UE0667,2025-08-11,Kolkata,Domino's,Chinese,2,133,266,63,54,275,Cash,Delivered,Priority,53,Bike,1,12.7
+UE0668,2025-05-15,Bengaluru,Biryani House,South Indian,5,271,1355,51,71,1335,Cash,Returned,Standard,64,Car,1,14.9
+UE0669,2025-03-09,Chennai,McDonald's,Chinese,5,265,1325,44,38,1331,Credit Card,Delivered,Priority,29,Bike,1,12.7
+UE0670,2025-12-25,Bengaluru,Burger King,Dessert,1,132,132,68,26,174,Cash,Cancelled,Standard,48,Car,3,9.1
+UE0671,2025-06-29,Chennai,Burger King,Dessert,1,391,391,34,68,357,UPI,Delivered,Standard,38,Bike,3,2.0
+UE0672,2025-02-21,Chennai,Subway,Chinese,3,297,891,56,120,827,Cash,Cancelled,Priority,32,Scooter,5,3.1
+UE0673,2025-10-29,Ahmedabad,Burger King,Chinese,1,213,213,62,46,229,Credit Card,Returned,Priority,62,Bike,3,17.9
+UE0674,2025-02-20,Pune,Pizza Hut,Chinese,2,203,406,25,48,383,Cash,Delivered,Standard,27,Bike,4,3.4
+UE0675,2025-11-19,Pune,Biryani House,Pizza,4,338,1352,91,88,1355,Cash,Cancelled,Standard,38,Bike,4,12.4
+UE0676,2025-07-23,Kolkata,KFC,Biryani,2,376,752,25,144,633,Cash,Returned,Priority,18,Car,2,15.8
+UE0677,2025-10-20,Bengaluru,McDonald's,Beverages,4,358,1432,46,47,1431,Debit Card,Cancelled,Standard,15,Scooter,2,14.5
+UE0678,2025-05-02,Hyderabad,McDonald's,Biryani,5,201,1005,41,57,989,Debit Card,Delivered,Priority,17,Bike,5,13.2
+UE0679,2025-11-20,Ahmedabad,Pizza Hut,Pizza,2,295,590,88,29,649,Debit Card,Returned,Standard,15,Scooter,3,18.1
+UE0680,2025-04-23,Hyderabad,Subway,Chinese,3,412,1236,27,2,1261,UPI,Returned,Standard,67,Car,3,15.2
+UE0681,2025-04-23,Ahmedabad,Domino's,South Indian,4,343,1372,100,141,1331,Cash,Delivered,Priority,28,Bike,4,14.9
+UE0682,2025-04-03,Kolkata,Subway,Biryani,4,457,1828,38,122,1744,Credit Card,Returned,Priority,20,Car,4,4.4
+UE0683,2025-12-18,Bengaluru,KFC,Biryani,3,101,303,59,20,342,UPI,Cancelled,Standard,26,Scooter,4,18.3
+UE0684,2025-11-05,Pune,Biryani House,Sandwich,4,182,728,87,35,780,UPI,Delivered,Standard,61,Car,1,18.8
+UE0685,2025-01-07,Mumbai,KFC,Dessert,2,334,668,30,68,630,UPI,Delivered,Standard,24,Scooter,5,15.4
+UE0686,2025-05-05,Mumbai,Domino's,Pizza,4,247,988,59,84,963,UPI,Delivered,Standard,45,Car,2,6.6
+UE0687,2025-04-27,Chennai,Biryani House,Biryani,5,505,2525,38,0,2563,Debit Card,Returned,Priority,29,Bike,1,18.5
+UE0688,2025-02-22,Hyderabad,Pizza Hut,Pizza,4,195,780,82,43,819,Debit Card,Delivered,Priority,22,Bike,2,18.0
+UE0689,2025-11-04,Delhi,Biryani House,Biryani,5,234,1170,42,109,1103,Debit Card,Returned,Priority,48,Scooter,3,17.6
+UE0690,2025-01-02,Delhi,Subway,Dessert,3,591,1773,67,67,1773,Credit Card,Cancelled,Priority,66,Car,1,16.1
+UE0691,2025-03-16,Pune,Pizza Hut,Biryani,4,148,592,34,147,479,Credit Card,Cancelled,Priority,42,Scooter,3,10.4
+UE0692,2025-07-16,Chennai,Cafe Coffee Day,Beverages,4,503,2012,97,85,2024,Credit Card,Cancelled,Standard,23,Car,2,14.6
+UE0693,2025-04-15,Mumbai,Pizza Hut,Beverages,5,304,1520,31,60,1491,Credit Card,Delivered,Standard,38,Scooter,1,7.9
+UE0694,2025-08-04,Bengaluru,Burger King,South Indian,2,381,762,78,36,804,UPI,Returned,Standard,68,Bike,5,19.3
+UE0695,2025-12-26,Pune,KFC,Beverages,2,466,932,23,108,847,Credit Card,Delivered,Standard,38,Scooter,1,3.7
+UE0696,2025-03-18,Delhi,Cafe Coffee Day,Biryani,2,158,316,21,72,265,Debit Card,Cancelled,Priority,68,Car,4,7.4
+UE0697,2025-11-06,Delhi,Subway,Burger,1,373,373,34,19,388,Cash,Cancelled,Priority,18,Car,1,14.5
+UE0698,2025-05-20,Pune,Biryani House,Biryani,3,593,1779,59,58,1780,Credit Card,Cancelled,Standard,42,Bike,2,8.5
+UE0699,2025-07-14,Delhi,McDonald's,Dessert,5,159,795,79,122,752,Cash,Delivered,Priority,35,Bike,4,3.0
+UE0700,2025-10-05,Pune,KFC,South Indian,3,423,1269,23,61,1231,UPI,Cancelled,Standard,33,Car,2,4.8
+UE0701,2025-01-23,Kolkata,McDonald's,Burger,1,326,326,54,10,370,Debit Card,Delivered,Priority,51,Bike,5,19.6
+UE0702,2025-07-02,Delhi,KFC,Dessert,3,487,1461,84,49,1496,Cash,Returned,Standard,35,Car,4,16.3
+UE0703,2025-01-20,Hyderabad,Subway,Biryani,2,104,208,95,48,255,Cash,Delivered,Standard,45,Car,5,5.4
+UE0704,2025-11-30,Ahmedabad,Cafe Coffee Day,Biryani,2,224,448,40,128,360,Debit Card,Cancelled,Priority,48,Car,5,17.3
+UE0705,2025-11-07,Pune,Subway,Beverages,4,120,480,69,61,488,UPI,Delivered,Standard,28,Scooter,5,11.4
+UE0706,2025-06-01,Delhi,KFC,Chinese,1,590,590,32,116,506,Debit Card,Cancelled,Standard,35,Bike,2,4.4
+UE0707,2025-11-29,Delhi,KFC,Beverages,4,344,1376,80,65,1391,UPI,Cancelled,Priority,63,Scooter,4,8.8
+UE0708,2025-06-10,Ahmedabad,KFC,Sandwich,5,212,1060,76,93,1043,Cash,Cancelled,Standard,47,Car,5,19.6
+UE0709,2025-05-29,Chennai,Subway,Sandwich,1,330,330,91,1,420,UPI,Delivered,Priority,24,Scooter,1,13.7
+UE0710,2025-02-25,Pune,Subway,Pizza,3,557,1671,79,136,1614,Cash,Cancelled,Standard,67,Scooter,4,7.2
+UE0711,2025-02-28,Hyderabad,Cafe Coffee Day,Burger,3,430,1290,97,124,1263,Credit Card,Cancelled,Standard,28,Car,4,5.1
+UE0712,2025-08-09,Kolkata,Burger King,Burger,5,112,560,96,97,559,Credit Card,Delivered,Priority,18,Scooter,3,5.8
+UE0713,2025-02-11,Hyderabad,Cafe Coffee Day,Sandwich,2,165,330,38,8,360,Credit Card,Returned,Priority,32,Bike,4,16.8
+UE0714,2025-06-28,Chennai,Cafe Coffee Day,Beverages,1,518,518,63,76,505,Credit Card,Returned,Priority,25,Scooter,2,18.3
+UE0715,2025-04-12,Pune,Subway,Dessert,5,478,2390,21,143,2268,Debit Card,Delivered,Standard,65,Scooter,5,18.7
+UE0716,2025-01-02,Kolkata,Subway,Beverages,4,404,1616,34,104,1546,UPI,Delivered,Standard,31,Car,5,19.6
+UE0717,2025-04-18,Bengaluru,McDonald's,Dessert,4,250,1000,96,96,1000,Debit Card,Delivered,Priority,28,Scooter,3,10.5
+UE0718,2025-06-30,Chennai,Pizza Hut,Pizza,1,591,591,78,105,564,Credit Card,Cancelled,Priority,41,Scooter,3,4.4
+UE0719,2025-12-04,Chennai,Domino's,Pizza,5,246,1230,89,111,1208,UPI,Delivered,Standard,39,Car,3,1.3
+UE0720,2025-09-15,Mumbai,Domino's,Sandwich,4,186,744,83,139,688,Credit Card,Delivered,Priority,21,Car,4,8.2
+UE0721,2025-07-31,Chennai,McDonald's,Dessert,2,560,1120,35,89,1066,Credit Card,Returned,Priority,65,Scooter,4,17.7
+UE0722,2025-01-17,Mumbai,McDonald's,Biryani,3,394,1182,73,61,1194,Debit Card,Returned,Priority,15,Scooter,4,4.2
+UE0723,2025-11-12,Chennai,McDonald's,Sandwich,5,520,2600,50,142,2508,Credit Card,Returned,Priority,40,Car,2,4.3
+UE0724,2025-09-16,Pune,Biryani House,Chinese,3,242,726,75,59,742,Credit Card,Cancelled,Standard,21,Bike,2,2.8
+UE0725,2025-01-15,Pune,Biryani House,Burger,4,91,364,100,98,366,Credit Card,Cancelled,Priority,52,Bike,2,5.6
+UE0726,2025-07-13,Hyderabad,McDonald's,Chinese,2,384,768,44,137,675,UPI,Delivered,Standard,68,Car,2,19.7
+UE0727,2025-05-25,Hyderabad,Subway,Pizza,1,193,193,78,15,256,UPI,Cancelled,Priority,21,Bike,2,8.4
+UE0728,2025-04-18,Chennai,Biryani House,Dessert,4,102,408,72,18,462,Cash,Delivered,Standard,46,Scooter,1,1.2
+UE0729,2025-11-11,Mumbai,Subway,Chinese,2,112,224,35,43,216,UPI,Delivered,Standard,37,Car,4,1.4
+UE0730,2025-01-16,Ahmedabad,Subway,South Indian,5,236,1180,47,93,1134,UPI,Returned,Standard,22,Scooter,2,6.2
+UE0731,2025-08-28,Kolkata,Biryani House,Sandwich,2,174,348,64,90,322,Credit Card,Cancelled,Standard,50,Bike,3,14.1
+UE0732,2025-06-09,Delhi,Burger King,Beverages,3,482,1446,33,149,1330,Cash,Cancelled,Priority,65,Car,5,15.2
+UE0733,2025-10-18,Ahmedabad,Pizza Hut,Pizza,3,190,570,97,98,569,Cash,Delivered,Standard,42,Car,2,5.8
+UE0734,2025-01-16,Pune,Subway,Dessert,4,380,1520,97,135,1482,Cash,Delivered,Priority,37,Bike,4,2.4
+UE0735,2025-06-13,Mumbai,Pizza Hut,South Indian,3,460,1380,38,80,1338,Cash,Returned,Priority,22,Bike,1,11.7
+UE0736,2025-02-22,Hyderabad,KFC,Sandwich,4,370,1480,97,54,1523,Cash,Cancelled,Priority,48,Bike,2,4.7
+UE0737,2025-03-05,Kolkata,Subway,Dessert,4,590,2360,25,70,2315,Cash,Delivered,Standard,41,Scooter,1,1.3
+UE0738,2025-01-19,Mumbai,Pizza Hut,Burger,5,84,420,79,72,427,UPI,Cancelled,Standard,23,Scooter,4,14.7
+UE0739,2025-06-10,Kolkata,McDonald's,Sandwich,3,404,1212,64,102,1174,Debit Card,Returned,Priority,20,Scooter,5,17.1
+UE0740,2025-01-25,Mumbai,Subway,Pizza,1,462,462,99,26,535,Debit Card,Returned,Priority,16,Bike,2,4.2
+UE0741,2025-05-13,Mumbai,KFC,Burger,2,457,914,88,1,1001,Debit Card,Delivered,Priority,59,Scooter,1,14.1
+UE0742,2025-03-03,Delhi,Pizza Hut,Biryani,4,356,1424,41,35,1430,Cash,Returned,Priority,52,Car,4,3.3
+UE0743,2025-05-24,Ahmedabad,Cafe Coffee Day,South Indian,5,326,1630,93,122,1601,UPI,Cancelled,Priority,57,Car,4,2.6
+UE0744,2025-01-31,Bengaluru,McDonald's,South Indian,5,328,1640,46,19,1667,Cash,Cancelled,Standard,19,Scooter,4,3.0
+UE0745,2025-09-16,Pune,Subway,South Indian,2,400,800,59,116,743,Debit Card,Cancelled,Priority,56,Car,2,10.8
+UE0746,2025-12-18,Hyderabad,KFC,Biryani,4,272,1088,28,71,1045,Cash,Delivered,Standard,42,Bike,2,1.3
+UE0747,2025-08-20,Ahmedabad,Domino's,Pizza,4,271,1084,54,7,1131,UPI,Cancelled,Priority,45,Bike,5,3.9
+UE0748,2025-05-20,Ahmedabad,KFC,Burger,5,521,2605,85,85,2605,Cash,Returned,Priority,18,Bike,4,6.6
+UE0749,2025-09-10,Chennai,KFC,Burger,4,260,1040,96,70,1066,Credit Card,Delivered,Standard,48,Bike,5,2.0
+UE0750,2025-05-22,Bengaluru,Biryani House,Sandwich,1,352,352,50,8,394,Cash,Delivered,Standard,49,Car,1,16.7
+UE0751,2025-06-27,Hyderabad,Domino's,Burger,3,587,1761,46,43,1764,UPI,Delivered,Priority,65,Car,2,6.8
+UE0752,2025-06-20,Kolkata,Subway,Burger,2,254,508,60,17,551,Cash,Cancelled,Priority,25,Bike,2,4.4
+UE0753,2025-08-31,Mumbai,Cafe Coffee Day,South Indian,3,158,474,41,2,513,Cash,Delivered,Standard,53,Bike,3,11.8
+UE0754,2025-02-18,Pune,Domino's,Dessert,3,313,939,87,128,898,Cash,Cancelled,Priority,25,Car,2,5.9
+UE0755,2025-06-04,Ahmedabad,Cafe Coffee Day,Pizza,4,339,1356,66,117,1305,Debit Card,Returned,Standard,15,Bike,3,19.6
+UE0756,2025-10-23,Chennai,Pizza Hut,South Indian,2,225,450,65,127,388,UPI,Delivered,Priority,16,Car,2,3.1
+UE0757,2025-06-19,Chennai,Biryani House,Chinese,3,540,1620,87,44,1663,Debit Card,Delivered,Standard,31,Car,3,10.9
+UE0758,2025-05-28,Pune,McDonald's,Beverages,3,205,615,75,116,574,Credit Card,Cancelled,Standard,51,Car,3,19.4
+UE0759,2025-05-31,Mumbai,Cafe Coffee Day,Burger,5,246,1230,58,124,1164,Credit Card,Cancelled,Standard,33,Bike,1,10.3
+UE0760,2025-03-12,Ahmedabad,Domino's,Biryani,1,520,520,65,0,585,UPI,Returned,Priority,18,Bike,3,19.9
+UE0761,2025-01-17,Kolkata,Pizza Hut,South Indian,2,522,1044,94,20,1118,Cash,Cancelled,Priority,33,Bike,2,18.0
+UE0762,2025-10-24,Delhi,Burger King,Chinese,3,398,1194,42,144,1092,Credit Card,Cancelled,Standard,42,Scooter,3,6.8
+UE0763,2025-02-19,Delhi,Cafe Coffee Day,Dessert,3,552,1656,89,46,1699,Debit Card,Cancelled,Priority,39,Scooter,4,9.9
+UE0764,2025-02-15,Delhi,Domino's,South Indian,4,552,2208,23,143,2088,Debit Card,Delivered,Priority,16,Bike,4,15.4
+UE0765,2025-08-24,Mumbai,KFC,Burger,4,208,832,71,1,902,Debit Card,Returned,Standard,44,Scooter,5,12.3
+UE0766,2025-12-12,Mumbai,Burger King,Biryani,3,573,1719,62,15,1766,Cash,Delivered,Standard,22,Car,5,13.2
+UE0767,2025-09-06,Bengaluru,KFC,Pizza,2,388,776,100,79,797,UPI,Delivered,Standard,61,Car,1,2.8
+UE0768,2025-08-16,Chennai,McDonald's,Pizza,2,186,372,80,3,449,Debit Card,Cancelled,Priority,68,Bike,5,16.6
+UE0769,2025-03-05,Chennai,Subway,Burger,5,346,1730,98,112,1716,Credit Card,Delivered,Standard,69,Bike,5,10.7
+UE0770,2025-12-08,Pune,Cafe Coffee Day,Dessert,5,285,1425,80,122,1383,Debit Card,Cancelled,Priority,33,Car,3,16.2
+UE0771,2025-08-23,Pune,Biryani House,Burger,4,506,2024,74,37,2061,Debit Card,Delivered,Priority,16,Bike,3,18.3
+UE0772,2025-03-23,Ahmedabad,Burger King,Dessert,3,222,666,79,117,628,Cash,Returned,Standard,32,Bike,1,13.5
+UE0773,2025-07-21,Pune,Cafe Coffee Day,Sandwich,3,427,1281,78,35,1324,Cash,Returned,Standard,32,Car,3,14.5
+UE0774,2025-06-28,Chennai,KFC,Burger,5,345,1725,36,82,1679,UPI,Returned,Standard,52,Bike,5,2.8
+UE0775,2025-05-02,Pune,Subway,Sandwich,1,591,591,80,82,589,Cash,Delivered,Standard,63,Car,2,5.8
+UE0776,2025-11-20,Mumbai,Subway,Dessert,1,154,154,76,48,182,UPI,Returned,Priority,38,Scooter,5,3.5
+UE0777,2025-12-14,Hyderabad,Burger King,South Indian,5,284,1420,45,64,1401,Credit Card,Cancelled,Standard,46,Bike,4,12.1
+UE0778,2025-07-28,Pune,Pizza Hut,Biryani,1,288,288,24,17,295,Cash,Delivered,Standard,15,Car,3,16.7
+UE0779,2025-02-04,Kolkata,Biryani House,Sandwich,5,440,2200,65,143,2122,UPI,Returned,Standard,69,Bike,2,15.9
+UE0780,2025-11-04,Ahmedabad,McDonald's,South Indian,3,183,549,35,127,457,Debit Card,Cancelled,Priority,29,Car,1,7.8
+UE0781,2025-09-23,Hyderabad,Biryani House,Burger,2,374,748,29,136,641,UPI,Returned,Priority,51,Scooter,2,13.4
+UE0782,2025-01-31,Delhi,Burger King,Dessert,1,426,426,73,66,433,UPI,Delivered,Priority,27,Bike,3,16.3
+UE0783,2025-11-10,Pune,Cafe Coffee Day,Biryani,5,116,580,64,18,626,Debit Card,Returned,Standard,41,Bike,5,1.7
+UE0784,2025-04-27,Mumbai,McDonald's,Burger,5,310,1550,64,110,1504,Credit Card,Returned,Priority,45,Car,3,14.0
+UE0785,2025-12-23,Delhi,Biryani House,Sandwich,1,573,573,26,99,500,Credit Card,Delivered,Priority,64,Bike,4,18.0
+UE0786,2025-05-02,Bengaluru,KFC,Burger,3,440,1320,44,87,1277,Credit Card,Cancelled,Standard,42,Bike,1,17.6
+UE0787,2025-04-03,Hyderabad,McDonald's,Dessert,2,138,276,29,7,298,Debit Card,Returned,Standard,23,Scooter,4,3.5
+UE0788,2025-10-06,Bengaluru,Cafe Coffee Day,Dessert,4,570,2280,35,19,2296,Credit Card,Cancelled,Priority,19,Scooter,3,15.8
+UE0789,2025-09-15,Pune,McDonald's,Dessert,3,330,990,87,68,1009,Cash,Returned,Priority,35,Scooter,5,2.5
+UE0790,2025-07-10,Delhi,McDonald's,South Indian,2,316,632,59,141,550,Cash,Returned,Priority,28,Bike,1,1.4
+UE0791,2025-02-13,Mumbai,Domino's,Sandwich,1,356,356,55,75,336,Cash,Delivered,Priority,39,Scooter,3,9.4
+UE0792,2025-09-30,Mumbai,Domino's,Burger,2,290,580,68,47,601,Debit Card,Delivered,Priority,57,Scooter,4,16.4
+UE0793,2025-08-11,Chennai,McDonald's,Pizza,5,301,1505,23,87,1441,Cash,Returned,Priority,61,Car,5,9.8
+UE0794,2025-03-09,Mumbai,Domino's,Chinese,5,346,1730,40,97,1673,UPI,Delivered,Priority,44,Scooter,2,11.9
+UE0795,2025-12-01,Mumbai,KFC,Chinese,1,360,360,66,34,392,Debit Card,Cancelled,Standard,57,Scooter,3,9.8
+UE0796,2025-11-23,Bengaluru,Biryani House,Burger,4,89,356,79,4,431,UPI,Cancelled,Priority,37,Bike,4,9.4
+UE0797,2025-11-19,Delhi,Subway,Burger,3,362,1086,53,126,1013,Credit Card,Delivered,Standard,23,Bike,2,14.0
+UE0798,2025-02-01,Hyderabad,Domino's,Burger,4,404,1616,25,141,1500,Debit Card,Returned,Standard,60,Car,2,5.5
+UE0799,2025-02-09,Bengaluru,Burger King,Dessert,1,159,159,84,28,215,Debit Card,Returned,Priority,22,Bike,5,13.2
+UE0800,2025-06-21,Chennai,Pizza Hut,Beverages,3,226,678,23,83,618,Debit Card,Returned,Standard,53,Bike,3,8.0
+UE0801,2025-04-19,Ahmedabad,Pizza Hut,South Indian,3,233,699,95,6,788,Cash,Returned,Standard,21,Car,5,14.8
+UE0802,2025-10-22,Chennai,KFC,Burger,4,160,640,29,57,612,Cash,Returned,Priority,51,Scooter,5,6.1
+UE0803,2025-04-29,Kolkata,Pizza Hut,Pizza,5,380,1900,51,84,1867,Credit Card,Cancelled,Priority,30,Scooter,3,2.5
+UE0804,2025-11-06,Bengaluru,Cafe Coffee Day,Sandwich,5,597,2985,29,92,2922,Credit Card,Returned,Standard,56,Car,4,5.7
+UE0805,2025-06-24,Ahmedabad,KFC,Pizza,4,221,884,97,66,915,Cash,Cancelled,Standard,65,Car,3,10.4
+UE0806,2025-08-03,Hyderabad,Cafe Coffee Day,Pizza,2,264,528,78,3,603,Credit Card,Delivered,Priority,25,Bike,1,14.1
+UE0807,2025-07-01,Delhi,Biryani House,South Indian,1,215,215,85,67,233,Debit Card,Delivered,Priority,39,Scooter,4,12.2
+UE0808,2025-08-18,Chennai,Cafe Coffee Day,Sandwich,5,190,950,25,18,957,Debit Card,Cancelled,Standard,62,Car,3,4.5
+UE0809,2025-07-09,Kolkata,Biryani House,Dessert,5,165,825,39,1,863,Cash,Delivered,Priority,52,Bike,5,5.4
+UE0810,2025-10-24,Chennai,Domino's,Dessert,4,429,1716,26,144,1598,Cash,Cancelled,Standard,48,Bike,5,1.8
+UE0811,2025-06-10,Pune,Pizza Hut,Chinese,2,520,1040,86,71,1055,Credit Card,Delivered,Priority,51,Scooter,5,10.2
+UE0812,2025-04-29,Hyderabad,Subway,Pizza,2,253,506,56,66,496,Credit Card,Returned,Standard,53,Bike,1,12.4
+UE0813,2025-07-09,Bengaluru,Domino's,Sandwich,1,279,279,20,62,237,Cash,Returned,Standard,68,Scooter,1,6.6
+UE0814,2025-02-14,Delhi,Domino's,Pizza,1,202,202,76,55,223,Debit Card,Delivered,Standard,46,Car,3,2.4
+UE0815,2025-12-11,Pune,Pizza Hut,Burger,2,599,1198,62,70,1190,Cash,Delivered,Priority,44,Bike,5,17.0
+UE0816,2025-04-23,Bengaluru,Domino's,Beverages,1,88,88,51,4,135,Credit Card,Cancelled,Standard,52,Car,4,10.4
+UE0817,2025-01-02,Chennai,KFC,Beverages,2,283,566,31,132,465,Credit Card,Returned,Standard,69,Bike,2,8.9
+UE0818,2025-09-05,Delhi,Domino's,South Indian,3,469,1407,100,149,1358,Debit Card,Returned,Priority,30,Scooter,3,16.1
+UE0819,2025-04-23,Pune,Domino's,Sandwich,4,445,1780,89,123,1746,Cash,Cancelled,Standard,33,Car,1,9.1
+UE0820,2025-12-27,Delhi,Cafe Coffee Day,Beverages,2,555,1110,60,29,1141,Cash,Returned,Standard,37,Bike,4,6.5
+UE0821,2025-05-14,Ahmedabad,Biryani House,Sandwich,5,300,1500,72,15,1557,Cash,Cancelled,Priority,50,Scooter,3,18.3
+UE0822,2025-06-07,Kolkata,Biryani House,South Indian,3,577,1731,48,86,1693,Credit Card,Returned,Standard,55,Car,1,3.1
+UE0823,2025-07-14,Pune,Pizza Hut,Dessert,5,417,2085,36,138,1983,UPI,Returned,Standard,16,Car,1,5.0
+UE0824,2025-05-29,Delhi,Pizza Hut,Dessert,5,283,1415,40,137,1318,Cash,Delivered,Standard,40,Bike,2,1.7
+UE0825,2025-01-22,Delhi,Domino's,Chinese,1,184,184,84,25,243,UPI,Delivered,Standard,65,Bike,4,6.2
+UE0826,2025-02-13,Pune,KFC,Sandwich,1,466,466,71,33,504,UPI,Delivered,Standard,67,Bike,3,15.0
+UE0827,2025-08-06,Mumbai,Domino's,Chinese,4,278,1112,97,79,1130,Cash,Delivered,Standard,65,Scooter,3,19.4
+UE0828,2025-04-24,Chennai,Domino's,Beverages,5,562,2810,68,74,2804,Debit Card,Returned,Standard,42,Scooter,1,1.3
+UE0829,2025-08-20,Bengaluru,McDonald's,Sandwich,4,483,1932,67,139,1860,Credit Card,Cancelled,Priority,60,Scooter,1,11.7
+UE0830,2025-03-28,Bengaluru,Cafe Coffee Day,South Indian,3,420,1260,38,21,1277,UPI,Delivered,Priority,21,Car,5,16.9
+UE0831,2025-06-09,Ahmedabad,Subway,Burger,5,318,1590,27,126,1491,Debit Card,Returned,Priority,31,Bike,4,6.1
+UE0832,2025-06-14,Kolkata,Cafe Coffee Day,Pizza,2,580,1160,89,127,1122,UPI,Cancelled,Standard,35,Scooter,2,3.4
+UE0833,2025-08-13,Pune,McDonald's,Sandwich,1,245,245,86,15,316,Cash,Delivered,Priority,25,Bike,2,15.2
+UE0834,2025-08-11,Hyderabad,Domino's,Dessert,5,508,2540,71,2,2609,Debit Card,Returned,Standard,33,Bike,1,6.5
+UE0835,2025-04-18,Ahmedabad,Subway,Biryani,2,460,920,86,64,942,Cash,Delivered,Priority,45,Scooter,4,4.4
+UE0836,2025-04-13,Pune,Cafe Coffee Day,Dessert,4,148,592,20,79,533,UPI,Delivered,Priority,59,Car,2,4.0
+UE0837,2025-05-26,Chennai,Domino's,Dessert,3,311,933,64,3,994,Cash,Cancelled,Standard,27,Bike,3,12.3
+UE0838,2025-02-22,Delhi,Biryani House,Dessert,1,301,301,55,22,334,Debit Card,Returned,Priority,31,Bike,5,4.2
+UE0839,2025-09-01,Mumbai,Pizza Hut,Pizza,2,301,602,31,37,596,UPI,Delivered,Priority,24,Scooter,2,13.6
+UE0840,2025-07-21,Chennai,Biryani House,Beverages,3,389,1167,84,30,1221,Debit Card,Cancelled,Priority,30,Car,5,2.5
+UE0841,2025-08-12,Kolkata,Cafe Coffee Day,Chinese,5,299,1495,41,71,1465,UPI,Returned,Priority,60,Car,2,7.6
+UE0842,2025-04-20,Bengaluru,Biryani House,Dessert,1,454,454,79,88,445,Credit Card,Returned,Standard,61,Bike,4,9.4
+UE0843,2025-02-18,Ahmedabad,Domino's,Burger,5,279,1395,20,150,1265,Debit Card,Delivered,Priority,34,Car,3,10.1
+UE0844,2025-01-16,Kolkata,Cafe Coffee Day,Beverages,1,339,339,55,80,314,Credit Card,Cancelled,Standard,18,Bike,5,8.0
+UE0845,2025-03-03,Mumbai,Cafe Coffee Day,Burger,5,236,1180,42,33,1189,Debit Card,Delivered,Priority,20,Bike,4,13.4
+UE0846,2025-09-22,Mumbai,Biryani House,Sandwich,1,420,420,60,43,437,UPI,Delivered,Standard,52,Car,3,3.8
+UE0847,2025-11-08,Bengaluru,Biryani House,Biryani,3,165,495,42,113,424,UPI,Cancelled,Priority,17,Car,3,7.7
+UE0848,2025-02-15,Pune,KFC,Biryani,3,557,1671,92,22,1741,UPI,Delivered,Priority,51,Car,4,12.9
+UE0849,2025-08-24,Pune,Burger King,Chinese,1,253,253,21,27,247,Credit Card,Returned,Standard,55,Scooter,3,2.0
+UE0850,2025-07-31,Bengaluru,Burger King,Chinese,3,262,786,55,35,806,Credit Card,Delivered,Priority,51,Scooter,3,14.3
+UE0851,2025-06-28,Kolkata,Subway,Burger,3,174,522,82,90,514,Cash,Delivered,Standard,52,Car,3,9.2
+UE0852,2025-02-16,Bengaluru,Domino's,South Indian,3,292,876,63,128,811,Cash,Cancelled,Standard,50,Bike,3,10.8
+UE0853,2025-07-10,Chennai,McDonald's,Dessert,2,566,1132,37,119,1050,UPI,Returned,Priority,52,Bike,3,4.0
+UE0854,2025-06-06,Delhi,Cafe Coffee Day,Biryani,4,422,1688,63,25,1726,UPI,Cancelled,Priority,26,Car,3,11.9
+UE0855,2025-11-04,Ahmedabad,Cafe Coffee Day,Sandwich,4,488,1952,80,62,1970,Debit Card,Delivered,Standard,31,Car,3,3.0
+UE0856,2025-03-25,Delhi,Domino's,South Indian,4,355,1420,93,102,1411,Credit Card,Delivered,Priority,52,Bike,1,19.4
+UE0857,2025-08-24,Mumbai,Subway,South Indian,3,224,672,64,117,619,Credit Card,Cancelled,Priority,40,Bike,2,4.5
+UE0858,2025-07-11,Mumbai,Cafe Coffee Day,Biryani,2,527,1054,31,62,1023,Debit Card,Delivered,Priority,24,Car,5,14.0
+UE0859,2025-02-19,Chennai,Subway,Dessert,2,563,1126,68,118,1076,Credit Card,Cancelled,Priority,60,Scooter,2,16.6
+UE0860,2025-12-09,Mumbai,Burger King,Biryani,4,483,1932,88,18,2002,Credit Card,Cancelled,Priority,37,Scooter,4,10.5
+UE0861,2025-04-07,Mumbai,Burger King,Chinese,1,487,487,29,58,458,Cash,Delivered,Priority,23,Scooter,4,13.4
+UE0862,2025-01-18,Hyderabad,Biryani House,Biryani,4,234,936,56,79,913,Credit Card,Cancelled,Standard,39,Scooter,4,16.3
+UE0863,2025-03-07,Chennai,Cafe Coffee Day,Burger,3,183,549,71,3,617,Cash,Returned,Priority,25,Scooter,3,15.7
+UE0864,2025-09-15,Ahmedabad,Cafe Coffee Day,Dessert,3,515,1545,53,29,1569,Debit Card,Delivered,Standard,53,Scooter,4,11.1
+UE0865,2025-05-13,Bengaluru,Cafe Coffee Day,Sandwich,4,161,644,39,1,682,UPI,Cancelled,Priority,36,Bike,5,3.3
+UE0866,2025-05-10,Chennai,Pizza Hut,Chinese,4,551,2204,66,12,2258,UPI,Returned,Priority,53,Bike,3,6.6
+UE0867,2025-11-02,Pune,Pizza Hut,Burger,4,97,388,77,83,382,Cash,Delivered,Standard,34,Bike,1,11.2
+UE0868,2025-08-23,Bengaluru,Cafe Coffee Day,Burger,2,228,456,83,110,429,UPI,Cancelled,Priority,32,Bike,3,3.8
+UE0869,2025-08-05,Chennai,McDonald's,Biryani,1,471,471,85,20,536,Debit Card,Returned,Standard,36,Scooter,3,19.3
+UE0870,2025-12-22,Mumbai,Pizza Hut,Beverages,2,347,694,58,131,621,Credit Card,Cancelled,Priority,49,Car,2,14.1
+UE0871,2025-04-03,Hyderabad,Domino's,Burger,2,363,726,84,11,799,Cash,Delivered,Standard,53,Scooter,4,13.5
+UE0872,2025-04-26,Mumbai,Pizza Hut,South Indian,3,353,1059,79,81,1057,UPI,Returned,Priority,21,Car,2,14.5
+UE0873,2025-09-01,Mumbai,Pizza Hut,Dessert,4,510,2040,96,84,2052,Debit Card,Cancelled,Priority,49,Bike,4,9.8
+UE0874,2025-05-11,Chennai,McDonald's,Pizza,4,295,1180,88,43,1225,Cash,Returned,Priority,58,Bike,4,4.9
+UE0875,2025-08-20,Kolkata,McDonald's,Biryani,5,458,2290,58,74,2274,Credit Card,Returned,Priority,63,Car,3,9.2
+UE0876,2025-07-12,Delhi,Biryani House,Pizza,1,370,370,91,95,366,UPI,Cancelled,Standard,46,Bike,2,19.9
+UE0877,2025-10-09,Chennai,Pizza Hut,South Indian,5,376,1880,42,40,1882,Cash,Returned,Priority,64,Scooter,4,15.6
+UE0878,2025-09-11,Kolkata,Domino's,Beverages,1,405,405,84,100,389,Credit Card,Delivered,Priority,29,Scooter,4,1.1
+UE0879,2025-12-01,Chennai,Biryani House,Sandwich,3,555,1665,42,25,1682,Credit Card,Returned,Standard,39,Car,5,5.3
+UE0880,2025-01-12,Ahmedabad,Burger King,Biryani,5,595,2975,30,146,2859,Cash,Returned,Standard,61,Scooter,4,1.4
+UE0881,2025-03-24,Kolkata,Pizza Hut,South Indian,5,478,2390,90,130,2350,Credit Card,Cancelled,Standard,70,Scooter,2,3.5
+UE0882,2025-05-06,Kolkata,Burger King,Biryani,1,111,111,46,36,121,Cash,Returned,Standard,44,Car,4,16.9
+UE0883,2025-12-16,Chennai,Cafe Coffee Day,Sandwich,2,330,660,79,17,722,UPI,Cancelled,Priority,15,Car,1,11.2
+UE0884,2025-05-30,Chennai,McDonald's,Dessert,5,104,520,76,123,473,Cash,Returned,Priority,67,Scooter,1,16.0
+UE0885,2025-03-28,Ahmedabad,Biryani House,Dessert,1,229,229,53,74,208,Credit Card,Delivered,Priority,63,Bike,1,6.0
+UE0886,2025-05-14,Ahmedabad,Domino's,Beverages,3,155,465,78,125,418,Debit Card,Cancelled,Priority,63,Car,2,6.2
+UE0887,2025-04-24,Ahmedabad,Pizza Hut,Chinese,1,223,223,38,66,195,Debit Card,Returned,Standard,33,Car,1,13.0
+UE0888,2025-03-17,Hyderabad,Biryani House,Chinese,4,530,2120,57,39,2138,Credit Card,Delivered,Standard,62,Car,2,6.8
+UE0889,2025-09-22,Chennai,Cafe Coffee Day,Biryani,5,92,460,53,93,420,Debit Card,Returned,Standard,61,Car,5,17.2
+UE0890,2025-09-26,Kolkata,Subway,Beverages,3,463,1389,68,124,1333,Cash,Delivered,Standard,56,Scooter,2,5.3
+UE0891,2025-11-29,Bengaluru,Pizza Hut,Beverages,2,309,618,39,71,586,Cash,Returned,Standard,53,Car,1,17.1
+UE0892,2025-07-24,Pune,Pizza Hut,Pizza,5,313,1565,45,93,1517,Debit Card,Returned,Standard,57,Bike,1,9.5
+UE0893,2025-12-20,Bengaluru,Burger King,Beverages,5,333,1665,51,65,1651,Credit Card,Delivered,Priority,66,Car,2,6.3
+UE0894,2025-04-17,Bengaluru,Burger King,Beverages,2,145,290,36,66,260,Cash,Delivered,Standard,34,Scooter,1,16.0
+UE0895,2025-09-01,Bengaluru,KFC,South Indian,1,281,281,81,14,348,Cash,Cancelled,Standard,43,Car,1,9.2
+UE0896,2025-08-22,Mumbai,Domino's,Sandwich,1,533,533,44,150,427,Debit Card,Cancelled,Standard,66,Scooter,5,10.6
+UE0897,2025-05-08,Ahmedabad,Domino's,Chinese,5,370,1850,58,67,1841,Cash,Delivered,Standard,70,Scooter,5,1.1
+UE0898,2025-08-10,Hyderabad,KFC,Beverages,5,561,2805,83,41,2847,Debit Card,Returned,Standard,26,Bike,1,15.8
+UE0899,2025-09-29,Kolkata,KFC,Chinese,2,298,596,59,128,527,Credit Card,Returned,Standard,34,Scooter,3,4.0
+UE0900,2025-08-31,Chennai,Domino's,South Indian,4,255,1020,40,40,1020,Debit Card,Cancelled,Priority,35,Scooter,5,3.8
+UE0901,2025-10-16,Chennai,Biryani House,Burger,3,442,1326,60,115,1271,Cash,Delivered,Priority,34,Scooter,4,13.3
+UE0902,2025-04-17,Hyderabad,Domino's,Dessert,2,547,1094,55,4,1145,UPI,Cancelled,Priority,67,Scooter,2,7.2
+UE0903,2025-02-24,Pune,Burger King,Biryani,5,284,1420,47,128,1339,Debit Card,Returned,Priority,43,Car,3,12.3
+UE0904,2025-10-28,Chennai,McDonald's,Pizza,1,479,479,82,63,498,UPI,Returned,Priority,32,Scooter,5,11.2
+UE0905,2025-06-16,Chennai,Subway,Biryani,4,371,1484,34,120,1398,Debit Card,Returned,Standard,23,Car,1,2.7
+UE0906,2025-10-13,Hyderabad,McDonald's,Biryani,2,415,830,93,139,784,UPI,Returned,Priority,63,Scooter,3,18.2
+UE0907,2025-08-24,Ahmedabad,Pizza Hut,South Indian,4,299,1196,43,82,1157,Debit Card,Cancelled,Standard,44,Bike,2,3.3
+UE0908,2025-09-28,Mumbai,Pizza Hut,Burger,4,517,2068,70,124,2014,Cash,Delivered,Priority,66,Car,1,10.3
+UE0909,2025-10-13,Pune,Subway,Pizza,5,421,2105,28,19,2114,Cash,Returned,Standard,51,Bike,1,15.6
+UE0910,2025-11-30,Ahmedabad,KFC,Biryani,4,363,1452,79,115,1416,Debit Card,Cancelled,Priority,62,Bike,2,8.6
+UE0911,2025-04-26,Ahmedabad,Biryani House,Biryani,3,86,258,99,49,308,Debit Card,Delivered,Priority,16,Car,1,9.7
+UE0912,2025-04-16,Hyderabad,Subway,Pizza,2,443,886,93,39,940,UPI,Returned,Standard,27,Bike,2,11.3
+UE0913,2025-04-14,Hyderabad,Subway,Sandwich,1,415,415,60,58,417,Debit Card,Delivered,Standard,57,Scooter,2,1.5
+UE0914,2025-07-14,Mumbai,Cafe Coffee Day,Beverages,4,206,824,68,6,886,Cash,Delivered,Standard,43,Scooter,2,12.2
+UE0915,2025-03-04,Delhi,Burger King,Pizza,1,175,175,42,32,185,Cash,Returned,Priority,52,Car,5,19.9
+UE0916,2025-07-04,Kolkata,Domino's,Pizza,4,275,1100,46,23,1123,Cash,Delivered,Standard,66,Scooter,5,16.3
+UE0917,2025-08-11,Hyderabad,Burger King,Pizza,4,182,728,65,92,701,Cash,Cancelled,Standard,34,Scooter,1,14.9
+UE0918,2025-10-17,Mumbai,Subway,Biryani,3,126,378,38,108,308,Credit Card,Returned,Priority,30,Bike,2,2.2
+UE0919,2025-08-03,Delhi,Subway,Biryani,2,380,760,67,106,721,Credit Card,Cancelled,Standard,67,Bike,2,1.6
+UE0920,2025-11-15,Ahmedabad,McDonald's,Burger,2,393,786,71,95,762,Debit Card,Delivered,Priority,68,Bike,3,15.0
+UE0921,2025-09-26,Delhi,Subway,Pizza,2,497,994,25,138,881,UPI,Cancelled,Standard,39,Bike,5,9.0
+UE0922,2025-08-14,Delhi,McDonald's,Chinese,1,195,195,80,59,216,Cash,Cancelled,Priority,41,Bike,5,7.1
+UE0923,2025-10-20,Bengaluru,Subway,South Indian,5,454,2270,98,24,2344,Credit Card,Delivered,Standard,45,Car,4,2.6
+UE0924,2025-05-09,Delhi,Domino's,Dessert,1,493,493,56,26,523,Cash,Returned,Priority,30,Bike,2,7.2
+UE0925,2025-11-20,Mumbai,Burger King,Biryani,3,228,684,94,8,770,UPI,Delivered,Standard,62,Bike,4,4.1
+UE0926,2025-04-07,Chennai,Cafe Coffee Day,South Indian,3,91,273,93,61,305,Cash,Returned,Priority,45,Car,3,9.4
+UE0927,2025-09-07,Kolkata,KFC,Dessert,3,425,1275,63,47,1291,Debit Card,Delivered,Priority,31,Scooter,3,13.2
+UE0928,2025-03-03,Hyderabad,Subway,Dessert,5,209,1045,32,58,1019,Debit Card,Cancelled,Priority,44,Car,1,19.7
+UE0929,2025-04-10,Delhi,Burger King,Burger,1,596,596,43,101,538,Credit Card,Returned,Priority,67,Car,5,12.4
+UE0930,2025-12-22,Delhi,Pizza Hut,Biryani,2,128,256,88,46,298,UPI,Returned,Standard,49,Car,2,13.1
+UE0931,2025-04-14,Hyderabad,McDonald's,Sandwich,5,311,1555,39,138,1456,Debit Card,Cancelled,Priority,54,Scooter,4,9.9
+UE0932,2025-12-09,Hyderabad,Burger King,Pizza,2,387,774,20,19,775,UPI,Cancelled,Standard,31,Bike,5,10.1
+UE0933,2025-07-20,Bengaluru,Burger King,Dessert,2,328,656,70,40,686,UPI,Delivered,Priority,56,Bike,4,18.0
+UE0934,2025-06-17,Mumbai,KFC,Chinese,1,235,235,46,56,225,UPI,Returned,Priority,24,Bike,3,13.5
+UE0935,2025-06-24,Hyderabad,McDonald's,Sandwich,3,207,621,89,116,594,Debit Card,Delivered,Priority,24,Scooter,1,12.1
+UE0936,2025-11-05,Ahmedabad,Burger King,Beverages,4,378,1512,48,133,1427,Cash,Cancelled,Standard,21,Car,1,3.0
+UE0937,2025-12-08,Hyderabad,Pizza Hut,Pizza,3,362,1086,52,130,1008,UPI,Delivered,Priority,36,Bike,4,12.1
+UE0938,2025-10-15,Chennai,Biryani House,Burger,2,524,1048,54,26,1076,UPI,Returned,Standard,64,Car,4,2.8
+UE0939,2025-01-21,Ahmedabad,Cafe Coffee Day,Beverages,2,449,898,94,107,885,UPI,Cancelled,Priority,67,Car,4,18.3
+UE0940,2025-07-31,Mumbai,Cafe Coffee Day,Chinese,2,265,530,23,84,469,Debit Card,Returned,Priority,21,Scooter,3,19.5
+UE0941,2025-12-24,Hyderabad,Subway,South Indian,2,363,726,77,12,791,Debit Card,Returned,Priority,35,Scooter,4,15.8
+UE0942,2025-10-03,Bengaluru,Pizza Hut,Chinese,2,591,1182,31,85,1128,UPI,Returned,Standard,37,Car,5,8.7
+UE0943,2025-12-29,Kolkata,Pizza Hut,Dessert,5,589,2945,43,97,2891,Cash,Cancelled,Standard,27,Bike,3,7.1
+UE0944,2025-06-01,Delhi,Biryani House,Pizza,1,274,274,94,39,329,Credit Card,Delivered,Standard,47,Car,5,12.4
+UE0945,2025-07-23,Delhi,Biryani House,Pizza,4,349,1396,38,87,1347,Debit Card,Returned,Standard,49,Scooter,3,20.0
+UE0946,2025-01-14,Kolkata,Burger King,South Indian,4,121,484,51,140,395,Credit Card,Delivered,Priority,24,Car,3,16.4
+UE0947,2025-09-05,Kolkata,Biryani House,South Indian,2,92,184,57,15,226,Cash,Delivered,Priority,16,Car,5,11.9
+UE0948,2025-07-06,Bengaluru,Pizza Hut,Dessert,4,347,1388,66,67,1387,UPI,Returned,Standard,42,Scooter,3,17.3
+UE0949,2025-10-02,Ahmedabad,KFC,South Indian,2,211,422,32,129,325,Debit Card,Returned,Standard,60,Scooter,4,6.1
+UE0950,2025-08-12,Pune,Subway,Burger,1,551,551,99,112,538,Cash,Returned,Standard,46,Scooter,5,10.1
+UE0951,2025-10-19,Hyderabad,McDonald's,Beverages,2,145,290,65,8,347,Cash,Returned,Standard,61,Scooter,3,5.1
+UE0952,2025-10-19,Chennai,Subway,Dessert,4,397,1588,88,77,1599,UPI,Returned,Standard,36,Car,2,15.3
+UE0953,2025-03-24,Bengaluru,Burger King,Biryani,5,202,1010,29,16,1023,Credit Card,Delivered,Priority,48,Car,4,3.3
+UE0954,2025-07-28,Chennai,Cafe Coffee Day,Biryani,1,176,176,71,36,211,Debit Card,Delivered,Standard,59,Scooter,4,7.7
+UE0955,2025-07-25,Bengaluru,Burger King,Dessert,4,338,1352,83,23,1412,UPI,Cancelled,Priority,26,Bike,3,11.0
+UE0956,2025-02-18,Delhi,McDonald's,Burger,1,142,142,91,3,230,UPI,Cancelled,Priority,58,Scooter,3,1.5
+UE0957,2025-09-13,Delhi,Burger King,Dessert,5,463,2315,28,44,2299,UPI,Returned,Standard,27,Car,5,8.1
+UE0958,2025-01-16,Mumbai,KFC,Chinese,2,531,1062,42,129,975,Debit Card,Delivered,Priority,24,Car,4,4.4
+UE0959,2025-03-21,Ahmedabad,Cafe Coffee Day,Sandwich,5,251,1255,32,127,1160,Cash,Delivered,Standard,27,Scooter,5,5.7
+UE0960,2025-01-22,Ahmedabad,McDonald's,Beverages,2,325,650,82,48,684,UPI,Returned,Standard,65,Car,4,13.4
+UE0961,2025-03-11,Kolkata,Burger King,Chinese,5,483,2415,89,51,2453,Cash,Cancelled,Priority,33,Scooter,3,2.6
+UE0962,2025-11-09,Chennai,Domino's,Beverages,1,583,583,33,82,534,Debit Card,Returned,Standard,50,Car,4,16.8
+UE0963,2025-10-05,Delhi,Pizza Hut,Burger,2,171,342,59,114,287,UPI,Delivered,Priority,52,Scooter,5,4.6
+UE0964,2025-09-18,Ahmedabad,McDonald's,South Indian,5,133,665,75,130,610,UPI,Cancelled,Standard,48,Bike,2,14.5
+UE0965,2025-01-08,Mumbai,Biryani House,South Indian,1,288,288,83,26,345,UPI,Cancelled,Standard,51,Bike,5,13.5
+UE0966,2025-01-23,Delhi,Subway,South Indian,3,261,783,69,58,794,Debit Card,Cancelled,Priority,38,Bike,4,18.9
+UE0967,2025-07-13,Hyderabad,Burger King,Beverages,3,499,1497,21,106,1412,Debit Card,Returned,Standard,67,Car,4,14.2
+UE0968,2025-03-01,Delhi,Cafe Coffee Day,Pizza,1,539,539,36,57,518,Credit Card,Returned,Priority,19,Bike,1,18.9
+UE0969,2025-10-19,Hyderabad,KFC,Pizza,3,487,1461,56,137,1380,Cash,Delivered,Standard,33,Car,3,17.1
+UE0970,2025-02-25,Pune,Burger King,Burger,2,210,420,86,9,497,Cash,Delivered,Standard,45,Car,4,16.3
+UE0971,2025-08-15,Mumbai,Burger King,South Indian,2,526,1052,98,94,1056,Debit Card,Delivered,Standard,43,Bike,2,7.5
+UE0972,2025-07-20,Chennai,Subway,Chinese,3,259,777,64,118,723,UPI,Delivered,Standard,27,Car,1,4.7
+UE0973,2025-11-05,Hyderabad,Subway,Biryani,4,105,420,76,17,479,Debit Card,Delivered,Standard,68,Car,2,2.2
+UE0974,2025-07-09,Mumbai,Subway,Pizza,5,97,485,99,43,541,Credit Card,Delivered,Priority,61,Bike,3,11.7
+UE0975,2025-02-07,Mumbai,Cafe Coffee Day,Sandwich,4,202,808,48,9,847,Debit Card,Returned,Priority,51,Scooter,5,18.3
+UE0976,2025-09-03,Delhi,Cafe Coffee Day,Dessert,2,582,1164,98,64,1198,Credit Card,Delivered,Priority,37,Car,4,14.9
+UE0977,2025-08-10,Hyderabad,Subway,Burger,4,343,1372,40,94,1318,Cash,Cancelled,Standard,62,Scooter,1,3.4
+UE0978,2025-08-20,Kolkata,Biryani House,Beverages,3,293,879,71,107,843,Debit Card,Cancelled,Priority,41,Car,4,8.6
+UE0979,2025-10-19,Bengaluru,Pizza Hut,Beverages,5,290,1450,51,55,1446,Cash,Cancelled,Priority,60,Bike,2,8.5
+UE0980,2025-07-31,Mumbai,Burger King,South Indian,4,191,764,89,115,738,Debit Card,Returned,Standard,34,Car,5,8.3
+UE0981,2025-07-17,Delhi,Domino's,Biryani,5,522,2610,43,113,2540,Cash,Returned,Standard,16,Bike,2,8.8
+UE0982,2025-11-10,Mumbai,KFC,Pizza,4,331,1324,36,124,1236,UPI,Delivered,Standard,35,Bike,5,7.3
+UE0983,2025-04-20,Hyderabad,KFC,Dessert,1,400,400,65,51,414,Debit Card,Returned,Priority,62,Scooter,2,7.4
+UE0984,2025-03-23,Delhi,Subway,Sandwich,2,376,752,58,25,785,UPI,Returned,Priority,66,Bike,5,11.7
+UE0985,2025-08-16,Pune,McDonald's,Biryani,4,367,1468,51,29,1490,Cash,Cancelled,Priority,57,Scooter,2,4.2
+UE0986,2025-08-18,Mumbai,Cafe Coffee Day,Dessert,1,451,451,76,149,378,Debit Card,Delivered,Priority,51,Bike,2,4.4
+UE0987,2025-11-21,Ahmedabad,Domino's,Pizza,5,387,1935,70,38,1967,Debit Card,Returned,Priority,22,Bike,2,12.8
+UE0988,2025-04-09,Hyderabad,McDonald's,Beverages,5,507,2535,41,93,2483,Debit Card,Delivered,Standard,69,Car,3,5.5
+UE0989,2025-05-20,Kolkata,KFC,Dessert,3,349,1047,77,110,1014,UPI,Delivered,Standard,36,Car,1,11.9
+UE0990,2025-01-19,Hyderabad,Biryani House,Dessert,3,469,1407,45,120,1332,Debit Card,Returned,Priority,39,Scooter,4,14.4
+UE0991,2025-05-25,Hyderabad,KFC,Beverages,2,434,868,53,141,780,UPI,Returned,Priority,27,Car,4,18.0
+UE0992,2025-07-11,Pune,Subway,South Indian,1,211,211,33,31,213,UPI,Delivered,Standard,19,Car,2,1.3
+UE0993,2025-11-20,Ahmedabad,KFC,Pizza,3,152,456,39,149,346,UPI,Returned,Standard,55,Bike,4,18.4
+UE0994,2025-12-18,Bengaluru,Burger King,Burger,1,270,270,31,11,290,UPI,Cancelled,Priority,15,Car,4,11.1
+UE0995,2025-12-13,Mumbai,Cafe Coffee Day,Biryani,4,282,1128,83,47,1164,UPI,Delivered,Standard,45,Bike,3,6.0
+UE0996,2025-06-14,Bengaluru,Subway,Sandwich,5,273,1365,35,19,1381,Debit Card,Returned,Priority,27,Car,2,13.2
+UE0997,2025-09-29,Mumbai,Domino's,Chinese,2,516,1032,52,88,996,Credit Card,Delivered,Standard,62,Bike,2,10.4
+UE0998,2025-06-13,Ahmedabad,KFC,Chinese,1,520,520,30,114,436,Debit Card,Cancelled,Priority,15,Car,1,16.4
+UE0999,2025-04-08,Bengaluru,Subway,Burger,3,591,1773,58,125,1706,Debit Card,Cancelled,Priority,35,Scooter,5,7.2
+UE1000,2025-07-17,Chennai,McDonald's,Biryani,4,554,2216,79,115,2180,Debit Card,Cancelled,Standard,24,Scooter,2,7.9
+UE1001,2025-01-09,Chennai,Cafe Coffee Day,Biryani,4,256,1024,39,47,1016,Debit Card,Cancelled,Standard,28,Bike,1,10.4
+UE1002,2025-09-07,Kolkata,Biryani House,Sandwich,2,390,780,90,71,799,Credit Card,Cancelled,Standard,29,Scooter,2,19.3
+UE1003,2025-09-23,Kolkata,Burger King,Sandwich,1,411,411,81,74,418,Cash,Delivered,Priority,24,Car,2,4.0
+UE1004,2025-09-29,Hyderabad,Pizza Hut,Dessert,3,519,1557,98,31,1624,Credit Card,Cancelled,Priority,53,Bike,2,1.3
+UE1005,2025-06-10,Kolkata,Domino's,Dessert,3,507,1521,51,53,1519,Debit Card,Returned,Standard,35,Bike,2,19.3
+UE1006,2025-09-08,Kolkata,McDonald's,Dessert,5,314,1570,95,60,1605,UPI,Cancelled,Standard,67,Car,2,7.1
+UE1007,2025-07-19,Bengaluru,Domino's,Biryani,5,582,2910,79,68,2921,Debit Card,Delivered,Priority,19,Bike,4,5.2
+UE1008,2025-05-20,Ahmedabad,Cafe Coffee Day,Dessert,1,415,415,65,123,357,Credit Card,Returned,Standard,50,Car,2,12.5
+UE1009,2025-05-25,Bengaluru,Biryani House,Sandwich,3,142,426,44,134,336,UPI,Cancelled,Priority,66,Bike,5,3.7
+UE1010,2025-03-17,Kolkata,Biryani House,Biryani,1,109,109,73,5,177,Cash,Cancelled,Standard,38,Scooter,4,9.7
+UE1011,2025-06-15,Mumbai,KFC,Burger,2,544,1088,56,41,1103,Debit Card,Returned,Priority,52,Scooter,2,3.7
+UE1012,2025-07-22,Delhi,Pizza Hut,Burger,4,106,424,100,111,413,Debit Card,Cancelled,Standard,56,Car,3,2.1
+UE1013,2025-02-22,Delhi,Burger King,Pizza,2,588,1176,28,17,1187,Debit Card,Cancelled,Priority,23,Bike,2,8.8
+UE1014,2025-08-02,Chennai,Subway,Pizza,1,584,584,71,139,516,Credit Card,Cancelled,Standard,18,Bike,5,15.5
+UE1015,2025-01-13,Mumbai,Burger King,Beverages,3,312,936,50,14,972,UPI,Delivered,Standard,56,Bike,5,19.0
+UE1016,2025-01-10,Hyderabad,Cafe Coffee Day,Burger,2,592,1184,60,82,1162,Cash,Returned,Standard,39,Bike,4,4.8
+UE1017,2025-06-28,Pune,Pizza Hut,Biryani,1,293,293,49,74,268,Cash,Delivered,Standard,46,Car,1,1.1
+UE1018,2025-07-18,Delhi,Burger King,Chinese,5,368,1840,54,142,1752,Debit Card,Delivered,Priority,38,Scooter,5,8.5
+UE1019,2025-07-27,Bengaluru,Subway,Pizza,3,542,1626,23,114,1535,UPI,Cancelled,Standard,53,Car,5,18.7
+UE1020,2025-10-31,Hyderabad,Pizza Hut,Beverages,2,284,568,92,76,584,UPI,Returned,Standard,68,Car,2,17.9
+UE1021,2025-04-21,Delhi,Pizza Hut,South Indian,3,302,906,85,6,985,Cash,Returned,Priority,34,Car,1,7.2
+UE1022,2025-05-27,Bengaluru,KFC,Pizza,4,249,996,82,122,956,UPI,Delivered,Standard,50,Bike,5,19.0
+UE1023,2025-03-23,Pune,McDonald's,Dessert,1,390,390,76,97,369,Credit Card,Returned,Standard,61,Scooter,5,15.1
+UE1024,2025-06-02,Mumbai,KFC,Chinese,3,157,471,55,106,420,Credit Card,Cancelled,Priority,56,Bike,1,3.3
+UE1025,2025-05-01,Kolkata,Domino's,Chinese,1,567,567,42,3,606,UPI,Returned,Priority,22,Bike,1,14.9
+UE1026,2025-01-16,Mumbai,Cafe Coffee Day,Sandwich,2,300,600,28,101,527,Cash,Cancelled,Standard,58,Bike,4,12.0
+UE1027,2025-04-14,Hyderabad,McDonald's,Chinese,1,144,144,55,45,154,Credit Card,Delivered,Priority,33,Bike,4,19.9
+UE1028,2025-01-25,Hyderabad,Pizza Hut,Pizza,1,525,525,91,125,491,Debit Card,Cancelled,Priority,65,Car,2,4.1
+UE1029,2025-10-25,Chennai,Pizza Hut,Beverages,3,229,687,61,88,660,Debit Card,Cancelled,Standard,41,Car,2,15.3
+UE1030,2025-05-10,Delhi,Pizza Hut,Dessert,4,497,1988,66,110,1944,Cash,Cancelled,Standard,20,Bike,5,7.5
+UE1031,2025-03-13,Bengaluru,Biryani House,Pizza,2,429,858,89,40,907,Cash,Delivered,Standard,69,Car,5,3.0
+UE1032,2025-12-17,Ahmedabad,Cafe Coffee Day,Pizza,1,340,340,90,85,345,Debit Card,Returned,Priority,25,Car,2,18.8
+UE1033,2025-12-19,Pune,Burger King,Beverages,5,482,2410,48,147,2311,Credit Card,Returned,Standard,37,Car,4,1.0
+UE1034,2025-05-04,Chennai,Domino's,South Indian,5,190,950,83,36,997,UPI,Delivered,Standard,19,Bike,3,1.6
+UE1035,2025-05-10,Kolkata,KFC,Sandwich,1,292,292,43,87,248,Debit Card,Returned,Priority,19,Bike,1,14.3
+UE1036,2025-08-08,Kolkata,McDonald's,Beverages,3,431,1293,69,95,1267,UPI,Cancelled,Priority,28,Scooter,3,1.6
+UE1037,2025-11-14,Ahmedabad,Cafe Coffee Day,Burger,4,472,1888,88,25,1951,Cash,Delivered,Priority,42,Bike,5,10.0
+UE1038,2025-08-21,Chennai,Pizza Hut,South Indian,5,174,870,30,62,838,Cash,Delivered,Priority,61,Scooter,1,11.5
+UE1039,2025-12-17,Delhi,McDonald's,Beverages,4,301,1204,98,105,1197,UPI,Returned,Standard,21,Scooter,1,6.2
+UE1040,2025-03-02,Kolkata,Subway,Beverages,5,477,2385,88,12,2461,Debit Card,Delivered,Standard,31,Scooter,5,12.4
+UE1041,2025-09-06,Bengaluru,McDonald's,Sandwich,4,192,768,39,19,788,Credit Card,Cancelled,Standard,27,Scooter,4,4.5
+UE1042,2025-02-21,Delhi,Subway,Biryani,3,585,1755,49,113,1691,UPI,Cancelled,Priority,66,Scooter,1,16.1
+UE1043,2025-02-24,Chennai,Cafe Coffee Day,Burger,4,101,404,87,94,397,Debit Card,Cancelled,Priority,55,Bike,5,2.2
+UE1044,2025-03-12,Pune,McDonald's,Biryani,3,446,1338,80,102,1316,UPI,Returned,Standard,47,Car,2,4.7
+UE1045,2025-12-03,Delhi,Biryani House,Pizza,5,462,2310,91,67,2334,UPI,Delivered,Standard,45,Bike,1,6.7
+UE1046,2025-02-27,Hyderabad,McDonald's,Chinese,4,91,364,67,7,424,Credit Card,Cancelled,Standard,47,Scooter,1,16.2
+UE1047,2025-03-30,Chennai,KFC,Biryani,2,566,1132,81,122,1091,Credit Card,Returned,Standard,28,Bike,1,10.1
+UE1048,2025-11-17,Ahmedabad,Burger King,Chinese,1,248,248,51,80,219,Cash,Delivered,Priority,63,Bike,4,17.5
+UE1049,2025-11-07,Bengaluru,Subway,Beverages,4,108,432,44,95,381,Cash,Returned,Standard,40,Bike,4,12.4
+UE1050,2025-08-02,Pune,KFC,Biryani,3,589,1767,29,110,1686,UPI,Cancelled,Priority,53,Scooter,1,6.3
+UE1051,2025-09-19,Kolkata,Biryani House,Biryani,3,390,1170,88,83,1175,Cash,Cancelled,Standard,34,Car,4,10.3
+UE1052,2025-11-01,Bengaluru,Pizza Hut,Dessert,3,144,432,52,68,416,Credit Card,Returned,Standard,32,Scooter,3,19.5
+UE1053,2025-11-03,Chennai,Burger King,Biryani,2,423,846,86,105,827,Debit Card,Delivered,Priority,32,Car,3,11.3
+UE1054,2025-03-02,Hyderabad,Burger King,South Indian,3,289,867,79,148,798,Debit Card,Delivered,Priority,48,Scooter,2,5.7
+UE1055,2025-03-16,Hyderabad,KFC,Chinese,4,357,1428,92,117,1403,UPI,Cancelled,Priority,49,Bike,3,2.3
+UE1056,2025-09-19,Chennai,Burger King,Chinese,3,586,1758,78,140,1696,UPI,Cancelled,Priority,52,Car,3,3.1
+UE1057,2025-03-04,Ahmedabad,McDonald's,Burger,4,476,1904,60,30,1934,UPI,Cancelled,Standard,23,Car,2,11.2
+UE1058,2025-01-31,Mumbai,KFC,Dessert,2,178,356,74,26,404,Debit Card,Cancelled,Priority,17,Bike,5,5.4
+UE1059,2025-03-19,Mumbai,Pizza Hut,South Indian,5,353,1765,90,90,1765,Credit Card,Cancelled,Standard,68,Car,2,12.7
+UE1060,2025-09-06,Pune,KFC,South Indian,2,173,346,93,94,345,Cash,Delivered,Standard,54,Scooter,3,12.6
+UE1061,2025-12-10,Hyderabad,Biryani House,Sandwich,2,305,610,55,27,638,Cash,Delivered,Standard,15,Bike,2,17.1
+UE1062,2025-11-11,Chennai,McDonald's,Chinese,4,534,2136,76,38,2174,Credit Card,Returned,Priority,62,Scooter,4,16.0
+UE1063,2025-11-12,Chennai,Cafe Coffee Day,South Indian,5,430,2150,61,5,2206,Debit Card,Delivered,Standard,46,Car,5,16.9
+UE1064,2025-06-30,Chennai,Domino's,South Indian,4,252,1008,71,53,1026,Debit Card,Delivered,Priority,28,Car,3,17.7
+UE1065,2025-07-19,Ahmedabad,Pizza Hut,Sandwich,1,329,329,28,57,300,UPI,Cancelled,Priority,60,Car,1,9.5
+UE1066,2025-05-18,Ahmedabad,Domino's,Beverages,4,171,684,75,65,694,Credit Card,Delivered,Standard,37,Car,2,13.3
+UE1067,2025-04-28,Pune,Subway,Pizza,5,280,1400,24,97,1327,UPI,Cancelled,Standard,38,Car,1,18.7
+UE1068,2025-05-23,Delhi,Burger King,Sandwich,4,232,928,57,36,949,Debit Card,Delivered,Standard,69,Bike,4,17.6
+UE1069,2025-08-29,Chennai,Subway,South Indian,5,133,665,93,45,713,UPI,Delivered,Standard,33,Bike,5,15.7
+UE1070,2025-10-11,Ahmedabad,Subway,Biryani,3,263,789,88,31,846,Credit Card,Delivered,Standard,64,Scooter,4,17.3
+UE1071,2025-03-11,Delhi,McDonald's,Beverages,3,101,303,84,64,323,Credit Card,Delivered,Standard,18,Car,4,16.9
+UE1072,2025-12-30,Pune,Burger King,Biryani,5,365,1825,79,62,1842,UPI,Delivered,Priority,44,Bike,2,1.0
+UE1073,2025-09-26,Kolkata,Pizza Hut,Sandwich,4,581,2324,70,140,2254,Debit Card,Returned,Priority,49,Bike,4,10.6
+UE1074,2025-07-08,Hyderabad,KFC,Sandwich,4,209,836,24,52,808,Cash,Cancelled,Priority,19,Scooter,5,1.5
+UE1075,2025-08-19,Delhi,Domino's,Sandwich,4,283,1132,22,55,1099,Credit Card,Delivered,Standard,42,Bike,2,18.2
+UE1076,2025-07-10,Bengaluru,Cafe Coffee Day,Biryani,3,578,1734,71,119,1686,Cash,Delivered,Standard,60,Bike,4,18.0
+UE1077,2025-07-17,Chennai,KFC,Chinese,1,382,382,67,13,436,Debit Card,Returned,Priority,37,Bike,4,18.7
+UE1078,2025-09-17,Delhi,McDonald's,Pizza,4,149,596,65,84,577,Credit Card,Returned,Priority,27,Bike,3,1.5
+UE1079,2025-11-10,Kolkata,Pizza Hut,Dessert,2,460,920,23,114,829,Debit Card,Cancelled,Standard,40,Car,3,12.1
+UE1080,2025-10-17,Pune,Subway,Sandwich,4,579,2316,75,131,2260,Debit Card,Returned,Priority,17,Car,5,14.7
+UE1081,2025-07-16,Hyderabad,Biryani House,South Indian,3,227,681,38,50,669,UPI,Delivered,Priority,20,Bike,5,19.1
+UE1082,2025-08-07,Hyderabad,Burger King,Burger,2,508,1016,92,49,1059,UPI,Delivered,Standard,41,Scooter,2,14.8
+UE1083,2025-02-28,Pune,Cafe Coffee Day,Dessert,1,304,304,79,21,362,Debit Card,Cancelled,Priority,58,Car,4,11.6
+UE1084,2025-09-24,Hyderabad,Burger King,South Indian,3,414,1242,87,39,1290,UPI,Cancelled,Priority,57,Scooter,5,7.2
+UE1085,2025-06-03,Hyderabad,KFC,Biryani,5,387,1935,83,103,1915,Credit Card,Delivered,Standard,18,Scooter,5,18.2
+UE1086,2025-08-03,Ahmedabad,Domino's,Pizza,1,597,597,66,105,558,Credit Card,Delivered,Priority,62,Car,4,2.3
+UE1087,2025-03-20,Chennai,Cafe Coffee Day,Burger,3,138,414,75,103,386,Debit Card,Cancelled,Standard,67,Scooter,4,5.5
+UE1088,2025-05-01,Hyderabad,Burger King,Biryani,4,485,1940,95,54,1981,Debit Card,Delivered,Priority,40,Car,4,8.2
+UE1089,2025-03-18,Chennai,Cafe Coffee Day,Pizza,1,183,183,30,5,208,Credit Card,Delivered,Standard,65,Scooter,1,4.4
+UE1090,2025-02-14,Mumbai,Subway,Chinese,2,378,756,66,91,731,Debit Card,Delivered,Standard,57,Car,5,2.6
+UE1091,2025-09-09,Pune,Domino's,Chinese,1,80,80,44,25,99,UPI,Returned,Priority,25,Bike,4,2.2
+UE1092,2025-11-07,Bengaluru,Domino's,Burger,5,346,1730,40,131,1639,Cash,Cancelled,Standard,21,Car,4,10.0
+UE1093,2025-08-03,Bengaluru,Domino's,Dessert,4,447,1788,85,78,1795,Credit Card,Delivered,Priority,33,Bike,4,14.4
+UE1094,2025-02-25,Kolkata,Subway,Biryani,1,161,161,27,37,151,UPI,Cancelled,Priority,22,Car,2,7.1
+UE1095,2025-10-28,Hyderabad,Burger King,Beverages,2,573,1146,75,104,1117,UPI,Cancelled,Standard,22,Scooter,5,4.6
+UE1096,2025-09-12,Kolkata,Biryani House,Dessert,1,130,130,24,16,138,Cash,Delivered,Priority,39,Car,2,19.4
+UE1097,2025-05-09,Chennai,KFC,Beverages,4,402,1608,92,47,1653,Debit Card,Delivered,Standard,15,Bike,2,5.6
+UE1098,2025-08-02,Mumbai,McDonald's,Dessert,5,587,2935,55,51,2939,Debit Card,Returned,Priority,61,Scooter,2,1.1
+UE1099,2025-12-15,Hyderabad,Biryani House,South Indian,4,593,2372,45,54,2363,Cash,Returned,Standard,24,Scooter,3,19.3
+UE1100,2025-06-20,Mumbai,Biryani House,Pizza,5,377,1885,88,116,1857,Cash,Cancelled,Priority,17,Car,3,11.9
+UE1101,2025-04-28,Hyderabad,Biryani House,Chinese,3,308,924,77,67,934,UPI,Returned,Standard,34,Bike,1,5.2
+UE1102,2025-02-08,Hyderabad,Biryani House,Burger,4,324,1296,70,0,1366,Debit Card,Returned,Standard,42,Scooter,1,19.8
+UE1103,2025-06-18,Delhi,Burger King,Burger,2,374,748,34,60,722,Cash,Delivered,Priority,39,Car,5,5.7
+UE1104,2025-03-28,Hyderabad,Domino's,Sandwich,4,101,404,32,33,403,Credit Card,Cancelled,Standard,62,Car,3,4.1
+UE1105,2025-11-24,Pune,KFC,Biryani,1,375,375,59,69,365,UPI,Delivered,Standard,59,Bike,5,15.8
+UE1106,2025-09-14,Kolkata,KFC,Beverages,3,263,789,34,115,708,Debit Card,Delivered,Priority,36,Bike,1,7.7
+UE1107,2025-11-14,Pune,KFC,Biryani,4,273,1092,89,64,1117,Credit Card,Cancelled,Standard,61,Car,1,16.5
+UE1108,2025-07-19,Chennai,KFC,Sandwich,5,278,1390,81,89,1382,Credit Card,Delivered,Standard,16,Car,3,13.1
+UE1109,2025-07-18,Ahmedabad,Pizza Hut,South Indian,5,148,740,49,126,663,UPI,Delivered,Priority,50,Bike,4,1.1
+UE1110,2025-01-04,Ahmedabad,Cafe Coffee Day,Pizza,3,97,291,67,83,275,Credit Card,Delivered,Standard,36,Car,4,3.6
+UE1111,2025-05-06,Hyderabad,Biryani House,Chinese,4,428,1712,35,8,1739,UPI,Delivered,Standard,65,Scooter,3,13.6
+UE1112,2025-07-30,Pune,Pizza Hut,Pizza,2,344,688,68,39,717,Cash,Cancelled,Priority,32,Scooter,3,1.4
+UE1113,2025-09-26,Pune,Pizza Hut,Pizza,3,415,1245,43,23,1265,UPI,Cancelled,Priority,70,Scooter,2,17.9
+UE1114,2025-05-22,Hyderabad,KFC,Chinese,2,297,594,94,20,668,Debit Card,Delivered,Priority,29,Bike,1,6.9
+UE1115,2025-03-12,Pune,KFC,Burger,4,175,700,62,68,694,UPI,Cancelled,Standard,62,Scooter,1,16.4
+UE1116,2025-05-07,Pune,Pizza Hut,Biryani,4,189,756,53,40,769,Credit Card,Returned,Standard,52,Car,5,16.4
+UE1117,2025-05-03,Chennai,McDonald's,Chinese,4,303,1212,36,43,1205,Credit Card,Cancelled,Standard,62,Bike,5,9.2
+UE1118,2025-03-11,Chennai,Biryani House,Chinese,5,477,2385,44,135,2294,Debit Card,Delivered,Standard,33,Car,3,9.0
+UE1119,2025-04-08,Hyderabad,Subway,Biryani,5,589,2945,20,29,2936,UPI,Returned,Standard,40,Bike,5,14.5
+UE1120,2025-03-10,Bengaluru,Domino's,Pizza,2,335,670,25,18,677,UPI,Returned,Standard,58,Car,4,3.1
+UE1121,2025-03-15,Delhi,KFC,Dessert,1,503,503,33,87,449,Debit Card,Cancelled,Priority,28,Car,4,10.9
+UE1122,2025-06-30,Bengaluru,Burger King,Beverages,3,534,1602,45,37,1610,Cash,Cancelled,Priority,28,Bike,4,5.8
+UE1123,2025-08-23,Hyderabad,Burger King,Sandwich,4,554,2216,40,15,2241,UPI,Cancelled,Standard,65,Scooter,1,6.3
+UE1124,2025-02-03,Kolkata,Pizza Hut,Chinese,4,94,376,80,100,356,Credit Card,Cancelled,Standard,63,Car,5,17.4
+UE1125,2025-08-13,Delhi,McDonald's,South Indian,4,479,1916,54,41,1929,Cash,Cancelled,Standard,45,Car,2,10.7
+UE1126,2025-12-20,Pune,Domino's,Chinese,2,192,384,54,94,344,Cash,Delivered,Standard,48,Car,3,19.2
+UE1127,2025-12-09,Delhi,Cafe Coffee Day,Burger,1,327,327,56,32,351,Credit Card,Delivered,Priority,66,Car,2,15.6
+UE1128,2025-02-25,Hyderabad,Biryani House,Chinese,4,429,1716,20,123,1613,Debit Card,Returned,Standard,27,Car,2,8.6
+UE1129,2025-04-11,Bengaluru,Pizza Hut,Burger,5,445,2225,32,97,2160,Debit Card,Cancelled,Priority,45,Bike,5,11.1
+UE1130,2025-02-22,Delhi,Burger King,Sandwich,4,313,1252,75,143,1184,UPI,Delivered,Priority,16,Scooter,1,11.2
+UE1131,2025-04-24,Bengaluru,Burger King,Dessert,1,185,185,90,28,247,UPI,Delivered,Priority,60,Bike,2,18.4
+UE1132,2025-02-17,Ahmedabad,Burger King,Pizza,4,203,812,55,150,717,UPI,Cancelled,Standard,43,Bike,2,10.0
+UE1133,2025-07-30,Ahmedabad,KFC,Pizza,3,251,753,20,125,648,Credit Card,Returned,Priority,67,Bike,2,9.1
+UE1134,2025-01-14,Pune,McDonald's,Chinese,3,445,1335,77,142,1270,Credit Card,Delivered,Standard,59,Bike,2,15.0
+UE1135,2025-08-24,Mumbai,Cafe Coffee Day,South Indian,2,280,560,46,50,556,Credit Card,Delivered,Standard,23,Car,3,18.3
+UE1136,2025-03-20,Pune,Subway,Beverages,2,455,910,100,76,934,Cash,Delivered,Standard,68,Scooter,4,1.7
+UE1137,2025-04-19,Pune,Subway,Sandwich,2,510,1020,33,21,1032,UPI,Cancelled,Standard,63,Car,2,16.4
+UE1138,2025-09-30,Bengaluru,Cafe Coffee Day,Sandwich,3,417,1251,77,40,1288,Credit Card,Returned,Priority,68,Scooter,5,7.0
+UE1139,2025-07-12,Kolkata,KFC,Pizza,5,299,1495,22,50,1467,Credit Card,Delivered,Standard,40,Car,3,14.3
+UE1140,2025-01-28,Delhi,Burger King,Biryani,1,570,570,70,148,492,Credit Card,Delivered,Standard,60,Bike,2,11.2
+UE1141,2025-05-14,Ahmedabad,Subway,Biryani,1,427,427,87,137,377,UPI,Cancelled,Priority,20,Bike,3,3.7
+UE1142,2025-02-06,Chennai,KFC,Dessert,2,171,342,86,18,410,Cash,Delivered,Priority,54,Scooter,4,1.6
+UE1143,2025-03-26,Pune,KFC,South Indian,1,107,107,23,1,129,Cash,Delivered,Priority,20,Car,3,13.3
+UE1144,2025-12-11,Pune,Domino's,Chinese,1,106,106,39,22,123,Debit Card,Delivered,Standard,35,Car,4,16.4
+UE1145,2025-03-19,Delhi,Domino's,Burger,5,568,2840,56,125,2771,Debit Card,Cancelled,Priority,48,Bike,1,10.6
+UE1146,2025-05-06,Chennai,Pizza Hut,Dessert,4,106,424,25,12,437,UPI,Cancelled,Priority,15,Car,3,3.8
+UE1147,2025-09-19,Bengaluru,Pizza Hut,Dessert,4,205,820,50,105,765,UPI,Cancelled,Priority,24,Bike,3,15.9
+UE1148,2025-01-28,Chennai,Burger King,South Indian,4,122,488,90,10,568,Cash,Returned,Priority,55,Car,4,7.7
+UE1149,2025-01-25,Pune,Biryani House,Chinese,1,269,269,36,8,297,UPI,Returned,Standard,18,Scooter,3,12.9
+UE1150,2025-09-22,Bengaluru,Biryani House,South Indian,3,261,783,90,121,752,UPI,Cancelled,Priority,46,Bike,2,3.9
+UE1151,2025-09-25,Hyderabad,Biryani House,Chinese,1,224,224,71,37,258,Credit Card,Delivered,Standard,61,Scooter,2,15.4
+UE1152,2025-06-08,Hyderabad,KFC,Beverages,2,457,914,87,110,891,UPI,Cancelled,Priority,28,Car,1,8.4
+UE1153,2025-04-28,Ahmedabad,Pizza Hut,Biryani,3,462,1386,57,10,1433,Debit Card,Delivered,Standard,26,Car,4,2.6
+UE1154,2025-09-20,Mumbai,Burger King,Pizza,4,395,1580,72,71,1581,Debit Card,Delivered,Standard,70,Scooter,3,7.3
+UE1155,2025-01-20,Hyderabad,McDonald's,Chinese,2,556,1112,98,15,1195,Credit Card,Delivered,Standard,58,Bike,3,19.4
+UE1156,2025-12-29,Pune,Biryani House,South Indian,3,278,834,87,65,856,Credit Card,Delivered,Standard,52,Bike,3,14.5
+UE1157,2025-04-12,Bengaluru,KFC,South Indian,4,557,2228,35,139,2124,Cash,Delivered,Standard,18,Scooter,5,13.2
+UE1158,2025-02-12,Kolkata,Pizza Hut,Sandwich,2,120,240,72,4,308,UPI,Cancelled,Priority,61,Car,1,14.7
+UE1159,2025-01-16,Pune,Pizza Hut,Sandwich,5,88,440,21,47,414,UPI,Returned,Standard,28,Car,1,11.0
+UE1160,2025-05-16,Hyderabad,KFC,Sandwich,1,330,330,68,42,356,UPI,Returned,Standard,45,Scooter,4,8.0
+UE1161,2025-02-06,Pune,Domino's,Pizza,3,217,651,27,19,659,Debit Card,Delivered,Standard,34,Scooter,5,11.1
+UE1162,2025-04-10,Delhi,Subway,South Indian,3,107,321,95,17,399,Credit Card,Delivered,Standard,63,Scooter,4,6.2
+UE1163,2025-12-23,Hyderabad,Subway,Sandwich,3,508,1524,29,23,1530,UPI,Cancelled,Standard,31,Scooter,1,5.5
+UE1164,2025-03-01,Delhi,Biryani House,Burger,4,518,2072,75,11,2136,UPI,Delivered,Standard,48,Car,1,17.8
+UE1165,2025-07-17,Delhi,Cafe Coffee Day,Pizza,3,479,1437,70,22,1485,Debit Card,Returned,Standard,67,Bike,1,19.1
+UE1166,2025-09-18,Delhi,Biryani House,Pizza,2,340,680,63,91,652,Cash,Returned,Priority,18,Scooter,4,15.5
+UE1167,2025-03-01,Bengaluru,Domino's,Burger,2,295,590,87,67,610,Cash,Delivered,Priority,33,Scooter,1,5.5
+UE1168,2025-11-27,Ahmedabad,KFC,Burger,5,219,1095,72,11,1156,UPI,Returned,Priority,28,Scooter,2,14.1
+UE1169,2025-12-29,Pune,Domino's,Chinese,1,128,128,84,23,189,Credit Card,Delivered,Priority,51,Scooter,5,12.1
+UE1170,2025-11-16,Chennai,Domino's,Beverages,2,492,984,96,146,934,UPI,Returned,Priority,54,Bike,4,11.2
+UE1171,2025-10-17,Pune,Domino's,Burger,3,473,1419,92,63,1448,Debit Card,Returned,Standard,24,Bike,3,17.9
+UE1172,2025-08-09,Chennai,McDonald's,Sandwich,1,269,269,48,37,280,UPI,Returned,Priority,64,Bike,2,8.6
+UE1173,2025-03-31,Bengaluru,Domino's,South Indian,1,548,548,73,7,614,Credit Card,Cancelled,Priority,56,Car,4,5.6
+UE1174,2025-01-02,Ahmedabad,Biryani House,Pizza,5,221,1105,91,4,1192,Credit Card,Returned,Priority,68,Scooter,3,1.6
+UE1175,2025-08-11,Hyderabad,KFC,Sandwich,2,495,990,95,91,994,Cash,Cancelled,Priority,49,Car,2,2.4
+UE1176,2025-02-20,Delhi,Burger King,Dessert,2,95,190,91,61,220,Debit Card,Delivered,Priority,66,Bike,4,15.8
+UE1177,2025-09-18,Hyderabad,McDonald's,Burger,4,232,928,50,150,828,Credit Card,Cancelled,Standard,65,Bike,3,1.1
+UE1178,2025-01-29,Pune,Biryani House,South Indian,5,524,2620,96,100,2616,UPI,Delivered,Standard,39,Car,1,7.4
+UE1179,2025-11-10,Hyderabad,KFC,Chinese,1,129,129,28,24,133,UPI,Returned,Priority,48,Bike,1,9.6
+UE1180,2025-11-18,Delhi,McDonald's,Dessert,2,280,560,94,113,541,Credit Card,Returned,Priority,56,Scooter,4,1.3
+UE1181,2025-01-30,Kolkata,Subway,Sandwich,4,531,2124,76,72,2128,Cash,Returned,Standard,40,Car,2,3.6
+UE1182,2025-07-16,Mumbai,Subway,Pizza,1,174,174,82,46,210,Debit Card,Delivered,Priority,55,Car,4,13.8
+UE1183,2025-04-29,Pune,Subway,Dessert,3,148,444,44,50,438,Debit Card,Returned,Standard,27,Bike,4,7.6
+UE1184,2025-01-06,Bengaluru,Subway,Pizza,4,191,764,79,139,704,UPI,Returned,Standard,20,Bike,4,8.2
+UE1185,2025-03-09,Kolkata,Cafe Coffee Day,Dessert,2,512,1024,50,131,943,Cash,Delivered,Standard,57,Bike,3,9.5
+UE1186,2025-03-28,Ahmedabad,McDonald's,Biryani,5,383,1915,59,67,1907,Cash,Cancelled,Standard,52,Bike,1,9.2
+UE1187,2025-02-22,Chennai,Cafe Coffee Day,Pizza,3,134,402,50,115,337,Credit Card,Cancelled,Priority,28,Car,3,10.8
+UE1188,2025-09-09,Delhi,KFC,South Indian,2,156,312,21,20,313,Debit Card,Returned,Priority,55,Bike,1,11.9
+UE1189,2025-04-29,Bengaluru,KFC,Biryani,3,583,1749,97,112,1734,Debit Card,Cancelled,Standard,29,Scooter,4,5.3
+UE1190,2025-08-21,Kolkata,McDonald's,Sandwich,4,103,412,83,109,386,Cash,Delivered,Priority,40,Car,1,15.8
+UE1191,2025-03-15,Pune,Subway,Biryani,2,95,190,66,0,256,Credit Card,Returned,Priority,39,Scooter,5,13.8
+UE1192,2025-10-04,Kolkata,KFC,Chinese,1,482,482,66,3,545,Cash,Returned,Standard,64,Car,3,2.4
+UE1193,2025-07-23,Kolkata,McDonald's,Chinese,2,154,308,93,17,384,Credit Card,Cancelled,Priority,35,Car,5,17.5
+UE1194,2025-11-06,Bengaluru,Biryani House,Chinese,2,209,418,24,84,358,Debit Card,Returned,Standard,66,Scooter,1,17.8
+UE1195,2025-11-17,Kolkata,McDonald's,Beverages,3,147,441,30,72,399,UPI,Cancelled,Standard,37,Bike,4,18.0
+UE1196,2025-12-03,Delhi,McDonald's,Beverages,4,538,2152,69,122,2099,Debit Card,Cancelled,Standard,27,Car,5,2.2
+UE1197,2025-10-05,Delhi,Biryani House,Beverages,4,586,2344,98,136,2306,Credit Card,Delivered,Priority,46,Car,4,12.0
+UE1198,2025-01-01,Chennai,Subway,South Indian,4,119,476,88,81,483,Debit Card,Delivered,Priority,58,Bike,5,13.6
+UE1199,2025-10-19,Mumbai,McDonald's,Pizza,3,479,1437,68,84,1421,Credit Card,Cancelled,Standard,58,Car,4,7.5
+UE1200,2025-08-24,Chennai,Burger King,Biryani,3,354,1062,52,46,1068,Debit Card,Returned,Priority,48,Bike,4,13.1
+UE1201,2025-10-07,Pune,Pizza Hut,Sandwich,2,355,710,70,56,724,Credit Card,Cancelled,Standard,70,Car,2,13.9
+UE1202,2025-04-02,Ahmedabad,Biryani House,Biryani,3,271,813,88,86,815,Credit Card,Cancelled,Standard,61,Car,4,5.2
+UE1203,2025-02-24,Chennai,Pizza Hut,Dessert,5,458,2290,33,57,2266,UPI,Returned,Priority,70,Car,5,6.0
+UE1204,2025-12-15,Hyderabad,Domino's,South Indian,4,412,1648,22,82,1588,UPI,Delivered,Priority,63,Car,4,12.8
+UE1205,2025-03-26,Mumbai,Burger King,Dessert,5,156,780,34,123,691,Credit Card,Cancelled,Standard,53,Bike,4,16.9
+UE1206,2025-08-21,Pune,Pizza Hut,Dessert,2,483,966,59,22,1003,Credit Card,Delivered,Standard,35,Car,3,4.3
+UE1207,2025-02-19,Bengaluru,Biryani House,Beverages,5,299,1495,73,121,1447,Debit Card,Delivered,Standard,61,Car,5,6.0
+UE1208,2025-04-01,Kolkata,Biryani House,Pizza,2,191,382,56,22,416,Cash,Returned,Standard,17,Car,3,14.9
+UE1209,2025-05-01,Ahmedabad,Biryani House,Biryani,2,569,1138,20,69,1089,Credit Card,Cancelled,Priority,38,Scooter,2,2.1
+UE1210,2025-05-24,Hyderabad,Subway,Biryani,3,598,1794,73,115,1752,Cash,Returned,Priority,49,Car,4,7.4
+UE1211,2025-12-31,Hyderabad,Subway,Biryani,3,427,1281,95,108,1268,Debit Card,Returned,Standard,38,Bike,3,16.4
+UE1212,2025-01-21,Mumbai,Subway,Chinese,4,420,1680,23,34,1669,Debit Card,Returned,Standard,69,Car,1,13.3
+UE1213,2025-06-16,Ahmedabad,KFC,South Indian,2,154,308,50,16,342,UPI,Cancelled,Priority,56,Scooter,1,1.6
+UE1214,2025-05-26,Hyderabad,Domino's,Sandwich,2,515,1030,91,46,1075,Cash,Returned,Priority,58,Bike,1,10.5
+UE1215,2025-11-26,Chennai,Subway,Burger,2,513,1026,77,112,991,Credit Card,Cancelled,Standard,61,Scooter,3,6.5
+UE1216,2025-03-10,Bengaluru,KFC,Biryani,1,303,303,42,90,255,Credit Card,Returned,Standard,49,Car,1,1.1
+UE1217,2025-02-16,Bengaluru,Biryani House,Chinese,3,174,522,27,96,453,Cash,Delivered,Standard,62,Car,1,11.5
+UE1218,2025-07-26,Pune,Cafe Coffee Day,Biryani,3,104,312,88,21,379,Credit Card,Cancelled,Priority,64,Scooter,4,7.1
+UE1219,2025-10-20,Mumbai,Pizza Hut,Biryani,3,352,1056,81,34,1103,UPI,Returned,Priority,39,Scooter,2,18.1
+UE1220,2025-04-04,Kolkata,KFC,Beverages,5,326,1630,33,100,1563,Credit Card,Delivered,Priority,18,Car,5,5.1
+UE1221,2025-06-16,Delhi,Subway,Biryani,4,302,1208,92,149,1151,Credit Card,Returned,Priority,26,Bike,1,19.2
+UE1222,2025-05-01,Delhi,Burger King,Biryani,4,414,1656,94,19,1731,Debit Card,Returned,Priority,55,Car,3,19.3
+UE1223,2025-08-02,Pune,Cafe Coffee Day,Beverages,5,288,1440,60,142,1358,Cash,Delivered,Standard,34,Scooter,3,6.5
+UE1224,2025-11-09,Pune,Subway,Beverages,1,420,420,53,64,409,Cash,Delivered,Standard,51,Car,4,4.3
+UE1225,2025-08-28,Kolkata,KFC,South Indian,1,245,245,27,42,230,Cash,Returned,Priority,30,Bike,5,12.0
+UE1226,2025-03-10,Ahmedabad,Biryani House,Burger,5,328,1640,36,38,1638,Credit Card,Delivered,Standard,16,Bike,1,6.0
+UE1227,2025-09-17,Kolkata,Pizza Hut,South Indian,5,580,2900,97,119,2878,Debit Card,Returned,Priority,48,Bike,5,5.5
+UE1228,2025-05-23,Hyderabad,Burger King,Sandwich,5,483,2415,27,10,2432,UPI,Returned,Priority,27,Bike,1,9.7
+UE1229,2025-01-12,Delhi,Subway,Dessert,3,246,738,46,146,638,UPI,Delivered,Priority,70,Bike,1,10.1
+UE1230,2025-08-01,Kolkata,KFC,South Indian,5,277,1385,27,50,1362,Cash,Delivered,Standard,15,Bike,5,8.6
+UE1231,2025-12-18,Kolkata,Biryani House,Beverages,2,235,470,34,53,451,Credit Card,Delivered,Standard,25,Car,1,15.7
+UE1232,2025-03-08,Delhi,McDonald's,Pizza,1,198,198,34,48,184,UPI,Cancelled,Standard,40,Car,1,7.5
+UE1233,2025-01-19,Hyderabad,Burger King,Sandwich,5,528,2640,51,50,2641,Cash,Cancelled,Standard,54,Car,2,1.3
+UE1234,2025-05-25,Delhi,KFC,Pizza,2,546,1092,58,133,1017,Debit Card,Delivered,Priority,21,Car,2,11.0
+UE1235,2025-03-18,Hyderabad,Biryani House,Biryani,3,88,264,93,85,272,UPI,Returned,Standard,35,Car,2,17.1
+UE1236,2025-12-08,Ahmedabad,Subway,Beverages,3,469,1407,28,0,1435,UPI,Delivered,Standard,66,Scooter,2,3.3
+UE1237,2025-10-04,Ahmedabad,Biryani House,Chinese,3,275,825,74,91,808,Credit Card,Delivered,Standard,50,Scooter,3,18.9
+UE1238,2025-03-05,Ahmedabad,Subway,Beverages,2,106,212,38,61,189,Credit Card,Returned,Priority,18,Scooter,4,2.1
+UE1239,2025-10-30,Mumbai,Biryani House,South Indian,5,142,710,76,21,765,Credit Card,Delivered,Priority,42,Car,4,13.4
+UE1240,2025-12-17,Mumbai,Burger King,Chinese,1,430,430,60,66,424,UPI,Delivered,Standard,70,Bike,2,1.3
+UE1241,2025-07-08,Chennai,Domino's,Pizza,3,495,1485,83,144,1424,Debit Card,Cancelled,Priority,64,Scooter,4,6.4
+UE1242,2025-03-12,Hyderabad,Cafe Coffee Day,Sandwich,2,332,664,52,122,594,UPI,Delivered,Standard,68,Car,1,2.1
+UE1243,2025-10-11,Bengaluru,KFC,Beverages,1,205,205,24,26,203,Cash,Cancelled,Standard,16,Scooter,4,4.1
+UE1244,2025-12-10,Ahmedabad,Cafe Coffee Day,Pizza,5,123,615,89,3,701,Credit Card,Returned,Standard,48,Car,1,3.1
+UE1245,2025-01-22,Chennai,Cafe Coffee Day,Pizza,3,142,426,79,21,484,Credit Card,Delivered,Priority,27,Car,5,5.4
+UE1246,2025-09-09,Hyderabad,Burger King,Sandwich,1,128,128,56,23,161,Credit Card,Delivered,Standard,48,Bike,3,1.3
+UE1247,2025-12-13,Ahmedabad,Cafe Coffee Day,Sandwich,4,266,1064,64,136,992,Cash,Returned,Priority,70,Scooter,5,1.6
+UE1248,2025-11-07,Chennai,Subway,Beverages,1,85,85,62,6,141,Debit Card,Cancelled,Priority,57,Scooter,2,16.6
+UE1249,2025-03-12,Kolkata,McDonald's,Burger,1,441,441,94,16,519,UPI,Cancelled,Priority,48,Scooter,2,9.1
+UE1250,2025-03-01,Mumbai,Cafe Coffee Day,Beverages,3,418,1254,100,150,1204,Cash,Delivered,Priority,16,Bike,1,1.4
+UE1251,2025-12-25,Hyderabad,McDonald's,Dessert,3,321,963,89,141,911,Credit Card,Returned,Standard,19,Scooter,5,15.9
+UE1252,2025-10-29,Hyderabad,Cafe Coffee Day,Sandwich,1,341,341,98,77,362,Cash,Returned,Standard,47,Car,1,2.2
+UE1253,2025-10-12,Hyderabad,KFC,Sandwich,4,529,2116,35,106,2045,Cash,Delivered,Standard,39,Bike,5,10.2
+UE1254,2025-04-30,Delhi,Pizza Hut,Sandwich,1,576,576,81,146,511,Credit Card,Delivered,Priority,32,Car,2,11.8
+UE1255,2025-03-26,Chennai,Subway,Burger,1,536,536,21,17,540,Credit Card,Cancelled,Standard,60,Car,3,9.8
+UE1256,2025-03-23,Mumbai,Domino's,Pizza,5,255,1275,33,22,1286,UPI,Delivered,Priority,41,Car,1,14.3
+UE1257,2025-02-12,Kolkata,McDonald's,Chinese,5,596,2980,94,114,2960,UPI,Delivered,Priority,24,Scooter,1,6.8
+UE1258,2025-09-20,Bengaluru,Cafe Coffee Day,Dessert,2,244,488,35,115,408,Cash,Delivered,Standard,37,Bike,5,16.4
+UE1259,2025-12-08,Pune,Subway,South Indian,3,127,381,73,121,333,Cash,Returned,Standard,35,Scooter,4,12.3
+UE1260,2025-05-19,Delhi,Biryani House,Biryani,1,166,166,40,32,174,Cash,Returned,Priority,46,Car,5,18.9
+UE1261,2025-04-28,Pune,Domino's,Pizza,4,131,524,54,11,567,Cash,Delivered,Priority,52,Scooter,3,1.8
+UE1262,2025-10-13,Bengaluru,Pizza Hut,Sandwich,5,334,1670,42,124,1588,Debit Card,Delivered,Priority,33,Car,5,16.2
+UE1263,2025-12-26,Hyderabad,Biryani House,Sandwich,4,266,1064,57,11,1110,Credit Card,Returned,Priority,53,Car,4,9.2
+UE1264,2025-08-16,Mumbai,Subway,Dessert,3,543,1629,85,79,1635,UPI,Cancelled,Standard,24,Bike,1,19.6
+UE1265,2025-10-07,Delhi,McDonald's,South Indian,3,328,984,100,104,980,Debit Card,Returned,Priority,32,Car,5,14.2
+UE1266,2025-09-03,Delhi,Cafe Coffee Day,Pizza,2,122,244,75,17,302,Cash,Delivered,Standard,31,Bike,4,6.7
+UE1267,2025-11-24,Delhi,Burger King,Sandwich,2,195,390,95,63,422,UPI,Delivered,Standard,37,Scooter,5,14.7
+UE1268,2025-06-14,Pune,Biryani House,Dessert,1,429,429,43,63,409,UPI,Delivered,Priority,17,Scooter,3,15.3
+UE1269,2025-08-08,Ahmedabad,McDonald's,South Indian,4,228,912,53,31,934,Debit Card,Cancelled,Standard,54,Car,1,8.9
+UE1270,2025-03-06,Hyderabad,McDonald's,Burger,1,561,561,81,16,626,Cash,Cancelled,Standard,64,Bike,5,6.2
+UE1271,2025-04-26,Ahmedabad,Subway,Sandwich,4,357,1428,72,132,1368,Cash,Cancelled,Priority,69,Car,1,13.6
+UE1272,2025-10-09,Kolkata,Domino's,Sandwich,5,334,1670,94,101,1663,Debit Card,Returned,Standard,59,Scooter,5,7.5
+UE1273,2025-03-11,Delhi,McDonald's,Beverages,3,401,1203,26,28,1201,Debit Card,Delivered,Priority,22,Car,5,1.8
+UE1274,2025-04-27,Chennai,Burger King,Sandwich,1,152,152,80,5,227,Debit Card,Delivered,Priority,42,Car,1,13.3
+UE1275,2025-07-14,Kolkata,McDonald's,Burger,1,346,346,61,47,360,UPI,Returned,Priority,53,Bike,1,6.7
+UE1276,2025-07-12,Hyderabad,Biryani House,Sandwich,5,336,1680,42,12,1710,Cash,Cancelled,Standard,33,Scooter,4,16.0
+UE1277,2025-07-06,Kolkata,Cafe Coffee Day,Dessert,3,245,735,21,79,677,UPI,Returned,Priority,35,Scooter,4,15.6
+UE1278,2025-05-05,Ahmedabad,Domino's,Sandwich,2,276,552,84,7,629,Cash,Delivered,Standard,42,Scooter,2,7.4
+UE1279,2025-11-06,Ahmedabad,Burger King,Burger,3,135,405,33,101,337,UPI,Returned,Priority,55,Bike,3,17.3
+UE1280,2025-08-08,Kolkata,Cafe Coffee Day,Chinese,1,259,259,39,37,261,Cash,Delivered,Priority,26,Car,4,2.3
+UE1281,2025-02-17,Ahmedabad,Domino's,Sandwich,1,186,186,30,11,205,UPI,Delivered,Standard,32,Bike,1,10.0
+UE1282,2025-04-11,Pune,Subway,Dessert,5,485,2425,81,126,2380,Cash,Delivered,Priority,50,Scooter,2,3.6
+UE1283,2025-02-26,Delhi,McDonald's,South Indian,4,349,1396,41,108,1329,Debit Card,Delivered,Priority,19,Scooter,2,5.3
+UE1284,2025-06-29,Delhi,Pizza Hut,Chinese,3,475,1425,88,12,1501,Credit Card,Cancelled,Standard,44,Bike,5,13.8
+UE1285,2025-01-25,Mumbai,Biryani House,Chinese,2,595,1190,61,64,1187,Debit Card,Returned,Priority,38,Scooter,3,13.4
+UE1286,2025-04-10,Delhi,Cafe Coffee Day,Chinese,3,229,687,45,19,713,Cash,Returned,Standard,22,Scooter,2,9.3
+UE1287,2025-09-08,Delhi,McDonald's,South Indian,4,291,1164,51,75,1140,Cash,Returned,Standard,56,Bike,2,18.1
+UE1288,2025-11-07,Chennai,Burger King,Burger,3,92,276,89,7,358,Debit Card,Cancelled,Standard,66,Bike,1,8.3
+UE1289,2025-05-17,Bengaluru,Pizza Hut,South Indian,2,412,824,89,128,785,Debit Card,Delivered,Standard,68,Car,2,16.0
+UE1290,2025-05-27,Pune,Biryani House,Dessert,1,150,150,70,28,192,Credit Card,Cancelled,Priority,45,Scooter,5,18.4
+UE1291,2025-04-18,Ahmedabad,KFC,Beverages,3,347,1041,53,109,985,Credit Card,Cancelled,Standard,18,Bike,5,13.2
+UE1292,2025-08-22,Hyderabad,Biryani House,Sandwich,3,326,978,96,31,1043,Credit Card,Returned,Standard,24,Scooter,5,19.9
+UE1293,2025-02-23,Hyderabad,Cafe Coffee Day,Biryani,3,572,1716,94,34,1776,Debit Card,Cancelled,Standard,68,Bike,4,16.4
+UE1294,2025-04-15,Bengaluru,Cafe Coffee Day,Biryani,5,470,2350,52,44,2358,Credit Card,Delivered,Standard,32,Bike,2,19.5
+UE1295,2025-10-18,Bengaluru,Subway,Burger,5,591,2955,23,100,2878,Credit Card,Delivered,Standard,67,Bike,2,1.9
+UE1296,2025-01-09,Pune,Biryani House,Beverages,1,95,95,43,14,124,Cash,Cancelled,Standard,26,Bike,1,18.3
+UE1297,2025-02-12,Hyderabad,Burger King,Dessert,5,572,2860,69,31,2898,Cash,Delivered,Priority,15,Bike,5,18.4
+UE1298,2025-10-29,Mumbai,Cafe Coffee Day,Chinese,2,376,752,60,62,750,Cash,Returned,Standard,56,Bike,1,7.0
+UE1299,2025-01-09,Kolkata,Biryani House,Biryani,4,403,1612,32,8,1636,UPI,Cancelled,Priority,15,Scooter,2,19.1
+UE1300,2025-12-19,Mumbai,Biryani House,Sandwich,5,468,2340,76,19,2397,Cash,Cancelled,Priority,36,Bike,1,2.4
+UE1301,2025-12-27,Bengaluru,Domino's,Burger,4,459,1836,58,22,1872,Cash,Returned,Priority,60,Bike,1,8.6
+UE1302,2025-11-11,Mumbai,Pizza Hut,South Indian,5,355,1775,99,120,1754,Cash,Cancelled,Standard,17,Scooter,5,11.5
+UE1303,2025-01-08,Bengaluru,Biryani House,Pizza,4,494,1976,40,99,1917,Cash,Returned,Priority,53,Car,4,2.4
+UE1304,2025-08-21,Pune,Cafe Coffee Day,Sandwich,1,459,459,95,109,445,UPI,Returned,Standard,26,Bike,3,1.4
+UE1305,2025-10-23,Delhi,Biryani House,Burger,1,215,215,75,45,245,Debit Card,Delivered,Standard,44,Car,5,8.0
+UE1306,2025-06-10,Pune,Cafe Coffee Day,Beverages,2,154,308,79,46,341,Cash,Cancelled,Standard,36,Car,5,15.2
+UE1307,2025-02-19,Delhi,Domino's,Pizza,4,383,1532,69,47,1554,Cash,Delivered,Priority,65,Scooter,1,4.4
+UE1308,2025-08-19,Mumbai,Domino's,Dessert,2,568,1136,62,131,1067,Debit Card,Delivered,Standard,52,Car,1,7.6
+UE1309,2025-09-16,Delhi,McDonald's,Biryani,3,461,1383,82,11,1454,Credit Card,Cancelled,Priority,35,Bike,4,14.5
+UE1310,2025-12-27,Ahmedabad,Biryani House,Chinese,1,130,130,28,40,118,UPI,Cancelled,Standard,40,Bike,2,16.7
+UE1311,2025-11-09,Ahmedabad,Domino's,Burger,3,561,1683,42,128,1597,UPI,Delivered,Priority,25,Car,5,13.4
+UE1312,2025-05-04,Pune,Subway,Sandwich,5,267,1335,40,67,1308,UPI,Cancelled,Priority,60,Bike,4,10.1
+UE1313,2025-10-22,Ahmedabad,McDonald's,Biryani,1,439,439,91,15,515,Cash,Delivered,Standard,20,Scooter,1,4.5
+UE1314,2025-01-28,Delhi,Burger King,Burger,1,124,124,66,14,176,UPI,Cancelled,Standard,67,Scooter,4,12.3
+UE1315,2025-09-16,Hyderabad,Pizza Hut,Chinese,1,84,84,81,8,157,Credit Card,Returned,Standard,59,Car,1,10.9
+UE1316,2025-05-12,Hyderabad,Cafe Coffee Day,Pizza,4,298,1192,72,88,1176,Cash,Returned,Standard,23,Car,5,16.1
+UE1317,2025-10-03,Pune,Burger King,Pizza,5,224,1120,80,51,1149,UPI,Cancelled,Priority,66,Bike,3,3.9
+UE1318,2025-06-01,Bengaluru,Pizza Hut,Beverages,5,492,2460,48,46,2462,Debit Card,Returned,Standard,19,Scooter,4,17.6
+UE1319,2025-10-07,Chennai,McDonald's,Sandwich,2,510,1020,87,15,1092,Cash,Delivered,Standard,40,Car,3,19.9
+UE1320,2025-06-12,Bengaluru,Biryani House,Chinese,3,595,1785,44,140,1689,Cash,Delivered,Standard,34,Scooter,2,7.3
+UE1321,2025-08-18,Ahmedabad,Pizza Hut,Pizza,4,534,2136,55,12,2179,Debit Card,Cancelled,Standard,40,Bike,3,11.7
+UE1322,2025-02-24,Mumbai,Cafe Coffee Day,Chinese,1,114,114,89,21,182,UPI,Returned,Standard,64,Bike,3,2.9
+UE1323,2025-02-18,Mumbai,Subway,Dessert,1,182,182,79,49,212,Debit Card,Returned,Priority,47,Car,4,8.4
+UE1324,2025-07-09,Bengaluru,Pizza Hut,Chinese,2,252,504,23,103,424,UPI,Returned,Standard,60,Bike,5,18.0
+UE1325,2025-07-02,Mumbai,McDonald's,Biryani,2,266,532,76,80,528,Cash,Returned,Standard,65,Bike,5,7.1
+UE1326,2025-05-13,Kolkata,Pizza Hut,Burger,3,299,897,43,88,852,Cash,Cancelled,Standard,66,Scooter,5,2.9
+UE1327,2025-01-26,Ahmedabad,Pizza Hut,Burger,4,275,1100,36,118,1018,Credit Card,Returned,Standard,53,Bike,5,1.2
+UE1328,2025-04-15,Pune,McDonald's,Chinese,4,374,1496,99,55,1540,Debit Card,Delivered,Standard,34,Bike,1,9.1
+UE1329,2025-11-17,Pune,Burger King,Dessert,5,371,1855,28,18,1865,Credit Card,Returned,Priority,49,Scooter,3,15.4
+UE1330,2025-07-05,Chennai,KFC,Burger,2,462,924,92,87,929,UPI,Cancelled,Priority,24,Car,1,18.9
+UE1331,2025-01-31,Pune,Biryani House,Beverages,1,99,99,70,27,142,Cash,Cancelled,Standard,67,Car,5,18.0
+UE1332,2025-12-06,Bengaluru,Domino's,Chinese,4,592,2368,54,32,2390,Debit Card,Delivered,Standard,60,Bike,2,8.5
+UE1333,2025-04-22,Delhi,Pizza Hut,Burger,4,466,1864,40,85,1819,UPI,Cancelled,Standard,35,Scooter,1,6.9
+UE1334,2025-10-03,Hyderabad,Subway,Burger,2,480,960,43,73,930,Credit Card,Returned,Standard,21,Bike,4,16.0
+UE1335,2025-10-20,Mumbai,Biryani House,Burger,3,418,1254,32,17,1269,Debit Card,Delivered,Standard,15,Car,1,15.5
+UE1336,2025-03-19,Pune,KFC,Sandwich,5,503,2515,85,64,2536,Cash,Cancelled,Standard,30,Bike,1,12.7
+UE1337,2025-10-16,Kolkata,Pizza Hut,Biryani,1,368,368,62,122,308,UPI,Delivered,Priority,44,Scooter,3,4.2
+UE1338,2025-01-05,Delhi,Cafe Coffee Day,Dessert,1,316,316,50,53,313,Debit Card,Returned,Standard,57,Bike,2,5.9
+UE1339,2025-02-28,Pune,Pizza Hut,Biryani,4,105,420,96,32,484,Credit Card,Returned,Standard,15,Bike,4,4.6
+UE1340,2025-02-04,Ahmedabad,KFC,Beverages,2,181,362,97,92,367,UPI,Returned,Priority,57,Car,2,2.8
+UE1341,2025-07-10,Ahmedabad,KFC,Dessert,1,194,194,84,55,223,Cash,Returned,Priority,28,Bike,5,14.4
+UE1342,2025-06-23,Bengaluru,Cafe Coffee Day,South Indian,1,470,470,91,132,429,UPI,Returned,Priority,17,Car,1,18.9
+UE1343,2025-06-09,Mumbai,KFC,Biryani,5,571,2855,42,130,2767,Credit Card,Returned,Priority,32,Bike,3,1.0
+UE1344,2025-11-17,Bengaluru,Subway,Biryani,2,298,596,98,75,619,UPI,Cancelled,Standard,49,Scooter,2,6.3
+UE1345,2025-02-03,Chennai,Pizza Hut,South Indian,3,296,888,36,134,790,UPI,Returned,Standard,62,Car,1,12.9
+UE1346,2025-12-23,Delhi,Burger King,Biryani,1,210,210,24,26,208,Credit Card,Returned,Priority,18,Scooter,3,7.8
+UE1347,2025-01-22,Delhi,KFC,Sandwich,2,185,370,51,47,374,Debit Card,Delivered,Priority,60,Scooter,2,8.5
+UE1348,2025-04-29,Kolkata,Cafe Coffee Day,Beverages,1,138,138,64,45,157,Debit Card,Cancelled,Standard,65,Car,5,11.2
+UE1349,2025-02-15,Chennai,KFC,Beverages,2,152,304,22,83,243,Debit Card,Cancelled,Standard,25,Bike,5,12.1
+UE1350,2025-10-05,Hyderabad,KFC,Sandwich,5,303,1515,35,7,1543,Cash,Delivered,Standard,31,Car,2,2.5
+UE1351,2025-01-29,Ahmedabad,Biryani House,Dessert,2,201,402,73,124,351,Cash,Cancelled,Priority,15,Bike,5,8.3
+UE1352,2025-07-05,Ahmedabad,McDonald's,Chinese,4,236,944,30,146,828,Debit Card,Cancelled,Priority,47,Car,4,1.7
+UE1353,2025-04-26,Chennai,Pizza Hut,Burger,4,480,1920,45,78,1887,Debit Card,Returned,Priority,53,Bike,2,9.6
+UE1354,2025-02-15,Hyderabad,Subway,Chinese,2,252,504,69,34,539,Credit Card,Cancelled,Standard,42,Car,1,7.5
+UE1355,2025-09-20,Mumbai,Cafe Coffee Day,Pizza,5,408,2040,54,38,2056,Cash,Delivered,Standard,21,Car,5,6.9
+UE1356,2025-06-23,Bengaluru,Subway,Chinese,1,469,469,53,56,466,Cash,Delivered,Priority,27,Car,5,2.1
+UE1357,2025-01-18,Bengaluru,KFC,Pizza,5,321,1605,48,62,1591,Debit Card,Returned,Priority,31,Scooter,2,1.5
+UE1358,2025-12-12,Hyderabad,Cafe Coffee Day,Dessert,3,458,1374,79,99,1354,Cash,Cancelled,Priority,59,Car,5,15.7
+UE1359,2025-10-16,Kolkata,Domino's,Sandwich,3,284,852,66,61,857,Cash,Returned,Priority,42,Bike,3,9.2
+UE1360,2025-07-09,Mumbai,McDonald's,Dessert,3,209,627,30,45,612,Debit Card,Returned,Standard,36,Scooter,3,4.5
+UE1361,2025-07-23,Hyderabad,Cafe Coffee Day,Biryani,4,226,904,61,95,870,UPI,Delivered,Standard,51,Scooter,4,17.5
+UE1362,2025-03-02,Hyderabad,Subway,Sandwich,3,219,657,50,94,613,UPI,Cancelled,Standard,64,Car,5,19.1
+UE1363,2025-06-04,Ahmedabad,Domino's,South Indian,5,280,1400,51,40,1411,UPI,Cancelled,Priority,41,Bike,1,13.5
+UE1364,2025-11-27,Pune,Cafe Coffee Day,Dessert,4,311,1244,33,4,1273,Credit Card,Delivered,Standard,16,Bike,5,8.0
+UE1365,2025-03-22,Bengaluru,Pizza Hut,Chinese,5,537,2685,31,142,2574,Credit Card,Cancelled,Priority,32,Scooter,3,6.1
+UE1366,2025-11-28,Mumbai,Biryani House,Dessert,4,129,516,34,127,423,Credit Card,Delivered,Priority,27,Scooter,2,9.6
+UE1367,2025-04-10,Kolkata,McDonald's,Pizza,5,520,2600,71,82,2589,Debit Card,Delivered,Standard,41,Car,2,14.3
+UE1368,2025-06-16,Mumbai,McDonald's,Burger,2,529,1058,88,16,1130,Credit Card,Cancelled,Standard,16,Car,3,3.4
+UE1369,2025-03-03,Chennai,McDonald's,Chinese,3,270,810,60,118,752,Credit Card,Returned,Standard,57,Bike,2,15.5
+UE1370,2025-03-04,Bengaluru,Biryani House,Dessert,5,168,840,83,42,881,Debit Card,Returned,Standard,17,Car,2,15.7
+UE1371,2025-05-07,Ahmedabad,Subway,Dessert,2,107,214,96,23,287,Debit Card,Returned,Standard,51,Bike,4,3.8
+UE1372,2025-11-08,Delhi,McDonald's,Chinese,2,533,1066,49,48,1067,Debit Card,Cancelled,Standard,48,Scooter,5,5.3
+UE1373,2025-01-18,Kolkata,Biryani House,Pizza,2,513,1026,74,22,1078,UPI,Returned,Priority,47,Bike,3,10.7
+UE1374,2025-04-13,Chennai,McDonald's,Pizza,4,589,2356,35,129,2262,UPI,Cancelled,Standard,66,Bike,2,8.5
+UE1375,2025-12-28,Pune,Cafe Coffee Day,Sandwich,3,307,921,91,143,869,Debit Card,Returned,Priority,55,Scooter,2,10.1
+UE1376,2025-04-21,Delhi,Subway,Biryani,3,533,1599,53,33,1619,UPI,Returned,Standard,24,Car,2,6.5
+UE1377,2025-04-02,Ahmedabad,Biryani House,Burger,2,434,868,91,144,815,Cash,Delivered,Priority,24,Bike,2,8.1
+UE1378,2025-02-04,Pune,McDonald's,Chinese,1,478,478,51,122,407,Cash,Returned,Priority,70,Scooter,2,3.0
+UE1379,2025-10-14,Hyderabad,KFC,Dessert,2,86,172,82,42,212,Credit Card,Delivered,Standard,35,Bike,2,15.7
+UE1380,2025-12-06,Chennai,Burger King,Beverages,2,490,980,27,130,877,Debit Card,Cancelled,Standard,65,Scooter,3,14.9
+UE1381,2025-02-07,Delhi,KFC,Dessert,4,126,504,66,81,489,UPI,Cancelled,Priority,31,Bike,5,2.5
+UE1382,2025-12-10,Pune,Biryani House,South Indian,3,417,1251,74,69,1256,Debit Card,Cancelled,Priority,16,Scooter,5,16.3
+UE1383,2025-03-28,Chennai,Subway,Burger,1,568,568,20,35,553,UPI,Returned,Priority,16,Bike,3,3.6
+UE1384,2025-05-05,Chennai,Biryani House,Beverages,1,233,233,59,9,283,Cash,Cancelled,Standard,27,Car,5,19.1
+UE1385,2025-09-05,Bengaluru,KFC,Biryani,4,300,1200,29,42,1187,Credit Card,Cancelled,Priority,42,Car,4,15.5
+UE1386,2025-09-01,Chennai,Pizza Hut,South Indian,4,427,1708,93,135,1666,Credit Card,Returned,Priority,49,Bike,5,3.2
+UE1387,2025-09-20,Ahmedabad,Subway,South Indian,1,471,471,62,79,454,UPI,Delivered,Standard,27,Bike,1,3.3
+UE1388,2025-05-20,Hyderabad,Cafe Coffee Day,Chinese,1,440,440,23,89,374,Cash,Delivered,Standard,46,Bike,4,3.7
+UE1389,2025-12-07,Chennai,Cafe Coffee Day,Sandwich,5,555,2775,70,78,2767,Debit Card,Returned,Priority,34,Car,5,9.6
+UE1390,2025-08-07,Mumbai,Domino's,Dessert,3,171,513,73,51,535,UPI,Delivered,Priority,39,Bike,3,7.7
+UE1391,2025-05-20,Chennai,Subway,Beverages,2,561,1122,45,9,1158,Cash,Delivered,Standard,52,Car,4,11.7
+UE1392,2025-04-16,Mumbai,Pizza Hut,Beverages,3,220,660,92,97,655,UPI,Delivered,Priority,29,Scooter,3,3.1
+UE1393,2025-08-07,Hyderabad,Burger King,Pizza,5,244,1220,79,105,1194,Debit Card,Returned,Priority,58,Car,2,12.8
+UE1394,2025-07-31,Chennai,Burger King,Chinese,5,423,2115,98,100,2113,Debit Card,Cancelled,Priority,37,Car,3,5.2
+UE1395,2025-11-05,Bengaluru,Burger King,Chinese,3,154,462,59,31,490,Debit Card,Returned,Priority,40,Scooter,5,5.3
+UE1396,2025-03-29,Delhi,Burger King,Burger,3,499,1497,53,4,1546,Debit Card,Returned,Priority,48,Bike,5,12.5
+UE1397,2025-10-26,Hyderabad,KFC,South Indian,4,303,1212,93,136,1169,Credit Card,Delivered,Standard,56,Car,5,9.5
+UE1398,2025-09-03,Ahmedabad,Domino's,Dessert,1,257,257,34,61,230,Credit Card,Cancelled,Priority,63,Scooter,1,7.4
+UE1399,2025-01-22,Hyderabad,Domino's,Sandwich,5,215,1075,36,9,1102,Debit Card,Cancelled,Standard,30,Bike,1,14.7
+UE1400,2025-02-24,Delhi,KFC,South Indian,2,135,270,23,18,275,Cash,Cancelled,Priority,62,Scooter,3,11.0
+UE1401,2025-11-18,Kolkata,McDonald's,Sandwich,5,481,2405,44,84,2365,UPI,Returned,Standard,52,Bike,3,6.0
+UE1402,2025-07-23,Chennai,Burger King,Pizza,3,385,1155,44,66,1133,UPI,Delivered,Priority,59,Bike,3,17.8
+UE1403,2025-01-18,Bengaluru,Burger King,Chinese,3,267,801,44,104,741,Cash,Cancelled,Standard,25,Scooter,2,8.7
+UE1404,2025-10-24,Chennai,Biryani House,Burger,1,99,99,58,14,143,UPI,Returned,Priority,57,Car,4,14.4
+UE1405,2025-12-01,Pune,Cafe Coffee Day,Beverages,2,367,734,68,149,653,Debit Card,Delivered,Priority,18,Scooter,2,4.6
+UE1406,2025-04-27,Ahmedabad,McDonald's,Biryani,1,389,389,46,81,354,Credit Card,Returned,Priority,18,Scooter,2,8.4
+UE1407,2025-03-10,Delhi,Burger King,Burger,2,539,1078,63,40,1101,Credit Card,Delivered,Standard,27,Scooter,2,8.6
+UE1408,2025-04-23,Bengaluru,Domino's,Sandwich,1,300,300,46,1,345,Cash,Cancelled,Standard,29,Car,1,14.2
+UE1409,2025-03-14,Kolkata,Pizza Hut,Dessert,4,547,2188,66,2,2252,Credit Card,Returned,Standard,43,Bike,4,6.3
+UE1410,2025-10-25,Hyderabad,Cafe Coffee Day,Biryani,3,295,885,27,20,892,Credit Card,Delivered,Standard,26,Scooter,2,14.6
+UE1411,2025-02-04,Mumbai,KFC,Beverages,2,127,254,36,69,221,Credit Card,Delivered,Standard,33,Scooter,4,2.0
+UE1412,2025-12-05,Kolkata,KFC,Beverages,3,139,417,76,105,388,Cash,Cancelled,Priority,68,Scooter,3,3.0
+UE1413,2025-11-24,Bengaluru,Cafe Coffee Day,Biryani,5,267,1335,53,12,1376,Cash,Returned,Standard,39,Scooter,3,10.6
+UE1414,2025-10-27,Ahmedabad,Biryani House,Sandwich,1,264,264,39,40,263,Debit Card,Returned,Priority,53,Car,1,14.8
+UE1415,2025-08-20,Pune,Subway,Pizza,2,333,666,82,63,685,Credit Card,Delivered,Standard,55,Bike,2,3.3
+UE1416,2025-08-01,Mumbai,KFC,Beverages,4,122,488,50,88,450,UPI,Cancelled,Priority,59,Car,5,1.7
+UE1417,2025-11-13,Hyderabad,Pizza Hut,Biryani,2,234,468,65,26,507,Debit Card,Returned,Standard,52,Scooter,5,2.9
+UE1418,2025-05-08,Bengaluru,Cafe Coffee Day,Biryani,2,225,450,83,99,434,Credit Card,Delivered,Priority,62,Scooter,3,3.8
+UE1419,2025-12-17,Hyderabad,Biryani House,South Indian,1,464,464,42,96,410,Credit Card,Returned,Standard,58,Car,3,11.3
+UE1420,2025-01-10,Hyderabad,Cafe Coffee Day,Dessert,2,287,574,57,75,556,UPI,Cancelled,Priority,34,Bike,4,16.3
+UE1421,2025-12-17,Ahmedabad,KFC,Dessert,1,463,463,98,96,465,Credit Card,Returned,Priority,64,Scooter,5,5.9
+UE1422,2025-06-12,Chennai,Burger King,Chinese,2,486,972,74,53,993,Credit Card,Cancelled,Priority,25,Scooter,5,7.1
+UE1423,2025-08-03,Pune,Biryani House,Dessert,2,243,486,65,145,406,UPI,Delivered,Standard,24,Bike,1,13.4
+UE1424,2025-06-15,Chennai,Burger King,Burger,5,241,1205,39,73,1171,Credit Card,Returned,Priority,22,Scooter,1,15.4
+UE1425,2025-12-09,Delhi,Biryani House,Biryani,5,491,2455,49,111,2393,Debit Card,Returned,Standard,30,Bike,4,9.2
+UE1426,2025-06-23,Pune,Burger King,South Indian,1,423,423,53,131,345,UPI,Delivered,Standard,16,Bike,5,6.2
+UE1427,2025-04-01,Delhi,KFC,Biryani,5,309,1545,40,16,1569,UPI,Cancelled,Priority,67,Car,1,13.6
+UE1428,2025-10-06,Chennai,Cafe Coffee Day,Sandwich,1,461,461,88,39,510,Debit Card,Delivered,Standard,70,Car,4,3.1
+UE1429,2025-06-08,Hyderabad,Subway,Burger,3,348,1044,91,137,998,UPI,Cancelled,Standard,18,Car,4,18.6
+UE1430,2025-09-24,Ahmedabad,Biryani House,Sandwich,4,532,2128,87,122,2093,Debit Card,Cancelled,Priority,30,Car,3,3.3
+UE1431,2025-02-27,Delhi,Biryani House,Biryani,4,212,848,47,75,820,Credit Card,Delivered,Standard,57,Bike,2,1.3
+UE1432,2025-09-30,Bengaluru,KFC,Chinese,1,126,126,56,10,172,Cash,Returned,Standard,54,Bike,3,10.0
+UE1433,2025-11-01,Hyderabad,KFC,Biryani,5,537,2685,39,104,2620,Credit Card,Delivered,Standard,52,Bike,5,5.2
+UE1434,2025-12-28,Mumbai,McDonald's,Burger,4,512,2048,72,5,2115,Debit Card,Delivered,Standard,62,Car,2,7.4
+UE1435,2025-11-20,Mumbai,Pizza Hut,Biryani,5,485,2425,44,24,2445,Debit Card,Delivered,Standard,15,Car,3,14.5
+UE1436,2025-11-10,Mumbai,McDonald's,Beverages,3,245,735,73,43,765,Cash,Returned,Priority,57,Bike,5,16.6
+UE1437,2025-04-16,Chennai,Burger King,South Indian,4,329,1316,49,45,1320,Cash,Cancelled,Standard,69,Car,5,7.4
+UE1438,2025-05-07,Chennai,Domino's,Pizza,1,492,492,42,101,433,UPI,Delivered,Standard,44,Bike,1,13.6
+UE1439,2025-09-18,Bengaluru,Pizza Hut,Biryani,2,285,570,48,39,579,Cash,Returned,Standard,21,Car,5,10.1
+UE1440,2025-11-30,Mumbai,Biryani House,Dessert,1,495,495,81,126,450,Credit Card,Delivered,Standard,39,Car,1,16.5
+UE1441,2025-08-16,Chennai,KFC,Beverages,2,156,312,99,16,395,UPI,Cancelled,Priority,44,Car,5,17.2
+UE1442,2025-03-19,Chennai,Biryani House,Dessert,2,386,772,64,127,709,Cash,Returned,Priority,26,Bike,1,12.6
+UE1443,2025-06-07,Delhi,Pizza Hut,Dessert,3,176,528,37,82,483,Credit Card,Returned,Priority,43,Car,2,9.3
+UE1444,2025-01-12,Kolkata,Domino's,Beverages,1,535,535,58,34,559,Credit Card,Returned,Priority,52,Scooter,5,12.2
+UE1445,2025-10-15,Mumbai,Cafe Coffee Day,Chinese,3,144,432,76,101,407,Cash,Cancelled,Priority,46,Car,1,12.7
+UE1446,2025-04-10,Hyderabad,KFC,Sandwich,5,371,1855,71,70,1856,Cash,Delivered,Priority,19,Scooter,5,10.9
+UE1447,2025-02-24,Chennai,Domino's,Burger,3,291,873,71,148,796,Debit Card,Cancelled,Priority,49,Bike,5,16.1
+UE1448,2025-01-17,Delhi,Biryani House,Biryani,2,483,966,21,83,904,Cash,Delivered,Priority,25,Scooter,1,6.5
+UE1449,2025-10-01,Hyderabad,Pizza Hut,Pizza,5,142,710,22,139,593,Credit Card,Delivered,Standard,26,Car,3,16.3
+UE1450,2025-11-13,Kolkata,Domino's,Pizza,3,574,1722,59,138,1643,Debit Card,Cancelled,Standard,50,Bike,2,3.8
+UE1451,2025-01-24,Ahmedabad,Biryani House,Sandwich,4,459,1836,21,12,1845,UPI,Returned,Priority,15,Car,2,4.9
+UE1452,2025-10-17,Bengaluru,Cafe Coffee Day,Chinese,3,476,1428,57,24,1461,Cash,Cancelled,Standard,50,Car,3,15.5
+UE1453,2025-11-26,Mumbai,McDonald's,Pizza,1,201,201,87,60,228,Credit Card,Cancelled,Priority,25,Car,4,3.3
+UE1454,2025-11-04,Mumbai,Biryani House,Beverages,2,357,714,57,77,694,Debit Card,Returned,Priority,31,Scooter,2,11.6
+UE1455,2025-03-14,Delhi,KFC,Dessert,4,463,1852,41,77,1816,Debit Card,Returned,Priority,17,Scooter,4,3.6
+UE1456,2025-01-05,Ahmedabad,Burger King,South Indian,4,262,1048,43,46,1045,Debit Card,Cancelled,Standard,22,Scooter,5,10.5
+UE1457,2025-07-10,Bengaluru,Biryani House,Dessert,4,478,1912,58,138,1832,Credit Card,Delivered,Standard,33,Car,3,5.3
+UE1458,2025-06-28,Bengaluru,KFC,Biryani,1,580,580,30,35,575,UPI,Delivered,Standard,33,Scooter,3,3.4
+UE1459,2025-05-02,Delhi,Cafe Coffee Day,Beverages,2,173,346,28,91,283,Credit Card,Cancelled,Priority,64,Car,4,13.2
+UE1460,2025-10-11,Ahmedabad,Subway,Biryani,2,434,868,91,82,877,Debit Card,Delivered,Priority,60,Bike,3,14.5
+UE1461,2025-09-08,Ahmedabad,KFC,Beverages,3,183,549,71,29,591,UPI,Delivered,Priority,47,Bike,3,11.1
+UE1462,2025-08-21,Hyderabad,Domino's,Beverages,1,451,451,59,23,487,Credit Card,Cancelled,Standard,31,Scooter,4,15.7
+UE1463,2025-03-02,Ahmedabad,Domino's,Beverages,3,528,1584,87,75,1596,Credit Card,Cancelled,Priority,22,Car,4,4.9
+UE1464,2025-04-24,Bengaluru,KFC,South Indian,3,316,948,82,130,900,Cash,Delivered,Standard,49,Car,1,4.8
+UE1465,2025-09-17,Delhi,KFC,Dessert,5,266,1330,74,9,1395,Credit Card,Cancelled,Priority,47,Bike,4,1.2
+UE1466,2025-06-10,Delhi,KFC,Beverages,5,525,2625,43,80,2588,Debit Card,Cancelled,Priority,58,Car,1,5.0
+UE1467,2025-09-20,Pune,Pizza Hut,Sandwich,3,311,933,81,131,883,Cash,Delivered,Priority,18,Scooter,1,17.5
+UE1468,2025-03-25,Chennai,KFC,Chinese,4,169,676,81,113,644,Credit Card,Delivered,Priority,62,Bike,4,12.2
+UE1469,2025-01-27,Mumbai,McDonald's,Pizza,5,343,1715,68,110,1673,UPI,Returned,Priority,31,Scooter,3,5.3
+UE1470,2025-10-04,Chennai,Domino's,Chinese,1,319,319,63,20,362,Credit Card,Returned,Priority,21,Scooter,1,6.3
+UE1471,2025-08-13,Delhi,Pizza Hut,Beverages,5,384,1920,99,117,1902,Debit Card,Returned,Priority,52,Car,3,3.4
+UE1472,2025-02-06,Kolkata,Cafe Coffee Day,Pizza,5,193,965,95,13,1047,Credit Card,Cancelled,Standard,26,Car,2,12.6
+UE1473,2025-09-28,Hyderabad,Domino's,Dessert,4,163,652,79,3,728,UPI,Cancelled,Standard,36,Scooter,5,10.4
+UE1474,2025-04-22,Mumbai,Burger King,Dessert,2,480,960,86,26,1020,Cash,Returned,Standard,20,Bike,2,12.0
+UE1475,2025-10-23,Mumbai,McDonald's,Biryani,5,583,2915,88,20,2983,UPI,Cancelled,Priority,32,Car,3,1.9
+UE1476,2025-04-17,Bengaluru,Pizza Hut,Pizza,3,231,693,91,108,676,Debit Card,Returned,Standard,42,Car,5,9.8
+UE1477,2025-01-11,Pune,KFC,South Indian,1,406,406,44,32,418,UPI,Delivered,Standard,58,Car,4,3.4
+UE1478,2025-06-28,Pune,Burger King,Sandwich,5,565,2825,59,34,2850,UPI,Returned,Standard,56,Car,3,11.1
+UE1479,2025-06-17,Mumbai,Subway,Chinese,5,183,915,84,31,968,Credit Card,Returned,Priority,17,Bike,3,8.6
+UE1480,2025-03-13,Kolkata,KFC,South Indian,3,588,1764,46,97,1713,Debit Card,Returned,Priority,63,Car,4,5.7
+UE1481,2025-11-17,Ahmedabad,Pizza Hut,Sandwich,3,327,981,99,15,1065,UPI,Cancelled,Priority,60,Scooter,1,13.6
+UE1482,2025-09-07,Delhi,Pizza Hut,Dessert,1,422,422,69,96,395,UPI,Delivered,Priority,30,Scooter,5,5.7
+UE1483,2025-09-06,Delhi,Cafe Coffee Day,Burger,5,123,615,37,130,522,Credit Card,Returned,Priority,30,Car,4,8.2
+UE1484,2025-02-12,Chennai,Domino's,Chinese,1,431,431,51,75,407,UPI,Returned,Priority,26,Bike,5,1.7
+UE1485,2025-11-22,Hyderabad,Biryani House,Chinese,1,552,552,61,52,561,UPI,Cancelled,Standard,36,Bike,5,4.6
+UE1486,2025-05-16,Delhi,Cafe Coffee Day,Sandwich,5,81,405,37,125,317,Credit Card,Cancelled,Standard,28,Car,1,17.6
+UE1487,2025-10-24,Bengaluru,Pizza Hut,South Indian,3,345,1035,54,116,973,UPI,Returned,Priority,22,Car,5,16.1
+UE1488,2025-11-17,Mumbai,Subway,Biryani,4,587,2348,71,66,2353,Debit Card,Returned,Priority,59,Scooter,5,17.6
+UE1489,2025-03-11,Kolkata,KFC,Beverages,3,194,582,50,84,548,Debit Card,Delivered,Standard,49,Car,4,19.4
+UE1490,2025-01-18,Bengaluru,Domino's,South Indian,5,202,1010,33,98,945,UPI,Returned,Priority,68,Bike,3,11.4
+UE1491,2025-04-20,Chennai,Domino's,Beverages,4,447,1788,85,56,1817,Cash,Delivered,Priority,61,Bike,2,5.4
+UE1492,2025-04-09,Chennai,McDonald's,Biryani,1,92,92,99,29,162,Credit Card,Cancelled,Standard,22,Scooter,3,6.0
+UE1493,2025-04-30,Pune,McDonald's,Dessert,2,120,240,53,8,285,Cash,Cancelled,Standard,56,Bike,2,6.1
+UE1494,2025-12-20,Hyderabad,KFC,South Indian,3,147,441,22,14,449,Credit Card,Cancelled,Priority,60,Bike,4,17.0
+UE1495,2025-06-08,Pune,Subway,Biryani,1,140,140,99,30,209,Debit Card,Returned,Priority,60,Bike,5,12.2
+UE1496,2025-07-28,Bengaluru,Subway,Biryani,5,566,2830,39,99,2770,Debit Card,Delivered,Priority,31,Scooter,5,16.1
+UE1497,2025-03-30,Chennai,KFC,Pizza,2,376,752,21,67,706,UPI,Delivered,Standard,68,Scooter,2,8.3
+UE1498,2025-01-07,Delhi,Biryani House,Beverages,4,181,724,68,55,737,Credit Card,Delivered,Standard,18,Bike,4,1.6
+UE1499,2025-02-05,Ahmedabad,Burger King,Sandwich,3,322,966,70,106,930,UPI,Delivered,Priority,61,Scooter,2,10.0
+UE1500,2025-03-11,Ahmedabad,McDonald's,Burger,3,110,330,27,12,345,Cash,Delivered,Priority,46,Bike,2,4.6
